@@ -1,7 +1,12 @@
 """
-KPMG Tax Workflow System - Reflex Frontend
+Jupiter Tax Workflow System - Reflex Frontend
 
-A professional 6-step tax analysis workflow:
+A professional tax analysis workflow with two UI modes:
+    1. Chat UI (Harvey-style): Clean, professional chat interface
+    2. Step UI (Jupiter-style): Dark mode with animated backgrounds
+
+Workflow Steps:
+    Step 0: Landing Page        - Jupiter sphere hero / Chat welcome
     Step 1: Enter Question      - User submits tax question
     Step 2: Confirm Categories  - User confirms tax categories
     Step 3: Past Responses      - Select relevant past memoranda
@@ -17,158 +22,175 @@ Run with:
 import reflex as rx
 
 from .state import TaxState
-from .components.header import header
-from .components.progress import progress_bar
+from .components.landing import landing_page
+from .components.progress import combined_header_bar
 from .components.step_1 import step_1
 from .components.step_2 import step_2
 from .components.step_3 import step_3
 from .components.step_4 import step_4
 from .components.step_5 import step_5
 from .components.step_6 import step_6
+from .components.galaxy import galaxy_background
+from .components.ui import dual_jupiter_spheres
+from .components.chat import chat_page
+from .components.sidebar import history_sidebar
+from .components.shared.cursor_fix import cursor_fix_script
 
-# KPMG Brand Colors
-KPMG_NAVY = "#00338D"
-KPMG_PINK = "#E6007E"
-KPMG_PURPLE = "#6D2077"
+# Grey/Neutral Dark Mode Colors
+BG_PRIMARY = "#0a0a0a"
+ACCENT_GREY = "#6B6B6B"
+ACCENT_GREY_LIGHT = "#9CA3AF"
 
 
-def index() -> rx.Component:
-    """Main page with KPMG professional styling - Single page, no scroll."""
+def workflow_page() -> rx.Component:
+    """Premium workflow page with immersive full-page layout.
+
+    Features:
+    - History sidebar on the left
+    - WebGL animated galaxy/starfield background
+    - Dual large Jupiter wireframe spheres (left and right)
+    - Combined glassmorphic header + progress bar
+    - Full-height glassmorphic content card
+    - Premium footer
+
+    NOTE: Uses rx.box for proper Reflex rendering. The workflow-page container
+    is position:relative so background layers (position:absolute) work correctly.
+    """
     return rx.box(
-        # Deep navy background with subtle magenta glow in corner
+        # Universal cursor fix for all textareas
+        cursor_fix_script(),
+
+        # History Sidebar
+        history_sidebar(),
+
+        # Main content wrapper (offset by sidebar)
         rx.box(
-            style={
-                "position": "fixed",
-                "inset": "0",
-                "z-index": "-1",
-                "background": KPMG_NAVY,
-            },
-        ),
-        # Subtle magenta glow in bottom-right corner
-        rx.box(
-            style={
-                "position": "fixed",
-                "bottom": "-20%",
-                "right": "-10%",
-                "width": "50%",
-                "height": "50%",
-                "z-index": "-1",
-                "background": f"radial-gradient(circle, rgba(230, 0, 126, 0.15) 0%, transparent 70%)",
-                "pointer-events": "none",
-            },
-        ),
-        # Subtle purple glow in top-left corner
-        rx.box(
-            style={
-                "position": "fixed",
-                "top": "-10%",
-                "left": "-10%",
-                "width": "40%",
-                "height": "40%",
-                "z-index": "-1",
-                "background": f"radial-gradient(circle, rgba(109, 32, 119, 0.1) 0%, transparent 70%)",
-                "pointer-events": "none",
-            },
-        ),
-        # Header with KPMG branding
-        header(),
-        # Progress bar
-        progress_bar(),
-        # Main content area - flex: 1 to fill remaining space
-        rx.box(
-            rx.cond(TaxState.current_step == 1, step_1()),
-            rx.cond(TaxState.current_step == 2, step_2()),
-            rx.cond(TaxState.current_step == 3, step_3()),
-            rx.cond(TaxState.current_step == 4, step_4()),
-            rx.cond(TaxState.current_step == 5, step_5()),
-            rx.cond(TaxState.current_step == 6, step_6()),
-            style={
-                "flex": "1",
-                "display": "flex",
-                "align-items": "center",
-                "justify-content": "center",
-                "overflow-y": "auto",
-                "padding": "1rem",
-            },
-        ),
-        # Footer with Jupiter branding
-        rx.box(
-            rx.hstack(
-                rx.text(
-                    "KPMG Tax Workflow System",
-                    style={
-                        "font-size": "0.8rem",
-                        "font-weight": "500",
-                        "color": "rgba(255, 255, 255, 0.7)",
-                    },
-                ),
+            # Layer 0: WebGL galaxy starfield background (position: fixed, z-index: 0)
+            galaxy_background(),
+
+            # Layer 1: Dual Jupiter spheres flanking content (position: fixed, z-index: 2)
+            dual_jupiter_spheres(),
+
+            # Main layout container
+            rx.box(
+                # Combined header + progress bar (glassmorphic)
+                combined_header_bar(),
+
+                # Main content area - flex: 1 to fill remaining space
                 rx.box(
-                    style={
-                        "width": "1px",
-                        "height": "1rem",
-                        "background": "rgba(255, 255, 255, 0.2)",
-                    },
+                    rx.cond(TaxState.current_step == 1, step_1()),
+                    rx.cond(TaxState.current_step == 2, step_2()),
+                    rx.cond(TaxState.current_step == 3, step_3()),
+                    rx.cond(TaxState.current_step == 4, step_4()),
+                    rx.cond(TaxState.current_step == 5, step_5()),
+                    rx.cond(TaxState.current_step == 6, step_6()),
+                    class_name="workflow-content",
                 ),
-                rx.hstack(
-                    rx.text(
-                        "Powered by",
-                        style={
-                            "font-size": "0.8rem",
-                            "color": "rgba(255, 255, 255, 0.5)",
-                        },
-                    ),
-                    rx.box(
+
+                # Premium footer
+                rx.box(
+                    rx.hstack(
                         rx.text(
-                            "Jupiter",
+                            "Tax Workflow System",
                             style={
-                                "font-size": "0.8rem",
-                                "font-weight": "700",
-                                "color": "white",
+                                "font-size": "0.75rem",
+                                "font-weight": "500",
+                                "color": "rgba(255, 255, 255, 0.4)",
                             },
                         ),
-                        style={
-                            "background": f"linear-gradient(135deg, {KPMG_PINK}, {KPMG_PURPLE})",
-                            "padding": "0.2rem 0.6rem",
-                            "border-radius": "9999px",
-                        },
+                        rx.box(
+                            style={
+                                "width": "1px",
+                                "height": "1rem",
+                                "background": "rgba(255, 255, 255, 0.1)",
+                            },
+                        ),
+                        rx.hstack(
+                            rx.text(
+                                "Powered by",
+                                style={
+                                    "font-size": "0.75rem",
+                                    "color": "rgba(255, 255, 255, 0.3)",
+                                },
+                            ),
+                            rx.el.span(
+                                "Jupiter",
+                                class_name="footer-jupiter-badge",
+                            ),
+                            spacing="2",
+                            align="center",
+                        ),
+                        spacing="4",
+                        align="center",
+                        justify="center",
                     ),
-                    spacing="2",
-                    align="center",
+                    class_name="workflow-footer",
                 ),
-                spacing="4",
-                align="center",
-                justify="center",
+
+                class_name="workflow-layout",
+            ),
+
+            # Main content styling with sidebar offset
+            # 4-state conditional: sidebar open/closed × right panel open/closed
+            class_name=rx.cond(
+                TaxState.sidebar_open,
+                rx.cond(
+                    TaxState.right_panel_open,
+                    "main-content-with-sidebar right-panel-open",
+                    "main-content-with-sidebar",
+                ),
+                rx.cond(
+                    TaxState.right_panel_open,
+                    "main-content-with-sidebar sidebar-collapsed right-panel-open",
+                    "main-content-with-sidebar sidebar-collapsed",
+                ),
             ),
             style={
-                "flex": "0 0 auto",
-                "padding": "1rem 0",
-                "background": "rgba(0, 20, 60, 0.8)",
-                "backdrop-filter": "blur(8px)",
-                "border-top": "1px solid rgba(255, 255, 255, 0.05)",
+                "position": "relative",
+                "min-height": "100vh",
+                "width": "100%",
+                "background": "linear-gradient(180deg, #010409 0%, #030712 100%)",
+                "overflow": "hidden",
             },
         ),
-        # Main container - 100vh, no scroll, flex column
-        style={
-            "height": "100vh",
-            "overflow": "hidden",
-            "display": "flex",
-            "flex-direction": "column",
-        },
+
+        class_name="workflow-page",
     )
 
 
-# Create app with KPMG styling
+def index() -> rx.Component:
+    """Main page - shows chat UI or step-based UI based on toggle."""
+    return rx.cond(
+        TaxState.use_chat_ui,
+        # Harvey-style chat UI
+        chat_page(),
+        # Original step-based UI
+        rx.cond(
+            TaxState.current_step == 0,
+            # Landing page (step 0)
+            landing_page(),
+            # Workflow (steps 1-6)
+            workflow_page(),
+        ),
+    )
+
+
+# Create app with Jupiter styling
 app = rx.App(
     theme=rx.theme(
-        accent_color="blue",
+        accent_color="gray",
         gray_color="slate",
         radius="medium",
         scaling="100%",
     ),
     stylesheets=[
-        "/styles/kpmg-theme.css",
+        "/styles/galaxy.css",
+        "/styles/jupiter-theme.css",
+        "/styles/jupiter-landing.css",
+        "/styles/harvey-theme.css",  # Harvey-style chat UI
         "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap",
+        "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap",
     ],
 )
 
-app.add_page(index, title="KPMG Tax Workflow System")
+app.add_page(index, title="Jupiter - Tax Intelligence Platform")

@@ -1,0 +1,250 @@
+/* Galaxy Background & Dual Jupiter Spheres Styles */
+
+/* ================================================
+   GALAXY CANVAS
+   ================================================ */
+
+#galaxy-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* ================================================
+   DUAL JUPITER SPHERES
+   Large wireframe spheres on left and right sides
+   ================================================ */
+
+.workflow-sphere {
+    position: fixed;
+    width: 450px;
+    height: 450px;
+    pointer-events: none;
+    z-index: 2;
+    perspective: 1000px;
+    opacity: 0.55;
+}
+
+.workflow-sphere-left {
+    left: -100px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.workflow-sphere-right {
+    right: -100px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* Core glow - larger and more visible with strong Jupiter colors */
+.sphere-core-large {
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(
+        circle,
+        rgba(107, 107, 107, 0.9) 0%,
+        rgba(156, 163, 175, 0.5) 30%,
+        rgba(107, 107, 107, 0.25) 60%,
+        transparent 80%
+    );
+    border-radius: 50%;
+    filter: blur(35px);
+    animation: pulse-glow 4s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+    0%, 100% { opacity: 0.6; transform: translate(-50%, -50%) scale(1); }
+    50% { opacity: 0.9; transform: translate(-50%, -50%) scale(1.1); }
+}
+
+/* Wireframe container */
+.wireframe-container-large {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    animation: sphere-rotate 30s linear infinite;
+}
+
+.workflow-sphere-right .wireframe-container-large {
+    animation: sphere-rotate-reverse 25s linear infinite;
+}
+
+@keyframes sphere-rotate {
+    from { transform: rotateY(0deg) rotateX(15deg); }
+    to { transform: rotateY(360deg) rotateX(15deg); }
+}
+
+@keyframes sphere-rotate-reverse {
+    from { transform: rotateY(360deg) rotateX(-10deg); }
+    to { transform: rotateY(0deg) rotateX(-10deg); }
+}
+
+/* Wireframe rings - longitude lines - BOLDER */
+.wireframe-ring-large {
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 2px solid rgba(156, 163, 175, 0.5);
+    border-radius: 50%;
+    transform-style: preserve-3d;
+    box-shadow: 0 0 8px rgba(107, 107, 107, 0.2);
+}
+
+.wireframe-ring-large:nth-child(1) { transform: translate(-50%, -50%) rotateY(0deg); }
+.wireframe-ring-large:nth-child(2) { transform: translate(-50%, -50%) rotateY(30deg); }
+.wireframe-ring-large:nth-child(3) { transform: translate(-50%, -50%) rotateY(60deg); }
+.wireframe-ring-large:nth-child(4) { transform: translate(-50%, -50%) rotateY(90deg); }
+.wireframe-ring-large:nth-child(5) { transform: translate(-50%, -50%) rotateY(120deg); }
+.wireframe-ring-large:nth-child(6) { transform: translate(-50%, -50%) rotateY(150deg); }
+
+/* Latitude rings - BOLDER */
+.wireframe-latitude-large {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) rotateX(90deg);
+    border: 2px solid rgba(107, 107, 107, 0.4);
+    border-radius: 50%;
+    transform-style: preserve-3d;
+    box-shadow: 0 0 6px rgba(107, 107, 107, 0.15);
+}
+
+.wireframe-latitude-large:nth-child(7) {
+    width: 120px;
+    height: 120px;
+    top: 50%;
+    margin-top: -60px;
+}
+
+.wireframe-latitude-large:nth-child(8) {
+    width: 220px;
+    height: 220px;
+    top: 50%;
+    margin-top: -110px;
+}
+
+.wireframe-latitude-large:nth-child(9) {
+    width: 300px;
+    height: 300px;
+    top: 50%;
+    margin-top: -150px;
+}
+
+/* Equator ring - brightest and boldest */
+.wireframe-equator-large {
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotateX(90deg);
+    border: 3px solid rgba(156, 163, 175, 0.7);
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(107, 107, 107, 0.5);
+}
+
+/* ================================================
+   RESPONSIVE ADJUSTMENTS
+   ================================================ */
+
+@media (max-width: 1400px) {
+    .workflow-sphere {
+        width: 350px;
+        height: 350px;
+        opacity: 0.6;
+    }
+
+    .workflow-sphere-left {
+        left: -80px;
+    }
+
+    .workflow-sphere-right {
+        right: -80px;
+    }
+
+    .sphere-core-large {
+        width: 170px;
+        height: 170px;
+    }
+
+    .wireframe-ring-large,
+    .wireframe-equator-large {
+        width: 260px;
+        height: 260px;
+    }
+
+    .wireframe-latitude-large:nth-child(7) {
+        width: 90px;
+        height: 90px;
+        margin-top: -45px;
+    }
+
+    .wireframe-latitude-large:nth-child(8) {
+        width: 170px;
+        height: 170px;
+        margin-top: -85px;
+    }
+
+    .wireframe-latitude-large:nth-child(9) {
+        width: 230px;
+        height: 230px;
+        margin-top: -115px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .workflow-sphere {
+        width: 280px;
+        height: 280px;
+        opacity: 0.4;
+    }
+
+    .workflow-sphere-left {
+        left: -140px;
+    }
+
+    .workflow-sphere-right {
+        right: -140px;
+    }
+}
+
+/* ================================================
+   CSS FALLBACK STARS
+   For browsers without WebGL support
+   ================================================ */
+
+.galaxy-fallback {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 0;
+    pointer-events: none;
+    background:
+        radial-gradient(1px 1px at 20px 30px, rgba(156, 163, 175, 0.8), transparent),
+        radial-gradient(1px 1px at 40px 70px, rgba(107, 107, 107, 0.6), transparent),
+        radial-gradient(1px 1px at 50px 160px, rgba(200, 200, 200, 0.7), transparent),
+        radial-gradient(1px 1px at 90px 40px, rgba(156, 163, 175, 0.5), transparent),
+        radial-gradient(2px 2px at 130px 80px, rgba(107, 107, 107, 0.9), transparent),
+        radial-gradient(1px 1px at 160px 120px, rgba(156, 163, 175, 0.6), transparent);
+    background-size: 200px 200px;
+    animation: drift-stars 60s linear infinite;
+}
+
+@keyframes drift-stars {
+    from { background-position: 0 0; }
+    to { background-position: -200px 200px; }
+}

@@ -1,34 +1,25 @@
-"""Step 3: Past Responses Component - KPMG Professional Styling."""
+"""Step 3: Past Responses Component - Premium Jupiter Styling."""
 
 import reflex as rx
 from ..state import TaxState
 from .ui import (
-    step_container, step_header, kpmg_button, info_callout,
-    warning_callout, content_card,
-    KPMG_NAVY, KPMG_BLUE, KPMG_PINK, SLATE_200, SLATE_500, SLATE_600, SLATE_700
+    premium_step_header, info_callout, step_wrapper,
+    JUPITER_ORANGE, JUPITER_TAN, TEXT_PRIMARY, TEXT_SECONDARY, TEXT_TERTIARY, BG_TERTIARY
 )
 
 
 def past_response_card(response: dict) -> rx.Component:
-    """Render a single past response card with KPMG styling."""
+    """Past response accordion item with premium styling."""
     filename = response.get("filename", "Unknown")
     content = response.get("content", response.get("summary", "No content available"))
 
     return rx.accordion.item(
         header=rx.hstack(
             rx.box(
-                rx.icon("file-text", size=14, color=KPMG_BLUE),
-                style={
-                    "width": "1.5rem",
-                    "height": "1.5rem",
-                    "border-radius": "0.375rem",
-                    "background": f"rgba(0, 51, 141, 0.1)",
-                    "display": "flex",
-                    "align-items": "center",
-                    "justify-content": "center",
-                },
+                rx.icon("file-text", size=14, color=JUPITER_TAN),
+                class_name="icon-badge icon-badge-tan",
             ),
-            rx.text(filename, style={"font-size": "0.875rem", "font-weight": "500", "color": SLATE_700}),
+            rx.text(filename, style={"font-size": "0.875rem", "font-weight": "500", "color": TEXT_PRIMARY}),
             width="100%",
             align="center",
             spacing="2",
@@ -38,14 +29,14 @@ def past_response_card(response: dict) -> rx.Component:
                 rx.text("Relevant Content:", style={
                     "font-size": "0.75rem",
                     "font-weight": "600",
-                    "color": SLATE_500,
+                    "color": TEXT_TERTIARY,
                     "text-transform": "uppercase",
                     "letter-spacing": "0.05em",
                 }),
                 rx.scroll_area(
                     rx.text(
                         content,
-                        style={"font-size": "0.875rem", "color": SLATE_600, "white-space": "pre-wrap"},
+                        style={"font-size": "0.875rem", "color": TEXT_SECONDARY, "white-space": "pre-wrap"},
                     ),
                     max_height="200px",
                     style={"padding-right": "0.5rem"},
@@ -54,132 +45,145 @@ def past_response_card(response: dict) -> rx.Component:
                 align="start",
                 width="100%",
             ),
-            style={
-                "background": "#f8fafc",
-                "border-radius": "0.5rem",
-                "padding": "0.75rem",
-                "border": f"1px solid {SLATE_200}",
-            },
+            class_name="accordion-content-box",
         ),
         value=filename,
-        style={"border-bottom": f"1px solid {SLATE_200}"},
+        class_name="accordion-item-premium",
     )
 
 
 def step_3() -> rx.Component:
-    """Step 3: User selects relevant past responses with KPMG styling."""
-    return step_container(
+    """Step 3: User selects relevant past responses with premium Jupiter styling."""
+    return step_wrapper(
         rx.vstack(
-            # Step header with gradient icon
-            step_header(
+            # Premium step header with gradient title
+            premium_step_header(
                 icon_name="history",
                 title="Past Responses",
                 description="Review similar past tax memoranda. Select any that are relevant to your question.",
             ),
 
-            # Loading state
-            rx.cond(
-                TaxState.is_loading,
-                rx.box(
-                    rx.vstack(
-                        rx.box(
-                            rx.spinner(size="3"),
-                            style={"color": KPMG_PINK},
-                        ),
-                        rx.text("Searching past responses...", style={"color": SLATE_600}),
-                        spacing="3",
-                        align="center",
-                    ),
-                    style={"padding": "3rem 0", "width": "100%", "display": "flex", "justify-content": "center"},
-                ),
-                rx.fragment(
-                    # Results section
+            # Main content card with glow effect
+            rx.box(
+                rx.vstack(
+                    # Loading state
                     rx.cond(
-                        TaxState.past_responses.length() > 0,
-                        rx.vstack(
-                            # Info callout
-                            info_callout(f"Found {TaxState.past_responses.length()} past responses. Preview and select relevant ones."),
-
-                            # Preview accordion with KPMG styling
-                            rx.box(
-                                rx.accordion.root(
-                                    rx.foreach(
-                                        TaxState.past_responses,
-                                        past_response_card,
-                                    ),
-                                    type="multiple",
-                                    collapsible=True,
-                                    width="100%",
+                        TaxState.is_loading,
+                        rx.box(
+                            rx.vstack(
+                                rx.box(
+                                    rx.spinner(size="3"),
+                                    style={"color": JUPITER_ORANGE},
                                 ),
-                                style={
-                                    "background": "white",
-                                    "border-radius": "0.75rem",
-                                    "border": f"1px solid {SLATE_200}",
-                                    "overflow": "hidden",
-                                },
-                                width="100%",
+                                rx.text("Searching past responses...", style={"color": TEXT_PRIMARY, "font-weight": "500"}),
+                                spacing="3",
+                                align="center",
                             ),
-
-                            # Selection checkboxes
-                            content_card(
+                            class_name="loading-container",
+                        ),
+                        rx.fragment(
+                            # Results section
+                            rx.cond(
+                                TaxState.past_responses.length() > 0,
                                 rx.vstack(
-                                    rx.text("Select Responses to Use:", style={"font-size": "0.875rem", "font-weight": "600", "color": KPMG_NAVY}),
-                                    rx.vstack(
-                                        rx.foreach(
-                                            TaxState.past_response_options,
-                                            lambda name: rx.hstack(
-                                                rx.checkbox(
-                                                    checked=TaxState.selected_past_response_names.contains(name),
-                                                    on_change=lambda checked, n=name: TaxState.toggle_past_response(n),
-                                                ),
-                                                rx.text(name, style={"font-size": "0.875rem", "color": SLATE_700}),
-                                                spacing="2",
-                                                align="center",
+                                    # Info callout
+                                    info_callout(f"Found {TaxState.past_responses.length()} past responses. Preview and select relevant ones."),
+
+                                    # Preview accordion
+                                    rx.box(
+                                        rx.accordion.root(
+                                            rx.foreach(
+                                                TaxState.past_responses,
+                                                past_response_card,
                                             ),
+                                            type="multiple",
+                                            collapsible=True,
+                                            width="100%",
                                         ),
-                                        spacing="3",
-                                        align="start",
+                                        class_name="accordion-container",
                                     ),
-                                    spacing="3",
-                                    align="start",
+
+                                    # Selection checkboxes
+                                    rx.box(
+                                        rx.vstack(
+                                            rx.text("Select Responses to Use:", style={
+                                                "font-size": "0.8rem",
+                                                "font-weight": "600",
+                                                "color": JUPITER_TAN,
+                                                "text-transform": "uppercase",
+                                                "letter-spacing": "0.05em",
+                                            }),
+                                            rx.vstack(
+                                                rx.foreach(
+                                                    TaxState.past_response_options,
+                                                    lambda name: rx.hstack(
+                                                        rx.checkbox(
+                                                            checked=TaxState.selected_past_response_names.contains(name),
+                                                            on_change=lambda checked, n=name: TaxState.toggle_past_response(n),
+                                                        ),
+                                                        rx.text(name, style={"font-size": "0.9rem", "color": TEXT_PRIMARY}),
+                                                        spacing="2",
+                                                        align="center",
+                                                        class_name="checkbox-row",
+                                                    ),
+                                                ),
+                                                spacing="3",
+                                                align="start",
+                                            ),
+                                            spacing="3",
+                                            align="start",
+                                            width="100%",
+                                        ),
+                                        class_name="content-section",
+                                    ),
+                                    spacing="4",
                                     width="100%",
                                 ),
-                                accent="blue",
+                                # No results
+                                info_callout("No similar past responses found. You can continue to search the tax database."),
                             ),
-                            spacing="4",
+                        ),
+                    ),
+
+                    # Navigation buttons (only show when not loading)
+                    rx.cond(
+                        ~TaxState.is_loading,
+                        rx.hstack(
+                            rx.el.button(
+                                rx.hstack(
+                                    rx.icon("arrow-left", size=16),
+                                    rx.text("Back"),
+                                    spacing="2",
+                                    align="center",
+                                ),
+                                on_click=TaxState.go_to_step_2,
+                                class_name="btn-glow btn-glow-outline",
+                            ),
+                            rx.el.button(
+                                rx.hstack(
+                                    rx.text("Search Documents"),
+                                    rx.icon("database", size=16),
+                                    spacing="2",
+                                    align="center",
+                                ),
+                                on_click=TaxState.proceed_to_documents,
+                                class_name="btn-glow",
+                            ),
+                            justify="between",
                             width="100%",
                         ),
-                        # No results
-                        info_callout("No similar past responses found. You can continue to search the tax database."),
+                        rx.fragment(),
                     ),
-                ),
-            ),
 
-            # Navigation buttons (only show when not loading)
-            rx.cond(
-                ~TaxState.is_loading,
-                rx.hstack(
-                    kpmg_button(
-                        text="Back",
-                        on_click=TaxState.go_to_step_2,
-                        variant="outline",
-                        icon="arrow-left",
-                    ),
-                    kpmg_button(
-                        text="Search Documents",
-                        on_click=TaxState.proceed_to_documents,
-                        variant="primary",
-                        icon="database",
-                        icon_right=True,
-                    ),
-                    justify="between",
+                    spacing="5",
                     width="100%",
                 ),
-                rx.fragment(),
+                class_name="glow-card",
             ),
 
-            spacing="5",
+            spacing="6",
+            align="center",
             width="100%",
         ),
-        max_width="800px",
+        step_type="selection",
     )

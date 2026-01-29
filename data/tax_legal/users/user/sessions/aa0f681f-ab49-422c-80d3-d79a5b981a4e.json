@@ -1,0 +1,78 @@
+{
+  "session_id": "aa0f681f-ab49-422c-80d3-d79a5b981a4e",
+  "user_id": "user",
+  "created_at": "2026-01-04T19:50:32.918283",
+  "original_request": "Vingroup exports software services to clients in the United States. What conditions must be satisfied to apply 0% VAT?",
+  "suggested_categories": [
+    "VAT",
+    "Customs",
+    "CIT"
+  ],
+  "confirmed_categories": [],
+  "past_responses_found": [],
+  "selected_past_response": null,
+  "past_responses_suggested_files": [],
+  "documents_found": [
+    {
+      "filename": "10 - State Owned Enterprises",
+      "content": "This threshold <b>shall apply</b> to <b>state</b>-owned ... <b>of the</b> revenue <b>shall</b> ... Requests for such information <b>shall</b> indicate the enterprise, the products/<b>services</b>&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/10 - State Owned Enterprises.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "14 - Non-tariff barriers to trade and investment in renewable energy generation",
+      "content": "... <b>services</b>, a requirement which ... This Annex <b>shall apply</b> to measures which affect ... <b>conditions of the</b> international organizations or donors <b>apply</b>.",
+      "source": "gs://vca-tax-legal-storage/14 - Non-tariff barriers to trade and investment in renewable energy generation.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "2c - Annex Reduction and-or Elimination of Customs Duties",
+      "content": "... <b>0</b>% 1 ... The preferential customs duties indicated in the table above <b>shall apply</b> ... Any subsequent annual reduction <b>shall</b> take effect on 1 January <b>of the</b>&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/2c - Annex Reduction and-or Elimination of Customs Duties.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "11 - Competition Policy",
+      "content": "In principle, subsidies granted to enterprises providing goods or <b>services should</b> ... (4) The <b>application of the</b> rules in this Section <b>must</b> ... Article x.6 Specific&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/11 - Competition Policy.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "5 - Customs and Trade facilitation",
+      "content": "... <b>shall</b> ensure that its customs <b>shall apply</b> requirements and procedures that: 1. ... The Parties agree to adopt and <b>apply</b> their import, <b>export</b> ... Fees and charges&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/5 - Customs and Trade facilitation.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "17 - Institutional, general and final provisions",
+      "content": "... <b>of the</b> Trade Committee <b>shall apply</b> mutatis mutandis. ... any Member <b>State</b> or <b>States of the</b> Union. In the ... These restrictive measures <b>shall</b> respect the <b>conditions</b>&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/17 - Institutional, general and final provisions.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "Phụ lục 2",
+      "content": "No snippet is available for this page.",
+      "source": "gs://vca-tax-legal-storage/Phụ lục 2.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "4. Bao cao tong ket Luat thue TNCN",
+      "content": "... <b>0</b>,1%. Mặc dù Luật Chứng khoán năm 2019 quy định chứng khoán bao gồm cổ phiếu, trái phiếu, chứng khoán phái sinh và các loại chứng khoán khác. Tuy nhiên có&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/4. Bao cao tong ket Luat thue TNCN.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "1. To trinh Chinh phu du an Luat thue TNCN",
+      "content": "Đối với hoạt động chuyển nhượng chứng khoán, thu nhập chịu thuế được xác định là giá chuyển nhượng từng lần với thuế suất <b>0</b>,1%. Mặc dù Luật Chứng khoán năm&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/1. To trinh Chinh phu du an Luat thue TNCN.txt",
+      "score": 1.0
+    }
+  ],
+  "selected_documents": [],
+  "synthesized_response": "",
+  "verification_report": {},
+  "response_with_citations": "",
+  "citations": [],
+  "approval_status": "pending",
+  "current_step": 4
+}

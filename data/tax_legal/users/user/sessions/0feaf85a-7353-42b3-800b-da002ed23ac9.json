@@ -1,0 +1,77 @@
+{
+  "session_id": "0feaf85a-7353-42b3-800b-da002ed23ac9",
+  "user_id": "user",
+  "created_at": "2026-01-29T14:01:33.551700",
+  "original_request": "Vingroup exports software services to clients in the United States. What conditions must be satisfied to apply 0% VAT?",
+  "suggested_categories": [
+    "VAT",
+    "Customs",
+    "CIT"
+  ],
+  "confirmed_categories": [
+    "VAT",
+    "Customs",
+    "CIT"
+  ],
+  "past_responses_found": [],
+  "selected_past_response": null,
+  "selected_past_response_content": "",
+  "past_responses_suggested_files": [],
+  "documents_found": [],
+  "selected_documents": [],
+  "selected_file_contents": {},
+  "synthesized_response": "",
+  "verification_report": {},
+  "response_with_citations": "",
+  "citations": [],
+  "approval_status": "pending",
+  "current_step": 2,
+  "trajectory_id": "96d988e6-b685-449e-8fee-1612818bbf9e",
+  "trajectory_data": {
+    "trajectory_id": "96d988e6-b685-449e-8fee-1612818bbf9e",
+    "session_id": "0feaf85a-7353-42b3-800b-da002ed23ac9",
+    "steps": [
+      {
+        "step_number": 1,
+        "component": "categorizer",
+        "input_state": {
+          "request": "Vingroup exports software services to clients in the United States. What conditions must be satisfied to apply 0% VAT?"
+        },
+        "output_state": {
+          "categories": [
+            "VAT",
+            "Customs",
+            "CIT"
+          ]
+        },
+        "decision": "Categorized as ['VAT', 'Customs', 'CIT']",
+        "timestamp": "2026-01-29T14:01:33.584444",
+        "latency_ms": 32.0,
+        "retrieval_method": "file_system"
+      },
+      {
+        "step_number": 2,
+        "component": "searcher",
+        "input_state": {
+          "request": "Vingroup exports software services to clients in the United States. What conditions must be satisfied to apply 0% VAT?",
+          "categories": [
+            "VAT",
+            "Customs",
+            "CIT"
+          ]
+        },
+        "output_state": {
+          "past_responses_found": 0,
+          "filenames": []
+        },
+        "decision": "Found 0 past responses",
+        "timestamp": "2026-01-29T14:01:39.678358",
+        "latency_ms": 2.0,
+        "retrieval_method": "file_system"
+      }
+    ],
+    "final_outcome": "abandoned",
+    "created_at": "2026-01-29T14:01:33.551771",
+    "completed_at": null
+  }
+}

@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jupiter UI Enhancement Mockups</title>
+    <style>
+        /* Import Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+        /* Exact colors from your harvey-theme.css */
+        :root {
+            --bg-page: #FCFCF9;
+            --bg-input: #FFFFFF;
+            --bg-card: #FFFFFF;
+            --bg-sidebar: #F8F8F6;
+            --bg-hover: #F5F5F3;
+            --text-primary: #2D2D2D;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9CA3AF;
+            --border-light: #E8E8E8;
+            --border-medium: #D1D5DB;
+            --btn-primary-bg: #4A4A4A;
+            --color-success: #22C55E;
+            --color-success-light: #DCFCE7;
+            --accent-tan: #D4A574;
+            --accent-green: #10B981;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #1a1a2e;
+            color: white;
+            line-height: 1.6;
+        }
+
+        .mockup-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #D4A574, #E8C49A);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #9CA3AF;
+            margin-bottom: 50px;
+            font-size: 1.1rem;
+        }
+
+        .mockup-section {
+            margin-bottom: 80px;
+        }
+
+        .mockup-title {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #D4A574;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .mockup-title .number {
+            background: #D4A574;
+            color: #1a1a2e;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .mockup-description {
+            color: #9CA3AF;
+            margin-bottom: 25px;
+            max-width: 800px;
+        }
+
+        /* Browser Frame */
+        .browser-frame {
+            background: #2d2d3a;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .browser-header {
+            background: #3d3d4a;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .browser-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+
+        .browser-dot.red { background: #ff5f57; }
+        .browser-dot.yellow { background: #febc2e; }
+        .browser-dot.green { background: #28c840; }
+
+        .browser-url {
+            flex: 1;
+            background: #4d4d5a;
+            padding: 6px 12px;
+            border-radius: 6px;
+            color: #9CA3AF;
+            font-size: 0.85rem;
+            margin-left: 20px;
+        }
+
+        /* Jupiter UI Simulation */
+        .jupiter-ui {
+            background: var(--bg-page);
+            min-height: 500px;
+            display: flex;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 260px;
+            background: var(--bg-sidebar);
+            border-right: 1px solid var(--border-light);
+            padding: 16px;
+            flex-shrink: 0;
+        }
+
+        .sidebar-header {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-light);
+            margin-bottom: 12px;
+        }
+
+        .sidebar-header svg {
+            color: var(--text-secondary);
+        }
+
+        .sidebar-header span {
+            font-family: Georgia, serif;
+            font-size: 0.8125rem;
+            color: var(--text-primary);
+        }
+
+        .new-chat-btn {
+            width: 100%;
+            padding: 10px 14px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-medium);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-family: Georgia, serif;
+            font-size: 0.875rem;
+            color: var(--text-primary);
+            cursor: pointer;
+        }
+
+        /* Main Content */
+        .main-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            position: relative;
+        }
+
+        .jupiter-logo {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #D4A574 0%, #C4956A 50%, #B4855A 100%);
+            margin-bottom: 24px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .jupiter-logo::before {
+            content: '';
+            position: absolute;
+            top: 20%;
+            left: 10%;
+            width: 80%;
+            height: 8%;
+            background: rgba(255,255,255,0.3);
+            border-radius: 50%;
+            transform: rotate(-5deg);
+        }
+
+        .jupiter-logo::after {
+            content: '';
+            position: absolute;
+            top: 40%;
+            left: 5%;
+            width: 90%;
+            height: 6%;
+            background: rgba(180,133,90,0.5);
+            border-radius: 50%;
+        }
+
+        .greeting {
+            font-family: Georgia, serif;
+            font-size: 2rem;
+            color: var(--text-primary);
+            margin-bottom: 32px;
+            font-weight: 300;
+        }
+
+        .input-box {
+            width: 100%;
+            max-width: 540px;
+            padding: 12px 16px;
+            background: var(--bg-input);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+        }
+
+        .input-box input {
+            flex: 1;
+            border: none;
+            outline: none;
+            font-family: Georgia, serif;
+            font-size: 1rem;
+            color: var(--text-primary);
+            background: transparent;
+        }
+
+        .input-box input::placeholder {
+            color: var(--text-tertiary);
+        }
+
+        .send-btn {
+            padding: 8px 20px;
+            background: var(--btn-primary-bg);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-family: Georgia, serif;
+            font-size: 0.875rem;
+            cursor: pointer;
+        }
+
+        /* Progress Bar */
+        .progress-bar {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            padding: 12px 32px;
+            background: var(--bg-page);
+            border-bottom: 1px solid var(--border-light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0;
+        }
+
+        .progress-step {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .step-indicator {
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: Georgia, serif;
+            font-size: 0.75rem;
+            font-weight: 500;
+            background: var(--bg-sidebar);
+            color: var(--text-tertiary);
+            border: 1px solid var(--border-light);
+        }
+
+        .step-indicator.active {
+            background: var(--btn-primary-bg);
+            color: white;
+            border-color: var(--btn-primary-bg);
+        }
+
+        .step-indicator.completed {
+            background: var(--btn-primary-bg);
+            color: white;
+            border-color: var(--btn-primary-bg);
+        }
+
+        .step-label {
+            font-family: Georgia, serif;
+            font-size: 0.875rem;
+            color: var(--text-tertiary);
+        }
+
+        .step-label.active {
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .progress-connector {
+            width: 80px;
+            height: 1px;
+            background: var(--border-light);
+            margin: 0 8px;
+        }
+
+        /* NEW COMPONENTS - Highlights */
+        .highlight-box {
+            position: relative;
+        }
+
+        .highlight-box::before {
+            content: 'NEW';
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #D4A574;
+            color: #1a1a2e;
+            font-size: 0.6rem;
+            font-weight: 700;
+            padding: 2px 6px;
+            border-radius: 4px;
+            z-index: 10;
+        }
+
+        .highlight-glow {
+            box-shadow: 0 0 0 2px rgba(212, 165, 116, 0.3), 0 0 20px rgba(212, 165, 116, 0.15);
+        }
+
+        /* Idea 1: Knowledge Pulse */
+        .knowledge-pulse {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 14px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            font-family: Georgia, serif;
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .knowledge-pulse:hover {
+            background: var(--bg-hover);
+            border-color: var(--border-medium);
+        }
+
+        .pulse-dots {
+            display: flex;
+            gap: 4px;
+        }
+
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .pulse-dot.tan {
+            background: var(--accent-tan);
+            animation-delay: 0s;
+        }
+
+        .pulse-dot.green {
+            background: var(--accent-green);
+            animation-delay: 0.5s;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 0.4; transform: scale(0.9); }
+            50% { opacity: 1; transform: scale(1.1); }
+        }
+
+        .knowledge-expanded {
+            position: absolute;
+            bottom: 60px;
+            right: 20px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            padding: 16px;
+            min-width: 280px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .knowledge-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 0;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .knowledge-item:last-child {
+            border-bottom: none;
+        }
+
+        .knowledge-icon {
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+        }
+
+        .knowledge-icon.tan {
+            background: rgba(212, 165, 116, 0.15);
+            color: var(--accent-tan);
+        }
+
+        .knowledge-icon.green {
+            background: rgba(16, 185, 129, 0.15);
+            color: var(--accent-green);
+        }
+
+        .knowledge-text {
+            flex: 1;
+        }
+
+        .knowledge-title {
+            font-family: Georgia, serif;
+            font-size: 0.875rem;
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .knowledge-count {
+            font-size: 0.75rem;
+            color: var(--text-tertiary);
+        }
+
+        /* Idea 3: Human Authority Progress Steps */
+        .step-indicator.human {
+            position: relative;
+        }
+
+        .step-indicator.human::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 16px;
+            height: 3px;
+            background: var(--accent-tan);
+            border-radius: 2px;
+        }
+
+        .human-label {
+            font-size: 0.6rem;
+            color: var(--accent-tan);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-top: 4px;
+        }
+
+        /* Idea 4: Learning Indicator */
+        .learning-indicator {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 40px;
+            padding: 10px 16px;
+            background: rgba(212, 165, 116, 0.08);
+            border: 1px solid rgba(212, 165, 116, 0.2);
+            border-radius: 20px;
+            font-family: Georgia, serif;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+
+        .learning-icon {
+            font-size: 1rem;
+        }
+
+        .learning-text strong {
+            color: var(--text-primary);
+        }
+
+        /* Idea 6: Confidence Breadcrumb */
+        .confidence-breadcrumb {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            background: var(--bg-sidebar);
+            border-radius: 8px;
+            font-family: Georgia, serif;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+
+        .breadcrumb-dot {
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            background: var(--text-tertiary);
+        }
+
+        .breadcrumb-source {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .breadcrumb-source.tan { color: var(--accent-tan); }
+        .breadcrumb-source.green { color: var(--accent-green); }
+
+        /* Document Cards with Source Badge */
+        .document-card {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 14px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .doc-checkbox {
+            width: 20px;
+            height: 20px;
+            border: 2px solid var(--border-medium);
+            border-radius: 4px;
+            flex-shrink: 0;
+        }
+
+        .doc-checkbox.checked {
+            background: var(--btn-primary-bg);
+            border-color: var(--btn-primary-bg);
+        }
+
+        .doc-content {
+            flex: 1;
+        }
+
+        .doc-title {
+            font-family: Georgia, serif;
+            font-size: 0.9rem;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+        }
+
+        .source-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            font-weight: 500;
+        }
+
+        .source-badge.past-response {
+            background: rgba(212, 165, 116, 0.15);
+            color: #B8864A;
+        }
+
+        .source-badge.regulation {
+            background: rgba(16, 185, 129, 0.15);
+            color: #059669;
+        }
+
+        /* Messages */
+        .messages-container {
+            width: 100%;
+            max-width: 800px;
+            padding: 80px 20px 100px;
+        }
+
+        .message {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .message.user {
+            flex-direction: row-reverse;
+        }
+
+        .message-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .message-avatar.jupiter {
+            background: linear-gradient(135deg, #D4A574, #C4956A);
+            border-radius: 50%;
+        }
+
+        .message-avatar.user {
+            background: var(--bg-sidebar);
+            color: var(--text-secondary);
+            font-family: Georgia, serif;
+            font-size: 0.875rem;
+        }
+
+        .message-content {
+            max-width: 80%;
+        }
+
+        .message.user .message-content {
+            background: #F5F2ED;
+            padding: 12px 16px;
+            border-radius: 16px;
+        }
+
+        .message-text {
+            font-family: Georgia, serif;
+            font-size: 1rem;
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+
+        /* Annotations */
+        .annotation {
+            position: absolute;
+            background: #1a1a2e;
+            color: white;
+            padding: 12px 16px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            max-width: 250px;
+            border: 2px solid #D4A574;
+            z-index: 100;
+        }
+
+        .annotation::before {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 0;
+            border: 8px solid transparent;
+        }
+
+        .annotation.left::before {
+            right: -16px;
+            top: 50%;
+            transform: translateY(-50%);
+            border-left-color: #D4A574;
+        }
+
+        .annotation.right::before {
+            left: -16px;
+            top: 50%;
+            transform: translateY(-50%);
+            border-right-color: #D4A574;
+        }
+
+        .annotation.top::before {
+            bottom: -16px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-top-color: #D4A574;
+        }
+
+        .annotation.bottom::before {
+            top: -16px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-bottom-color: #D4A574;
+        }
+
+        /* Comparison View */
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .comparison-label {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #9CA3AF;
+            margin-bottom: 15px;
+            padding: 8px 16px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 20px;
+            display: inline-block;
+        }
+
+        .comparison-col {
+            text-align: center;
+        }
+
+        /* Response Draft */
+        .draft-container {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 16px;
+        }
+
+        .draft-header {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .draft-title {
+            font-family: Georgia, serif;
+            font-size: 1rem;
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .draft-content {
+            font-family: Georgia, serif;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            line-height: 1.7;
+        }
+
+        /* Toggle Switch for Ideas */
+        .idea-toggle {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .toggle-btn {
+            padding: 8px 16px;
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            border-radius: 20px;
+            color: white;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .toggle-btn:hover {
+            background: rgba(212, 165, 116, 0.2);
+            border-color: rgba(212, 165, 116, 0.4);
+        }
+
+        .toggle-btn.active {
+            background: #D4A574;
+            border-color: #D4A574;
+            color: #1a1a2e;
+        }
+
+        /* Divider */
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+            margin: 60px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="mockup-container">
+        <h1>Jupiter UI Enhancement Mockups</h1>
+        <p class="subtitle">Visual concepts integrated into your current design system</p>
+
+        <!-- MOCKUP 1: Welcome Screen with Knowledge Pulse + Learning Indicator -->
+        <div class="mockup-section">
+            <div class="mockup-title">
+                <span class="number">1</span>
+                Welcome Screen Enhancements
+            </div>
+            <p class="mockup-description">
+                <strong>Knowledge Pulse</strong> (bottom-right) shows database connections with subtle animation.
+                <strong>Learning Indicator</strong> (below input) builds trust by showing system improvement.
+                Both are non-intrusive and match your existing aesthetic.
+            </p>
+
+            <div class="browser-frame">
+                <div class="browser-header">
+                    <div class="browser-dot red"></div>
+                    <div class="browser-dot yellow"></div>
+                    <div class="browser-dot green"></div>
+                    <div class="browser-url">localhost:3000</div>
+                </div>
+                <div class="jupiter-ui">
+                    <div class="sidebar">
+                        <div class="sidebar-header">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            <span>History</span>
+                        </div>
+                        <button class="new-chat-btn">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                            </svg>
+                            New Chat
+                        </button>
+                    </div>
+                    <div class="main-content">
+                        <div class="jupiter-logo"></div>
+                        <div class="greeting">Good afternoon</div>
+                        <div class="input-box">
+                            <input type="text" placeholder="Ask Jupiter anything...">
+                            <button class="send-btn">Ask Jupiter</button>
+                        </div>
+
+                        <!-- NEW: Learning Indicator -->
+                        <div class="learning-indicator highlight-box highlight-glow">
+                            <span class="learning-icon">🧠</span>
+                            <span class="learning-text">Learning from <strong>47 approved memos</strong> · Patterns improve with each use</span>
+                        </div>
+
+                        <!-- NEW: Knowledge Pulse -->
+                        <div class="knowledge-pulse highlight-box highlight-glow">
+                            <div class="pulse-dots">
+                                <div class="pulse-dot tan"></div>
+                                <div class="pulse-dot green"></div>
+                            </div>
+                            <span>Knowledge Connected</span>
+                        </div>
+
+                        <!-- Expanded state (shown on hover) -->
+                        <div class="knowledge-expanded highlight-glow" style="display: block;">
+                            <div class="knowledge-item">
+                                <div class="knowledge-icon tan">📄</div>
+                                <div class="knowledge-text">
+                                    <div class="knowledge-title">KPMG Memoranda</div>
+                                    <div class="knowledge-count">27 past responses</div>
+                                </div>
+                            </div>
+                            <div class="knowledge-item">
+                                <div class="knowledge-icon green">📜</div>
+                                <div class="knowledge-text">
+                                    <div class="knowledge-title">Tax Regulations</div>
+                                    <div class="knowledge-count">3,400+ documents</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- MOCKUP 2: Progress Bar with Human Authority Indicators -->
+        <div class="mockup-section">
+            <div class="mockup-title">
+                <span class="number">2</span>
+                Human Authority Progress Bar
+            </div>
+            <p class="mockup-description">
+                Enhanced progress bar that visually distinguishes <strong>AI processing steps</strong> from
+                <strong>human decision points</strong>. Small tan underlines mark steps where YOU make the decisions.
+                Reinforces the human-in-the-loop philosophy without adding visual clutter.
+            </p>
+
+            <div class="comparison">
+                <div class="comparison-col">
+                    <div class="comparison-label">Current</div>
+                    <div class="browser-frame">
+                        <div class="browser-header">
+                            <div class="browser-dot red"></div>
+                            <div class="browser-dot yellow"></div>
+                            <div class="browser-dot green"></div>
+                            <div class="browser-url">localhost:3000</div>
+                        </div>
+                        <div style="background: var(--bg-page); padding: 20px;">
+                            <div style="display: flex; align-items: center; justify-content: center; gap: 0;">
+                                <div class="progress-step">
+                                    <div class="step-indicator completed">✓</div>
+                                    <span class="step-label">Categories</span>
+                                </div>
+                                <div class="progress-connector"></div>
+                                <div class="progress-step">
+                                    <div class="step-indicator active">2</div>
+                                    <span class="step-label active">Past Responses</span>
+                                </div>
+                                <div class="progress-connector"></div>
+                                <div class="progress-step">
+                                    <div class="step-indicator">3</div>
+                                    <span class="step-label">Documents</span>
+                                </div>
+                                <div class="progress-connector"></div>
+                                <div class="progress-step">
+                                    <div class="step-indicator">4</div>
+                                    <span class="step-label">Draft</span>
+                                </div>
+                                <div class="progress-connector"></div>
+                                <div class="progress-step">
+                                    <div class="step-indicator">5</div>
+                                    <span class="step-label">Final</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="comparison-col">
+                    <div class="comparison-label">Enhanced</div>
+                    <div class="browser-frame">
+                        <div class="browser-header">
+                            <div class="browser-dot red"></div>
+                            <div class="browser-dot yellow"></div>
+                            <div class="browser-dot green"></div>
+                            <div class="browser-url">localhost:3000</div>
+                        </div>
+                        <div style="background: var(--bg-page); padding: 20px;">
+                            <div style="display: flex; align-items: center; justify-content: center; gap: 0;">
+                                <div class="progress-step" style="flex-direction: column; align-items: center;">
+                                    <div style="display: flex; align-items: center; gap: 8px;">
+                                        <div class="step-indicator completed human">✓</div>
+                                        <span class="step-label">Categories</span>
+                                    </div>
+                                    <span class="human-label highlight-box">You decide</span>
+                                </div>
+                                <div class="progress-connector"></div>
+                                <div class="progress-step" style="flex-direction: column; align-items: center;">
+                                    <div style="display: flex; align-items: center; gap: 8px;">
+                                        <div class="step-indicator active human">2</div>
+                                        <span class="step-label active">Past Responses</span>
+                                    </div>
+                                    <span class="human-label highlight-box">You decide</span>
+                                </div>
+                                <div class="progress-connector"></div>
+                                <div class="progress-step" style="flex-direction: column; align-items: center;">
+                                    <div style="display: flex; align-items: center; gap: 8px;">
+                                        <div class="step-indicator human">3</div>
+                                        <span class="step-label">Documents</span>
+                                    </div>
+                                    <span class="human-label">You decide</span>
+                                </div>
+                                <div class="progress-connector"></div>
+                                <div class="progress-step">
+                                    <div class="step-indicator">4</div>
+                                    <span class="step-label">Draft</span>
+                                </div>
+                                <div class="progress-connector"></div>
+                                <div class="progress-step" style="flex-direction: column; align-items: center;">
+                                    <div style="display: flex; align-items: center; gap: 8px;">
+                                        <div class="step-indicator human">5</div>
+                                        <span class="step-label">Final</span>
+                                    </div>
+                                    <span class="human-label">You approve</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- MOCKUP 3: Source Badges on Document Cards -->
+        <div class="mockup-section">
+            <div class="mockup-title">
+                <span class="number">3</span>
+                Source Trail Badges
+            </div>
+            <p class="mockup-description">
+                Small, subtle badges on document cards showing where each document comes from.
+                <strong>Tan</strong> for KPMG past responses, <strong>Green</strong> for tax regulations.
+                Helps users understand the source at a glance without overwhelming the UI.
+            </p>
+
+            <div class="comparison">
+                <div class="comparison-col">
+                    <div class="comparison-label">Current</div>
+                    <div class="browser-frame">
+                        <div class="browser-header">
+                            <div class="browser-dot red"></div>
+                            <div class="browser-dot yellow"></div>
+                            <div class="browser-dot green"></div>
+                            <div class="browser-url">localhost:3000 - Past Responses</div>
+                        </div>
+                        <div style="background: var(--bg-page); padding: 30px;">
+                            <div class="document-card">
+                                <div class="doc-checkbox"></div>
+                                <div class="doc-content">
+                                    <div class="doc-title">TP Survey-Tri Ngo-Hai Anh Nguyen-EN-Final.md</div>
+                                </div>
+                            </div>
+                            <div class="document-card">
+                                <div class="doc-checkbox"></div>
+                                <div class="doc-content">
+                                    <div class="doc-title">TP analysis on losses-Ha Tran-Trang A.md</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="comparison-col">
+                    <div class="comparison-label">Enhanced</div>
+                    <div class="browser-frame">
+                        <div class="browser-header">
+                            <div class="browser-dot red"></div>
+                            <div class="browser-dot yellow"></div>
+                            <div class="browser-dot green"></div>
+                            <div class="browser-url">localhost:3000 - Past Responses</div>
+                        </div>
+                        <div style="background: var(--bg-page); padding: 30px;">
+                            <div class="document-card">
+                                <div class="doc-checkbox"></div>
+                                <div class="doc-content">
+                                    <div class="doc-title">TP Survey-Tri Ngo-Hai Anh Nguyen-EN-Final.md</div>
+                                    <span class="source-badge past-response highlight-box">📄 KPMG Memorandum</span>
+                                </div>
+                            </div>
+                            <div class="document-card">
+                                <div class="doc-checkbox"></div>
+                                <div class="doc-content">
+                                    <div class="doc-title">TP analysis on losses-Ha Tran-Trang A.md</div>
+                                    <span class="source-badge past-response highlight-box">📄 KPMG Memorandum</span>
+                                </div>
+                            </div>
+                            <div class="document-card" style="margin-top: 30px; border-top: 2px dashed var(--border-light); padding-top: 30px;">
+                                <div class="doc-checkbox"></div>
+                                <div class="doc-content">
+                                    <div class="doc-title">Circular 66-2010-TT-BTC - Transfer Pricing.md</div>
+                                    <span class="source-badge regulation highlight-box">📜 Tax Regulation</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- MOCKUP 4: Confidence Breadcrumb on Draft -->
+        <div class="mockup-section">
+            <div class="mockup-title">
+                <span class="number">4</span>
+                Confidence Breadcrumb
+            </div>
+            <p class="mockup-description">
+                When showing the draft response, a subtle breadcrumb shows exactly what sources informed it.
+                Builds trust through transparency. Clicking reveals the specific documents used.
+                This is the <strong>highest value, lowest complexity</strong> enhancement.
+            </p>
+
+            <div class="browser-frame">
+                <div class="browser-header">
+                    <div class="browser-dot red"></div>
+                    <div class="browser-dot yellow"></div>
+                    <div class="browser-dot green"></div>
+                    <div class="browser-url">localhost:3000 - Draft Response</div>
+                </div>
+                <div class="jupiter-ui" style="min-height: 400px;">
+                    <div class="sidebar">
+                        <div class="sidebar-header">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            <span>History</span>
+                        </div>
+                        <button class="new-chat-btn">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                            </svg>
+                            New Chat
+                        </button>
+                    </div>
+                    <div class="main-content" style="justify-content: flex-start; padding-top: 80px;">
+                        <!-- Progress bar -->
+                        <div class="progress-bar">
+                            <div class="progress-step">
+                                <div class="step-indicator completed">✓</div>
+                                <span class="step-label">Categories</span>
+                            </div>
+                            <div class="progress-connector"></div>
+                            <div class="progress-step">
+                                <div class="step-indicator completed">✓</div>
+                                <span class="step-label">Past Responses</span>
+                            </div>
+                            <div class="progress-connector"></div>
+                            <div class="progress-step">
+                                <div class="step-indicator completed">✓</div>
+                                <span class="step-label">Documents</span>
+                            </div>
+                            <div class="progress-connector"></div>
+                            <div class="progress-step">
+                                <div class="step-indicator active">4</div>
+                                <span class="step-label active">Draft</span>
+                            </div>
+                            <div class="progress-connector"></div>
+                            <div class="progress-step">
+                                <div class="step-indicator">5</div>
+                                <span class="step-label">Final</span>
+                            </div>
+                        </div>
+
+                        <div style="max-width: 700px; width: 100%; padding: 0 20px;">
+                            <div class="message" style="margin-bottom: 20px;">
+                                <div class="message-avatar jupiter"></div>
+                                <div class="message-content">
+                                    <div class="message-text">I've synthesized a draft response based on your selected sources:</div>
+
+                                    <!-- NEW: Confidence Breadcrumb -->
+                                    <div class="confidence-breadcrumb highlight-box highlight-glow" style="margin-top: 16px;">
+                                        <span>Based on:</span>
+                                        <span class="breadcrumb-source tan">📄 2 memoranda</span>
+                                        <div class="breadcrumb-dot"></div>
+                                        <span class="breadcrumb-source green">📜 3 regulations</span>
+                                        <span style="margin-left: auto; color: var(--text-tertiary); cursor: pointer;">View sources →</span>
+                                    </div>
+
+                                    <div class="draft-container">
+                                        <div class="draft-header">
+                                            <span class="draft-title">📝 Draft Response</span>
+                                        </div>
+                                        <div class="draft-content">
+                                            <p><strong>Transfer Pricing Requirements for Pharmaceutical Distribution in Vietnam</strong></p>
+                                            <p style="margin-top: 12px; color: var(--text-secondary);">
+                                                Under Circular 66/2010/TT-BTC and Decree 132/2020/ND-CP, pharmaceutical distribution entities in Vietnam must adhere to the arm's length principle for related-party transactions...
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- Summary -->
+        <div class="mockup-section" style="text-align: center;">
+            <h2 style="color: #D4A574; margin-bottom: 20px;">Implementation Priority</h2>
+            <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+                <div style="background: rgba(212, 165, 116, 0.1); padding: 20px 30px; border-radius: 12px; border: 1px solid rgba(212, 165, 116, 0.3);">
+                    <div style="font-size: 2rem; margin-bottom: 8px;">1️⃣</div>
+                    <div style="font-weight: 600; margin-bottom: 4px;">Confidence Breadcrumb</div>
+                    <div style="font-size: 0.85rem; color: #9CA3AF;">Highest value, minimal change</div>
+                </div>
+                <div style="background: rgba(255,255,255,0.05); padding: 20px 30px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);">
+                    <div style="font-size: 2rem; margin-bottom: 8px;">2️⃣</div>
+                    <div style="font-weight: 600; margin-bottom: 4px;">Human Authority Steps</div>
+                    <div style="font-size: 0.85rem; color: #9CA3AF;">Reinforces key philosophy</div>
+                </div>
+                <div style="background: rgba(255,255,255,0.05); padding: 20px 30px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);">
+                    <div style="font-size: 2rem; margin-bottom: 8px;">3️⃣</div>
+                    <div style="font-weight: 600; margin-bottom: 4px;">Learning Indicator</div>
+                    <div style="font-size: 0.85rem; color: #9CA3AF;">Builds trust over time</div>
+                </div>
+                <div style="background: rgba(255,255,255,0.05); padding: 20px 30px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);">
+                    <div style="font-size: 2rem; margin-bottom: 8px;">4️⃣</div>
+                    <div style="font-weight: 600; margin-bottom: 4px;">Source Badges</div>
+                    <div style="font-size: 0.85rem; color: #9CA3AF;">Adds clarity to documents</div>
+                </div>
+                <div style="background: rgba(255,255,255,0.05); padding: 20px 30px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);">
+                    <div style="font-size: 2rem; margin-bottom: 8px;">5️⃣</div>
+                    <div style="font-weight: 600; margin-bottom: 4px;">Knowledge Pulse</div>
+                    <div style="font-size: 0.85rem; color: #9CA3AF;">Nice ambient indicator</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

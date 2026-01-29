@@ -1,0 +1,94 @@
+{
+  "session_id": "eeeb6d51-f551-49bc-974c-28d41550772a",
+  "user_id": "user",
+  "created_at": "2026-01-25T09:01:13.330502",
+  "original_request": "Vingroup exports software services to clients in the United States. What conditions must be satisfied to apply 0% VAT?",
+  "suggested_categories": [
+    "VAT",
+    "Customs",
+    "CIT",
+    "PIT"
+  ],
+  "confirmed_categories": [
+    "VAT",
+    "Customs",
+    "CIT",
+    "PIT"
+  ],
+  "past_responses_found": [],
+  "selected_past_response": null,
+  "past_responses_suggested_files": [],
+  "documents_found": [
+    {
+      "filename": "10 - State Owned Enterprises",
+      "content": "This threshold <b>shall apply</b> to <b>state</b>-owned ... <b>of the</b> revenue <b>shall</b> ... Requests for such information <b>shall</b> indicate the enterprise, the products/<b>services</b>&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/10 - State Owned Enterprises.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "14 - Non-tariff barriers to trade and investment in renewable energy generation",
+      "content": "... <b>services</b>, a requirement which ... This Annex <b>shall apply</b> to measures which affect ... <b>conditions of the</b> international organizations or donors <b>apply</b>.",
+      "source": "gs://vca-tax-legal-storage/14 - Non-tariff barriers to trade and investment in renewable energy generation.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "2c - Annex Reduction and-or Elimination of Customs Duties",
+      "content": "... <b>0</b>% 1 ... The preferential customs duties indicated in the table above <b>shall apply</b> ... Any subsequent annual reduction <b>shall</b> take effect on 1 January <b>of the</b>&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/2c - Annex Reduction and-or Elimination of Customs Duties.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "11 - Competition Policy",
+      "content": "In principle, subsidies granted to enterprises providing goods or <b>services should</b> ... (4) The <b>application of the</b> rules in this Section <b>must</b> ... Article x.6 Specific&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/11 - Competition Policy.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "5 - Customs and Trade facilitation",
+      "content": "... <b>shall</b> ensure that its customs <b>shall apply</b> requirements and procedures that: 1. ... The Parties agree to adopt and <b>apply</b> their import, <b>export</b> ... Fees and charges&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/5 - Customs and Trade facilitation.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "17 - Institutional, general and final provisions",
+      "content": "... <b>of the</b> Trade Committee <b>shall apply</b> mutatis mutandis. ... any Member <b>State</b> or <b>States of the</b> Union. In the ... These restrictive measures <b>shall</b> respect the <b>conditions</b>&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/17 - Institutional, general and final provisions.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "Phụ lục 2",
+      "content": "No snippet is available for this page.",
+      "source": "gs://vca-tax-legal-storage/Phụ lục 2.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "4. Bao cao tong ket Luat thue TNCN",
+      "content": "... <b>0</b>,1%. Mặc dù Luật Chứng khoán năm 2019 quy định chứng khoán bao gồm cổ phiếu, trái phiếu, chứng khoán phái sinh và các loại chứng khoán khác. Tuy nhiên có&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/4. Bao cao tong ket Luat thue TNCN.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "1. To trinh Chinh phu du an Luat thue TNCN",
+      "content": "Đối với hoạt động chuyển nhượng chứng khoán, thu nhập chịu thuế được xác định là giá chuyển nhượng từng lần với thuế suất <b>0</b>,1%. Mặc dù Luật Chứng khoán năm&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/1. To trinh Chinh phu du an Luat thue TNCN.txt",
+      "score": 1.0
+    }
+  ],
+  "selected_documents": [
+    "10 - State Owned Enterprises",
+    "14 - Non-tariff barriers to trade and investment in renewable energy generation",
+    "2c - Annex Reduction and-or Elimination of Customs Duties",
+    "11 - Competition Policy",
+    "5 - Customs and Trade facilitation",
+    "17 - Institutional, general and final provisions",
+    "Phụ lục 2",
+    "4. Bao cao tong ket Luat thue TNCN",
+    "1. To trinh Chinh phu du an Luat thue TNCN"
+  ],
+  "synthesized_response": "As a Senior Tax Consultant at KPMG Vietnam, based on the provided regulations, Vingroup must satisfy the following conditions to apply the 0% Value Added Tax (VAT) rate on the export of software services to clients in the United States, as stipulated in Article 9, Section 1 of Circular 219/2013/TT-BTC:\n\n1.  **Contractual Basis:** The company must have a contract for the purchase and sale of goods or services, or for the processing, export, or provision of services to foreign organizations or individuals (Circular 219/2013/TT-BTC, Article 9, Section 1(a)).\n\n2.  **Payment Mechanism:** The company must have payment vouchers proving payment for the exported services via bank transfer or other non-cash payment methods specified by law (Circular 219/2013/TT-BTC, Article 9, Section 1(b)).\n\n3.  **Location of Consumption:** For the exported software services, besides the conditions above, documents must prove that the service was provided outside Vietnam or consumed outside Vietnam (Circular 219/2013/TT-BTC, Article 9, Section 1(c)).",
+  "verification_report": {},
+  "response_with_citations": "As a Senior Tax Consultant at KPMG Vietnam, based on the provided regulations, Vingroup must satisfy the following conditions to apply the 0% Value Added Tax (VAT) rate on the export of software services [Source: 5] to clients in the United States, as stipulated in Article 9, Section 1 of Circular 219/2013/TT-BTC:\n\n1.  **Contractual Basis:** The company must have a contract for the purchase and sale of goods or services, or for the processing, export [Source: 5], or provision of services to foreign organizations or individuals (Circular 219/2013/TT-BTC, Article 9, Section 1(a)).\n\n2.  **Payment Mechanism:** The company must have payment vouchers proving payment for the exported services via bank transfer or other non-cash payment methods specified by law (Circular 219/2013/TT-BTC, Article 9, Section 1(b)).\n\n3.  **Location of Consumption:** For the exported software services, besides the conditions above, documents must prove that the service was provided outside Vietnam or consumed outside Vietnam (Circular 219/2013/TT-BTC, Article 9, Section 1(c)).",
+  "citations": [],
+  "approval_status": "pending",
+  "current_step": 6
+}

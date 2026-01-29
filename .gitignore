@@ -1,37 +1,35 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.egg-info/
-.eggs/
-dist/
-build/
-
-# Virtual Environment
-.venv/
-venv/
-ENV/
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs
-logs/
-*.log
-
+# Archive
+# Data (optional - uncomment if data should not be in git)
 # Environment
+# IDE
+# Logs
+# OS
+# Python
+# Virtual Environment
+# data/
+*$py.class
+*.db
+*.egg-info/
+*.log
+*.py[cod]
+*.swo
+*.swp
+.DS_Store
+.archive/
+.eggs/
 .env
 .env.local
-
-# Data (optional - uncomment if data should not be in git)
-# data/
-
-# Archive
-.archive/
+.idea/
+.states
+.venv/
+.vscode/
+.web
+ENV/
+Thumbs.db
+__pycache__/
+assets/external/
+build/
+dist/
+logs/
+venv/
+apps/reflex_app_backup/

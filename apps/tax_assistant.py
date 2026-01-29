@@ -12,6 +12,10 @@ from pathlib import Path
 import uuid
 import json
 from datetime import datetime
+from dotenv import load_dotenv
+
+# Load environment variables (API keys, etc.)
+load_dotenv()
 
 # ============================================================================
 # IMPORTS - Clean package imports (no sys.path hacks needed)
@@ -187,7 +191,7 @@ with st.sidebar:
     # View logs
     st.markdown("---")
     if st.checkbox("📊 Show Logs"):
-        log_file = REPO_ROOT / "orchestrator" / "tax_workflow" / "frontend" / "streamlit_instance_info" / "logs" / "tax_app.log"
+        log_file = PROJECT_ROOT / "logs" / "tax_app.log"
         if log_file.exists():
             try:
                 recent_logs = tail_log_file(str(log_file), lines=20)
@@ -195,6 +199,7 @@ with st.sidebar:
                 st.code(recent_logs, language="text")
             except Exception as e:
                 st.warning(f"Could not load logs: {e}")
+
 
 # ============================================================================
 # STEP 1: REQUEST SUBMISSION & CATEGORIZATION
@@ -295,15 +300,17 @@ if st.session_state.workflow_stage == "step_2_search":
         try:            
             search_result = orchestrator.run_workflow(st.session_state.request_text, st.session_state.session_id, 'user', step=2, confirmed_categories=st.session_state.confirmed_categories)
 
-            if search_result.get('success'):
-                st.session_state.past_responses = search_result.get('output', {}).get('past_responses', [])
-                st.success(f"✓ Found {len(st.session_state.past_responses)} past responses")
+            # The output is now a list of dictionaries
+            if search_result.get('success') and search_result.get('output') is not None:
+                st.session_state.past_responses = search_result.get('output')
+                num_results = len(st.session_state.past_responses)
+                st.success(f"✓ Found {num_results} past responses")
                 st.session_state.workflow_stage = "step_2_review"
                 st.rerun()
             else:
                 st.warning(f"No past responses found: {search_result.get('error', '')}")
-                st.session_state.past_responses = []
-                st.session_state.workflow_stage = "step_4_recommend"
+                st.session_state.past_responses = [] # Set to empty list
+                st.session_state.workflow_stage = "step_4_recommend" # Skip review if no results
                 st.rerun()
         
         except Exception as e:
@@ -315,6 +322,23 @@ if st.session_state.workflow_stage == "step_2_search":
 # ============================================================================
 
 if st.session_state.workflow_stage == "step_2_review":
+    # --- GLOBAL DATA SANITIZATION ---
+    # Ensure all past responses are dictionaries before any UI code touches them
+    if "past_responses" in st.session_state and st.session_state.past_responses:
+        cleaned_responses = []
+        for i, r in enumerate(st.session_state.past_responses):
+            if isinstance(r, str):
+                cleaned_responses.append({
+                    "content": r,
+                    "filename": f"Response {i+1}",
+                    "title": f"Response {i+1}",
+                    "link": "#"
+                })
+            elif isinstance(r, dict):
+                cleaned_responses.append(r)
+        st.session_state.past_responses = cleaned_responses
+    # --------------------------------
+
     st.markdown("## Step 2/3: Review Past Responses")
     st.markdown("""
     <div class="user-boundary">
@@ -322,42 +346,39 @@ if st.session_state.workflow_stage == "step_2_review":
     </div>
     """, unsafe_allow_html=True)
 
-    if st.session_state.past_responses:
-        # === CONTENT PREVIEW SECTION ===
+    if st.session_state.past_responses: # This is now a clean list of dictionaries
         st.markdown("### 📄 Past Response Previews")
         st.markdown("*Preview the content of each past response before selecting*")
 
         for i, r in enumerate(st.session_state.past_responses):
             filename = r.get("filename", f"Response {i}")
-            with st.expander(f"📄 {filename}", expanded=False):
-                # Show full extracted content (up to 3000 chars from semantic extraction)
-                content = r.get("content", r.get("summary", "No content available"))
+            display_title = r.get("title", filename) 
+
+            with st.expander(f"📄 {display_title}", expanded=False):
+                content = r.get("content", "No content available")
                 content_len = len(content) if content else 0
                 st.markdown(f"**Relevant Content Extracted ({content_len} characters):**")
-                st.text(content)  # Clean text display, not JSON
+                st.text(content)
 
-                # Show metadata
                 st.markdown("---")
-                st.markdown(f"**Categories:** {', '.join(r.get('categories', []))}")
-                st.markdown(f"**Date Created:** {r.get('date_created', 'Unknown')}")
-                st.markdown(f"**Files Used:** {', '.join(r.get('files_used', []))}")
+                if r.get('source'):
+                    st.markdown(f"**Source:** `{r.get('source')}`")
+                st.markdown(f"**File:** `{r.get('filename', 'Unknown')}`")
 
         st.markdown("---")
-        # === END CONTENT PREVIEW SECTION ===
 
-        selected = st.multiselect(
+        selected_filenames = st.multiselect(
             "Select past responses to use:",
             options=[r.get("filename", f"Response {i}") for i, r in enumerate(st.session_state.past_responses)],
             key="past_responses_select"
         )
         
+        # This part should now work correctly
         st.session_state.selected_past_responses = [
-            st.session_state.past_responses[i]
-            for i, r in enumerate(st.session_state.past_responses)
-            if r.get("filename") in selected
+            r for r in st.session_state.past_responses if r.get('filename') in selected_filenames
         ]
     else:
-        st.info("No past responses to select from")
+        st.info("No past responses to select from.")
     
     col1, col2 = st.columns(2)
     with col1:

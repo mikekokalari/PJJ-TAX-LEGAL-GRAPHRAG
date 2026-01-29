@@ -1,161 +1,208 @@
-"""Progress Bar Component - Clean Professional Design."""
+"""Combined Header + Progress Bar - Premium Glassmorphic Design.
+
+This component merges the header and progress bar into a single unified
+glassmorphic bar for a cleaner, more professional look.
+"""
 
 import reflex as rx
 from ..state import TaxState
 
-# KPMG Brand Colors
-KPMG_NAVY = "#00338D"
-KPMG_PINK = "#E6007E"
-KPMG_PURPLE = "#6D2077"
+# Grey/Neutral Colors
+ACCENT_GREY = "#6B6B6B"
+ACCENT_GREY_LIGHT = "#9CA3AF"
 EMERALD = "#10B981"
+BG_PRIMARY = "#0a0a0a"
 
 
-def progress_step(step_num: int, name: str) -> rx.Component:
-    """Individual step indicator with clean styling."""
-    return rx.hstack(
+def progress_step_indicator(step_num: int) -> rx.Component:
+    """Compact step indicator with glow effect for current step."""
+    return rx.cond(
+        TaxState.current_step > step_num,
+        # Completed step - Emerald with checkmark
+        rx.box(
+            rx.icon("check", size=12, color="white"),
+            class_name="progress-step-completed",
+        ),
         rx.cond(
-            TaxState.current_step > step_num,
-            # Completed step - Emerald with checkmark
+            TaxState.current_step == step_num,
+            # Current step - Jupiter gradient with glow ring
             rx.box(
-                rx.icon("check", size=14, color="white"),
-                style={
-                    "width": "1.75rem",
-                    "height": "1.75rem",
-                    "border-radius": "9999px",
-                    "background": EMERALD,
-                    "display": "flex",
-                    "align-items": "center",
-                    "justify-content": "center",
-                },
-            ),
-            rx.cond(
-                TaxState.current_step == step_num,
-                # Current step - Pink with ring
-                rx.box(
-                    rx.text(
-                        str(step_num),
-                        style={
-                            "font-size": "0.75rem",
-                            "font-weight": "700",
-                            "color": "white",
-                        },
-                    ),
+                rx.text(
+                    str(step_num),
                     style={
-                        "width": "1.75rem",
-                        "height": "1.75rem",
-                        "border-radius": "9999px",
-                        "background": KPMG_PINK,
-                        "display": "flex",
-                        "align-items": "center",
-                        "justify-content": "center",
-                        "box-shadow": f"0 0 0 3px rgba(230, 0, 126, 0.3)",
+                        "font-size": "0.7rem",
+                        "font-weight": "700",
+                        "color": BG_PRIMARY,
                     },
                 ),
-                # Future step - Outline
-                rx.box(
-                    rx.text(
-                        str(step_num),
-                        style={
-                            "font-size": "0.75rem",
-                            "font-weight": "500",
-                            "color": "rgba(255, 255, 255, 0.5)",
-                        },
-                    ),
-                    style={
-                        "width": "1.75rem",
-                        "height": "1.75rem",
-                        "border-radius": "9999px",
-                        "background": "transparent",
-                        "border": "2px solid rgba(255, 255, 255, 0.3)",
-                        "display": "flex",
-                        "align-items": "center",
-                        "justify-content": "center",
-                    },
-                ),
+                class_name="progress-step-current",
             ),
-        ),
-        rx.text(
-            name,
-            style=rx.cond(
-                TaxState.current_step == step_num,
-                {
-                    "font-size": "0.8rem",
-                    "font-weight": "600",
-                    "color": "white",
-                },
-                rx.cond(
-                    TaxState.current_step > step_num,
-                    {
-                        "font-size": "0.8rem",
+            # Future step - Subtle outline
+            rx.box(
+                rx.text(
+                    str(step_num),
+                    style={
+                        "font-size": "0.7rem",
                         "font-weight": "500",
-                        "color": EMERALD,
-                    },
-                    {
-                        "font-size": "0.8rem",
-                        "color": "rgba(255, 255, 255, 0.5)",
+                        "color": "rgba(255, 255, 255, 0.4)",
                     },
                 ),
+                class_name="progress-step-future",
             ),
         ),
-        spacing="2",
-        align="center",
     )
 
 
 def progress_connector(step_num: int) -> rx.Component:
-    """Connecting line between steps."""
+    """Animated connecting line between steps."""
     return rx.box(
-        style=rx.cond(
+        class_name=rx.cond(
             TaxState.current_step > step_num,
-            {
-                "width": "1.5rem",
-                "height": "2px",
-                "background": EMERALD,
-            },
-            {
-                "width": "1.5rem",
-                "height": "2px",
-                "background": "rgba(255, 255, 255, 0.2)",
-            },
+            "progress-connector progress-connector-completed",
+            "progress-connector",
         ),
     )
 
 
-def progress_bar() -> rx.Component:
-    """Horizontal progress bar - transparent on navy background."""
-    steps = [
-        (1, "Question"),
-        (2, "Categories"),
-        (3, "Past Responses"),
-        (4, "Documents"),
-        (5, "Review"),
-        (6, "Complete"),
-    ]
+def combined_header_bar() -> rx.Component:
+    """Premium combined header + progress bar.
+
+    Single unified glassmorphic bar with:
+    - Logo and title on the left
+    - Progress steps in the center
+    - Step badge and reset button on the right
+    """
+    steps = [1, 2, 3, 4, 5, 6]
 
     return rx.box(
         rx.hstack(
-            *[
-                rx.fragment(
-                    progress_step(num, name),
-                    rx.cond(
-                        num < 6,
-                        progress_connector(num),
-                        rx.fragment(),
+            # LEFT: Logo and title
+            rx.hstack(
+                # Jupiter Logo
+                rx.box(
+                    rx.text(
+                        "J",
+                        style={
+                            "font-size": "1.25rem",
+                            "font-weight": "800",
+                            "color": BG_PRIMARY,
+                        },
                     ),
-                )
-                for num, name in steps
-            ],
-            spacing="1",
+                    class_name="header-logo",
+                ),
+                # Title
+                rx.vstack(
+                    rx.text(
+                        "Tax Workflow",
+                        style={
+                            "font-weight": "700",
+                            "font-size": "0.95rem",
+                            "color": "white",
+                            "letter-spacing": "-0.025em",
+                            "line-height": "1.2",
+                        },
+                    ),
+                    rx.text(
+                        "System",
+                        style={
+                            "font-size": "0.75rem",
+                            "color": ACCENT_GREY_LIGHT,
+                            "font-weight": "500",
+                            "line-height": "1",
+                        },
+                    ),
+                    spacing="0",
+                    align="start",
+                ),
+                spacing="3",
+                align="center",
+            ),
+
+            # CENTER: Progress steps
+            rx.hstack(
+                *[
+                    rx.fragment(
+                        progress_step_indicator(num),
+                        rx.cond(
+                            num < 6,
+                            progress_connector(num),
+                            rx.fragment(),
+                        ),
+                    )
+                    for num in steps
+                ],
+                spacing="0",
+                align="center",
+                class_name="progress-steps-container",
+            ),
+
+            # RIGHT: Step badge and reset
+            rx.hstack(
+                # Current step badge
+                rx.box(
+                    rx.hstack(
+                        rx.text(
+                            f"Step {TaxState.current_step}",
+                            style={
+                                "font-size": "0.8rem",
+                                "font-weight": "700",
+                                "color": BG_PRIMARY,
+                            },
+                        ),
+                        rx.text(
+                            "·",
+                            style={
+                                "font-size": "0.8rem",
+                                "color": "rgba(10, 10, 10, 0.5)",
+                            },
+                        ),
+                        rx.text(
+                            TaxState.current_step_name,
+                            style={
+                                "font-size": "0.8rem",
+                                "color": "rgba(10, 10, 10, 0.8)",
+                            },
+                        ),
+                        spacing="1",
+                        align="center",
+                    ),
+                    class_name="step-badge",
+                ),
+                # Reset button
+                rx.el.button(
+                    rx.hstack(
+                        rx.icon("rotate-ccw", size=14),
+                        spacing="1",
+                        align="center",
+                    ),
+                    on_click=TaxState.reset_workflow,
+                    class_name="header-reset-btn",
+                    title="Reset Workflow",
+                ),
+                spacing="3",
+                align="center",
+            ),
+
+            justify="between",
             align="center",
-            justify="center",
-            wrap="wrap",
-            style={"gap": "0.25rem"},
+            width="100%",
+            style={
+                "max-width": "90rem",
+                "margin": "0 auto",
+                "padding": "0 1.5rem",
+            },
         ),
-        style={
-            "flex": "0 0 auto",
-            "padding": "0.75rem 1rem",
-            "background": "rgba(0, 20, 60, 0.5)",
-            "backdrop-filter": "blur(8px)",
-            "border-bottom": "1px solid rgba(255, 255, 255, 0.05)",
-        },
+        class_name="workflow-header-bar",
     )
+
+
+# Keep the old progress_bar function for backward compatibility during transition
+def progress_bar() -> rx.Component:
+    """Legacy progress bar - now part of combined_header_bar()."""
+    return rx.fragment()  # Empty - functionality moved to combined_header_bar
+
+
+# Keep the old header import working
+def header() -> rx.Component:
+    """Legacy header - now part of combined_header_bar()."""
+    return rx.fragment()  # Empty - functionality moved to combined_header_bar

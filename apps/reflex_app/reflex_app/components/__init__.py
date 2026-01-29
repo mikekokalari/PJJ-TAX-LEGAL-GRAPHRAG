@@ -1,5 +1,6 @@
 """Tax Workflow UI Components."""
 
+from .landing import landing_page
 from .step_1 import step_1
 from .step_2 import step_2
 from .step_3 import step_3
@@ -10,6 +11,7 @@ from .header import header
 from .progress import progress_bar
 
 __all__ = [
+    "landing_page",
     "step_1",
     "step_2",
     "step_3",

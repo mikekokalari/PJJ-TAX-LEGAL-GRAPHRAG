@@ -1,0 +1,25 @@
+{
+  "session_id": "24cda421-05ad-40aa-9d89-7ffabd67fd15",
+  "user_id": "user",
+  "created_at": "2026-01-04T17:16:05.008006",
+  "original_request": "Vingroup exports software services to clients in the United States. What conditions must be satisfied to apply 0% VAT?",
+  "suggested_categories": [
+    "VAT",
+    "DTA"
+  ],
+  "confirmed_categories": [
+    "VAT",
+    "DTA"
+  ],
+  "past_responses_found": [],
+  "selected_past_response": null,
+  "past_responses_suggested_files": [],
+  "documents_found": [],
+  "selected_documents": [],
+  "synthesized_response": "",
+  "verification_report": {},
+  "response_with_citations": "",
+  "citations": [],
+  "approval_status": "pending",
+  "current_step": 4
+}

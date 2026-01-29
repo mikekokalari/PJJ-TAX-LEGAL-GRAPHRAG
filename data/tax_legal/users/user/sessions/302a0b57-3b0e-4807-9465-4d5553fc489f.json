@@ -1,0 +1,88 @@
+{
+  "session_id": "302a0b57-3b0e-4807-9465-4d5553fc489f",
+  "user_id": "user",
+  "created_at": "2026-01-25T08:39:23.383644",
+  "original_request": "Vingroup exports software services to clients in the United States. What conditions must be satisfied to apply 0% VAT?",
+  "suggested_categories": [
+    "VAT",
+    "CIT",
+    "DTA"
+  ],
+  "confirmed_categories": [],
+  "past_responses_found": [],
+  "selected_past_response": null,
+  "past_responses_suggested_files": [],
+  "documents_found": [
+    {
+      "filename": "2c - Annex Reduction and-or Elimination of Customs Duties",
+      "content": "... <b>apply</b> to the reduction and/or elimination of customs duties on originating goods from the other Party set out in each Party&#39;s Schedule in this Annex&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/2c - Annex Reduction and-or Elimination of Customs Duties.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "14 - Non-tariff barriers to trade and investment in renewable energy generation",
+      "content": "... <b>conditions</b> of the international organizations or donors <b>apply</b>. ARTICLE 4: PRINCIPLES (1) A Party shall: (a) (b) refrain from adopting measures providing for&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/14 - Non-tariff barriers to trade and investment in renewable energy generation.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "10 - State Owned Enterprises",
+      "content": "... <b>apply</b>: (a) “State-owned enterprise” means an ... <b>conditions</b> of purchase or sale; or other factors ... <b>services</b> and investment Chapters (Scope)]. 2&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/10 - State Owned Enterprises.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "11 - Competition Policy",
+      "content": "... <b>conditions</b> set out in this Section, includes the ... <b>apply</b> to fisheries subsidies and subsidies ... <b>services</b> sectors: telecommunications, banking&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/11 - Competition Policy.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "Phụ lục 2",
+      "content": "No snippet is available for this page.",
+      "source": "gs://vca-tax-legal-storage/Phụ lục 2.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "1. To trinh Chinh phu du an Luat thue TNCN",
+      "content": "Đối với hoạt động chuyển nhượng chứng khoán, thu nhập chịu thuế được xác định là giá chuyển nhượng từng lần với thuế suất <b>0</b>,1%. Mặc dù Luật Chứng khoán năm&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/1. To trinh Chinh phu du an Luat thue TNCN.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "4. Bao cao tong ket Luat thue TNCN",
+      "content": "... <b>0</b>,1%. Mặc dù Luật Chứng khoán năm 2019 quy định chứng khoán bao gồm cổ phiếu, trái phiếu, chứng khoán phái sinh và các loại chứng khoán khác. Tuy nhiên có&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/4. Bao cao tong ket Luat thue TNCN.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "5 - Customs and Trade facilitation",
+      "content": "... <b>apply</b> requirements and procedures that: 1. provide for the release of goods within a period no greater than that required to ensure compliance with its&nbsp;...",
+      "source": "gs://vca-tax-legal-storage/5 - Customs and Trade facilitation.txt",
+      "score": 1.0
+    },
+    {
+      "filename": "17 - Institutional, general and final provisions",
+      "content": "... <b>Services</b>, Investment and Government Procurement ... <b>apply</b> mutatis mutandis. The specialised ... <b>States</b> under any tax agreement between Vietnam and 4 نه 3.",
+      "source": "gs://vca-tax-legal-storage/17 - Institutional, general and final provisions.txt",
+      "score": 1.0
+    }
+  ],
+  "selected_documents": [
+    "10 - State Owned Enterprises",
+    "14 - Non-tariff barriers to trade and investment in renewable energy generation",
+    "2c - Annex Reduction and-or Elimination of Customs Duties",
+    "11 - Competition Policy",
+    "5 - Customs and Trade facilitation",
+    "17 - Institutional, general and final provisions",
+    "Phụ lục 2",
+    "4. Bao cao tong ket Luat thue TNCN",
+    "1. To trinh Chinh phu du an Luat thue TNCN"
+  ],
+  "synthesized_response": "Based on the context provided, to apply the 0% Value Added Tax (VAT) rate for the export of software services to clients in the United States, Vingroup must satisfy the following two mandatory conditions, as stipulated in Article 9, Clause 2 of Circular 219/2013/TT-BTC:\n\n1.  **Contractual Requirement:** The taxpayer must have a contract for providing services to an overseas organization or individual.\n2.  **Payment and Documentation:** The taxpayer must have bank payment receipts for the service exports and other necessary documents as prescribed by law.",
+  "verification_report": {},
+  "response_with_citations": "Based on the context provided, to apply the 0% Value Added Tax (VAT) rate [Source: 2c] [Source: 5] for the export of software services [Source: 10] to clients in the United States, Vingroup must satisfy the following two mandatory conditions, as stipulated in Article 9, Clause 2 of Circular 219/2013/TT-BTC [Source: 14] [Source: 17]:\n\n1.  **Contractual Requirement:** The taxpayer must have a contract for providing services [Source: 10] to an overseas organization or individual [Source: 14].\n2.  **Payment and Documentation:** The taxpayer must have bank payment receipts for the service exports and other necessary documents as prescribed by law [Source: 5] [Source: 17] [Source: 14].",
+  "citations": [],
+  "approval_status": "pending",
+  "current_step": 4
+}

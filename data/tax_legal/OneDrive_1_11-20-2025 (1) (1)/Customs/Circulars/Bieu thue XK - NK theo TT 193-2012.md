@@ -1,0 +1,4678 @@
+---
+title: 'Bieu Thue Xk   Nk Theo Tt 193 2012'
+source_path: 'OneDrive_1_11-20-2025 (1) (1)\Customs\Circulars\Bieu thue XK - NK theo TT 193-2012.docx'
+language: 'vi'
+docai_status: 'success_direct_extraction'
+---
+
+PHỤ LỤC I
+
+BIỂU THUẾ XUẤT KHẨU THEO DANH MỤC MẶT HÀNG CHỊU THUẾ
+(Ban hành kèm theo Thông tư số 193/2012/TT-BTC ngày 15/11/2012 của Bộ Tài chính)
+
+PHỤ LỤC II
+
+BIỂU THUẾ NHẬP KHẨU ƯU ĐÃI THEO DANH MỤC MẶT HÀNG CHỊU THUẾ
+(Ban hành kèm theo Thông tư số 193/2012/TT-BTC ngày 15/11/2012 của Bộ Tài chính)
+
+Mục I. THUẾ SUẤT THUẾ NHẬP KHẨU ƯU ĐÃI ÁP DỤNG ĐỐI VỚI 97 CHƯƠNG THEO DANH MỤC HÀNG HOÁ NHẬP KHẨU VIỆT NAM
+
+Phần I
+
+ĐỘNG VẬT SỐNG; CÁC SẢN PHẨM TỪ ĐỘNG VẬT
+
+Chú giải.
+
+1. Trong phần này, khi đề cập đến một giống hoặc một loài động vật, trừ khi có yêu cầu khác, cần phải kể đến cả giống hoặc loài động vật đó còn non.
+
+2. Trừ khi có yêu cầu khác, trong toàn bộ Danh mục này bất cứ đề cập nào liên quan đến các sản phẩm "được làm khô" cũng bao gồm các sản phẩm được khử nước, làm bay hơi hoặc làm khô bằng đông lạnh.
+
+Chương 1
+
+ĐỘNG VẬT SỐNG
+
+Chú giải.
+
+1. Chương này bao gồm tất cả các loại động vật sống trừ:
+
+(a) Cá và động vật giáp xác, động vật thân mềm và động vật thuỷ sinh không xương sống khác, thuộc nhóm 03.01, 03.06, 03.07 hoặc 03.08;
+
+(b) Vi sinh vật nuôi cấy và các sản phẩm khác thuộc nhóm 30.02; và 
+
+(c) Động vật thuộc nhóm 95.08.
+
+Chương 2
+
+THỊT VÀ PHỤ PHẨM DẠNG THỊT ĂN ĐƯỢC SAU GIẾT MỔ
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Những sản phẩm thuộc loại đã được mô tả trong các nhóm 02.01 đến 02.08 hoặc 02.10, nhưng không thích hợp làm thứcăn cho người;
+
+(b) Ruột, bong bóng hoặc dạ dày của động vật (nhóm 05.04) hoặc tiết động vật (nhóm 05.11 hoặc 30.02); hoặc 
+
+(c) Mỡ động vật, trừ các sản phẩm của nhóm 02.09 (Chương 15).
+
+Chương 3
+
+CÁ VÀ ĐỘNG VẬT GIÁP XÁC, ĐỘNG VẬT THÂN MỀM VÀ ĐỘNG VẬT THUỶ SINH KHÔNG XƯƠNG SỐNG KHÁC
+
+Chú giải
+
+1. Chương này không bao gồm:
+
+(a) Động vật có vú thuộc nhóm 01.06;
+
+(b) Thịt của động vật có vú thuộc nhóm 01.06 (nhóm 02.08 hoặc 02.10);
+
+(c) Cá (kể cả gan, sẹ và bọc trứng cá) hoặc động vật giáp xác, động vật thân mềm hay động vật thuỷ sinh không xương sống khác, đã chết và không thích hợp dùng làm thức ăn cho người hoặc vì lý do chủng loại hoặc vì trạng thái của chúng (Chương 5); các loại bột mịn, bột thô hoặc bột viên làm từ cá hoặc động vật giáp xác, động vật thân mềm hoặc động vật thuỷ sinh không xương sống khác, không thích hợp dùng làm thức ăn cho người (nhóm 23.01); hoặc 
+
+(d) Trứng cá tầm muối hoặc các sản phẩm thay thế trứng cá tầm muối từ trứng cá (nhóm 16.04).
+
+2. Trong Chương này khái niệm "bột viên" có nghĩa là các sản phẩm được liên kết hoặc bằng cách nén trực tiếp hoặc bằng cách cho thêm một lượng nhỏ chất kết dính.
+
+Chương 4
+
+SẢN PHẨM BƠ SỮA; TRỨNG CHIM VÀ TRỨNG GIA CẦM; MẬT ONG TỰ NHIÊN; SẢN PHẨM ĂN ĐƯỢC GỐC ĐỘNG VẬT, CHƯA ĐƯỢC CHI TIẾT HOẶC GHI Ở NƠI KHÁC 
+
+Chú giải.
+
+1. Khái niệm "sữa" được hiểu là sữa còn nguyên kem hoặc sữa đã tách kem một phần hoặc toàn bộ.
+
+2. Theo mục đích của nhóm 04.05:
+
+(a) Khái niệm "bơ" được hiểu là bơ tự nhiên, bơ whey hoặc bơ phối chế lại (tươi, muối hoặc bơ trở mùi, kể cả bơ đã đóng hộp) được tách từ sữa, với hàm lượng chất béo sữa từ 80% trở lên nhưng không quá 95% tính theo trọng lượng, có hàm lượng chất khô không có chất béo tối đa là 2% và hàm lượng nước tối đa là 16% tính theo trọng lượng. Bơ không chứa chất nhũ hoá, nhưng có thể chứa natri clorua, chất màu thực phẩm, muối làm trung hoà và vi khuẩn vô hại nuôi cấy để tạo ra axit lactic.
+
+(b) Khái niệm "chất phết từ bơ sữa" nghĩa là chất ở dạng nhũ tương nước trong dầu có thể phết lên bánh, chứa chất béo sữa như là chất béo duy nhất trong sản phẩm, với hàm lượng chất béo từ 39% trở lên nhưng không quá 80% tính theo trọng lượng.
+
+3. Các sản phẩm thu được từ quá trình cô đặc whey có pha thêm sữa hoặc chất béo của sữa được phân loại như phomat trong nhóm 04.06 nếu có đủ ba tiêu chuẩn sau:
+
+(a) hàm lượng chất béo của sữa, chiếm từ 5% trở lên, tính theo trọng lượng ở thể khô;
+
+(b) hàm lượng chất khô, tối thiểu là 70% nhưng không quá 85%, tính theo trọng lượng; và 
+
+(c) sản phẩm được đóng khuôn hoặc có thể được đóng khuôn.
+
+4. Chương này không bao gồm:
+
+(a) Các sản phẩm thu được từ whey, có hàm lượng lactoza khan chiếm trên 95%, tính theo trọng lượng ở thể khô (nhóm 17.02); hoặc
+
+(b) Albumin (kể cả dịch cô đặc từ hai hay nhiều whey protein, có hàm lượng whey protein chiếm trên 80% tính theo trọng lượng ở thể khô) (nhóm 35.02) hoặc globulin (nhóm 35.04).
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của phân nhóm 0404.10, khái niệm "whey đã được cải biến" là các sản phẩm bao gồm các thành phần whey, nghĩa là whey đã tách toàn bộ hoặc một phần lactoza, prot ein hoặc chất khoáng, whey đã thêm các thành phần whey tự nhiên, và các sản phẩm thu được bằng cách pha trộn các thành phần whey tự nhiên.
+
+2. Theo mục đích của phân nhóm 0405.10, khái niệm "bơ" không bao gồm bơ khử nước hoặc ghee (phân nhóm 0405.90).
+
+Chú giải mặt hàng.
+
+1. Nhóm 0402: Sữa bột nguyên kem và sữa đã tách kem một phần hoặc toàn bộ, có thể pha thêm đường hoặc chất ngọt khác. Ngoài những thành phần sữa tự nhiên, sữa thuộc nhóm này có thể chứa một lượng nhỏ chất ổn định (như phốt phát disodique, citrat trisodique và clorua canxi) hoặc lượng rất nhỏ tác nhân chất chống ô xi hoá, chất chống đóng bánh (như phốt pho lipid, đioxit silic không định hình) hoặc bổ sung thêm vitamin (các thành phần thêm như vitamin, khoáng chất là chất có sẵn trong sữa tự nhiên), hay có thể chứa lượng nhỏ các chất hoá học như cacbonat natri) cần thiết trong chế biến và cũng có thể thêm một lượng nhỏ tinh bột để giữ sữa ở trạng thái vật lý bình thường (không quá 5% trọng lượng).
+
+Chương 5
+
+SẢN PHẨM GỐC ĐỘNG VẬT, CHƯA ĐƯỢC CHI TIẾT HOẶC GHI Ở CÁC NƠI KHÁC
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Các sản phẩm ăn được (trừ ruột, bong bóng và dạ dày của động vật, nguyên dạng và các mảnh của chúng, và tiết động vật, ở dạng lỏng hoặc khô);
+
+(b) Da hoặc da sống (kể cả da lông) trừ các hàng hoá thuộc nhóm 05.05 và các đầu mẩu và phế liệu tương tự từ da hoặc da sống thô thuộc nhóm 05.11 (Chương 41 hoặc 43);
+
+(c) Vật liệu dệt gốc động vật, trừ lông đ uôi hoặc bờm ngự a và phế liệu lông đuôi hoặc bờm ngự a (Phần XI); hoặc
+
+(d) Túm hoặc búi đã chuẩn bị sẵn để làm chổi hoặc bàn chải (nhóm 96.03).
+
+2. Theo mục đích của nhóm 05.01, việc phân loại tóc theo độ dài (với điều kiện là Chưa sắp xếp theo đầu và đuôi với nhau) sẽ không được coi là gia công.
+
+3. Trong toàn bộ Danh mục này, ngà voi, sừng hà mã, sừng con moóc (hải mã), sừng kỳ lân biển và răng nanh lợn lòi đực, sừng tê giác và r ăng của các loài động vật đều được coi là "ngà".
+
+4. Trong toàn bộ Danh mục này, khái niệm "lông đuôi hoặc bờm ngựa" để chỉ lông đuôi hoặc bờm của ngựa hay động vật họ trâu bò.
+
+Phần II
+
+CÁC SẢN PHẨM THỰC VẬT
+
+Chú giải.
+
+1. Trong Phần này khái niệm “bột viên ” có nghĩa là những sản phẩm được liên kết bằng cách nén trực tiếp hoặc thêm chất dính với hàm lượng không quá 3% tính theo trọng lượng.
+
+Chương 6
+
+CÂY SỐNG VÀ CÁC LOẠI CÂY TRỒNG KHÁC; CỦ, RỄ VÀ LOẠI TƯƠNG TỰ; CÀNH HOA VÀ CÀNH LÁ TRANG TRÍ
+
+Chú giải.
+
+1. Theo phần 2 của tên nhóm 06.01, Chương này chỉ bao gồm cây sống và các sản phẩm (kể cả cây giống từ hạt) thường được cung cấp bởi người trồng hoa hoặc người làm vườn ươm cây để trồng hay trang trí; tuy nhiên Chương này không bao gồm khoai tây, hành tây, hành, hẹ, tỏi hoặc các sản phẩm khác thuộc Chương 7.
+
+2. Khi xem xét một mặt hàng nào đó trong nhóm 06.03 hoặc 06.04 phải kể đến những mặt hàng như lẵng hoa, bó hoa, vòng hoa và các sản phẩm tương tự được làm toàn bộ hoặc một phần bằng các vật liệu nêu trong nhóm, không tính đến những đồ phụ trợ làm bằng vật liệu khác. Tuy nhiên, các nhóm này không bao gồm các tác phẩm ghép hay phù điêu trang trí tương tự thuộc nhóm 97.01.
+
+Chương 7
+
+RAU VÀ MỘT SỐ LOẠI CỦ, THÂN CỦ VÀ RỄ ĂN ĐƯỢC
+
+Chú giải.
+
+1. Chương này không bao gồm các sản phẩm thức ăn cho gia súc thuộc nhóm 12.14.
+
+2. Trong các nhóm 07.09, 07.10, 07.11 và 07.12, từ “rau ” bao gồm các loại nấm, nấm cục (nấm củ) ăn được, ôliu, nụ bạch hoa, bí, bí ngô, cà tím, ngô ngọt (Zeamaysvar. saccharata), quả thuộc chi Capsicum hoặc thuộc chi Pimenta, rau thì là, rau mùi tây, rau mùi, rau ngải giấm, cải xoong và kinh giới ngọt (Majorana hortensis hoặc Origanummajorana).
+
+3. Nhóm 07.12 bao gồm tất cả các loại rau khô từ các loại rau thuộc các nhóm từ 07.01 đến 07.11, trừ:
+
+(a) các loại rau đậu khô, đã bóc vỏ (nhóm 07.13);
+
+(b) ngô ngọt ở các dạng được nêu trong các nhóm từ 11.02 đến 11.04;
+
+(c) bột, bột thô, bột mịn, mảnh lát, hạt và bột viên của khoai tây (nhóm 11.05);
+
+(d) bột, bột thô và bột mịn của các loại rau đậu khô thuộc nhóm 07.13 (nhóm 11.06).
+
+4. Tuy nhiên, Chương này không bao gồm các loại ớt thuộc chi Capsicum hoặc chi Pimenta được làm khô hoặc xay hoặc nghiền (nhóm 09.04).
+
+Chương 8
+
+QUẢ VÀ QUẢ HẠCHĂN ĐƯỢC; VỎ QUẢ THUỘC HỌ CAM QUÝT HOẶC CÁC LOẠI DƯA
+
+Chú giải.
+
+1. Chương này không bao gồm các loại quả hạch hoặc quả không ăn được.
+
+2. Quả và quả hạch ướp lạnh được xếp cùng nhóm với quả và quả hạch tươi tương ứng.
+
+3. Quả hoặc quả hạch khô thuộc Chương này có thể được hydrat hóa lại một phần, hoặc xử lý nhằm các mục đích sau:
+
+(a) Tăng cường bảo quản hoặc làm ổn định (ví dụ, xử lý bằng nhiệt vừa phải, bằng lưu huỳnh, bằng cách cho thêm axít socbic hoặc socbat kali),
+
+(b) Cải thiện hoặc duy trì bề ngoài của chúng (ví dụ, bằng cách cho thêm dầu thực vật hoặc một lượng nhỏ xirô glucoza), với đ iều kiện là chúng vẫn giữ được đặc tính của quả và quả hạch khô.
+
+Chương 9
+
+CÀ PHÊ, CHÈ, CHÈ PARAGOAY VÀ CÁC LOẠI GIA VỊ
+
+Chú giải.
+
+1. Hỗn hợp của các sản phẩm thuộc các nhóm từ 09.04 đến 09.10 được phân Loại như sau:
+
+a) Hỗn hợp của hai hay nhiều sản phẩm thuộc cùng một nhóm cũng được xếp trong nhóm đó;
+
+b) Hỗn hợp của hai hay nhiều sản phẩm thuộc các nhóm khác nhau cũng được xếp trong nhóm 09.10.
+
+Việc pha thêm các chất khác vào các sản phẩm thuộc các nhóm từ 09.04 đến 09.10 (hoặc vào hỗn hợp đã nêu trong mục (a) hoặc (b) trên đây) s ẽ không ảnh hưởng tới việc phân Loại sản phẩm nếu như hỗn hợp mới vẫn giữ được đặc tính cơ bản của các mặt hàng thuộc các nhóm đó. Trong các trường hợp khác các hỗn hợp mới đó không được phân loại trong Chương này; gia vị hỗn hợp hoặc bột canh hỗn hợp được phân loại trong nhóm 21.03.
+
+2. Chương này không bao gồm hạt tiêu Cubeb (Pipercubeba) hoặc các sản phẩm khác thuộc nhóm 12.11.
+
+Chương 10
+
+NGŨ CỐC
+
+Chú giải.
+
+1.(A) Các sản phẩm kể tên trong các nhóm của Chương này chỉ được phân Loại trong các nhóm đó khi ở dạng hạt, còn hoặc không còn ở trên bông hay trên thân cây.
+
+(B) Chương này không bao gồm các loại hạt đã xát vỏ hoặc chế biến cách khác. Tuy nhiên thóc, được xay để b ỏ trấu, gạo được xát, đánh bóng, hồ, sơ chế bằng nước nóng hoặc hơi hoặc gạo tấm vẫn được phân loại trong nhóm 10.06.
+
+2. Nhóm 10.05 không bao gồm ngô ngọt (Chương 7).
+
+Chú giải phân nhóm.
+
+1. Khái niệm "lúa mì durum" có nghĩa là Loại lúa mì thuộc loài Triticum durum và các giống lai tạo từ việc kết hợp giữa các loài của T riticum durum có cùng số nhiễm sắc thể (28) như những loài đó.
+
+Chương 11
+
+CÁC SẢN PHẨM XAY XÁT; MALT; TINH BỘT; INULIN; GLUTEN LÚA MÌ
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Malt đã rang dùng như chất thay thế cà phê (nhóm 09.01 hoặc nhóm 21.01);
+
+(b) Bột mịn, tấm, bột thô hoặc tinh bột đã chế biến thuộc nhóm 19.01;
+
+(c) Mảnh ngô chế biến từ bột ngô hoặc các sản phẩm khác thuộc nhóm 19.04;
+
+(d) Các loại rau, đã chế biến hay bảo quản, thuộc nhóm 20.01, 20.04 hoặc 20.05;
+
+(e) Dược phẩm (Chương 30); hoặc
+
+(f) Tinh bột có đặc trưng của nước hoa, mỹ phẩm hay chế phẩm vệ sinh (Chương 33).
+
+2.(A) Các sản phẩm thu được từ quá trình xay xát ngũ cốc liệt kê trong bảng dưới đây được xếp vào Chương này, nếu tính theo trọng lượng trên sản phẩm khô các sản phẩm này có:
+
+(a) hàm lượng tinh bột (được xác định theo phương pháp phân cực Ewer cải tiến) vượt quá chỉ dẫn ghi trong Cột (2); và
+
+(b) hàm lượng tro (sau khi Loại trừ các khoáng chất bổ sung) không vượt quá chỉ dẫn ghi trong Cột (3).
+
+Các sản phẩm không giống như vậy sẽ được xếp vào nhóm 23.02. Tuy nhiên,mầm ngũ cốc nguyên dạng, đã được xay, vỡ mảnh hoặc nghiền, luôn luôn được phân loại vào nhóm 11.04.
+
+(B) Các sản phẩm thuộc Chương này theo những quy định trên đây sẽ được xếp vào nhóm 11.01 hoặc 11.02 nếu có tỷ lệ phần trăm lọt qua sàng bằng lưới kim loại với kích thước mắt sàng ghi trong Cột (4) hoặc (5) không thấp hơn tỷ lệ ghi cho từng Loại ngũ cốc, tính theo trọng lượng.
+
+Các trường hợp khác sẽ được xếp vào nhóm 11.03 hoặc 11.04.
+
+3.Theo mục đích của nhóm 11.03 khái niệm "tấm" và "bột thô" được hiểu là các sản phẩm thu được từ quá trình xay vỡ hạt ngũ cốc, trong đó:
+
+(a) đối với sản phẩm ngô, tối thiểu 95% tính theo trọng lượng lọt qua sàng bằng lưới kim loại với kích thước mắt sàng là 2 mm;
+
+(b) đối với sản phẩm ngũ cốc khác, tối thiểu 95% tính theo trọng lượng lọt qua sàng có lưới bằng kim loại với kích thước mắt sàng là 1,25 mm.
+
+Chương 12
+
+HẠT DẦU VÀ QUẢ CÓ DẦU; CÁC LOẠI NGŨ CỐC, HẠT VÀ QUẢ KHÁC; CÂY CÔNG NGHIỆP HOẶC CÂY DƯỢC LIỆU; RƠM, RẠ VÀ CỎ KHÔ
+
+Chú giải.
+
+1. Nhóm 12.07 áp dụng cho hạt và nhân hạt cọ, hạt bông, hạt thầu dầu, hạt vừng, hạt mù tạt, hạt rum, hạt thuốc phiện và hạt mỡ. Không áp dụng đối với các sản phẩm thuộc nhóm 08.01 hoặc 08.02 hoặc ô liu (Chương 7 hoặc Chương 20).
+
+2. Nhóm 12.08 không chỉ áp dụng cho tất cả bột mịn và bột thô chưa khử chất béo mà còn áp dụng cho "bột mịn và bột thô" đã đuợc khử một phần hay toàn bộchất béo và bột mịn và bột thô sau khi khử chất béo được bổ sung lại toàn phần hoặc một phần bằng dầu lấy từ chính các bột ấy. Tuy nhiên, nhóm này không áp dụng cho các loại phế liệu thuộc các nhóm 23.04 đến 23.06.
+
+3. Theo mục đích của nhóm 12.09, hạt củ cải đường, hạt cây cỏ và hạt cây dạng cỏ khác, hạt cây hoa trang trí, hạt rau, hạt cây rừng, hạt cây ăn quả, hạt đậu tằm (trừ hạt cây thuộc loài Vicia faba) hoặc hạt đậu lupin được coi là "hạt để gieo trồng".
+
+Tuy nhiên, nhóm 12.09 không áp dụng đối với những Loại sau, cho dù dùng để gieo trồ ng:
+
+(a) Các loại rau đậu hay ngô ngọt (Chương 7);
+
+(b) Các loại gia vị hoặc các sản phẩm khác thuộc Chương 9;
+
+(c) Ngũ cốc (Chương 10); hoặc
+
+(d) Các sản phẩm thuộc các nhóm từ 12.01 đến 12.07 hay 12.11.
+
+4. Nhóm 12.11 áp dụng, với các loại cây hoặc các phần của các loại cây sau đây: húng quế, cây borage (cây lá nhám, hoa xanh), cây nhân sâm, cây bài hương, cây cam thảo, các loại cây bạc hà, cây hương thảo, cây cừu ly hương, cây xả thơm và cây ngải tây.
+
+Tuy nhiên, nhóm 12.11 không áp dụng đối với những Loại sau:
+
+(a) Dược phẩm thuộc Chương 30;
+
+(b) Chế phẩm để sản xuất nước hoa, mỹ phẩm hay sản phẩm trang điểm (vệ sinh) thuộc Chương 33; hoặc
+
+(c) Thuốc côn trùng, thuốc diệt nấm, thuốc diệt cỏ, thuốc khử trùng hay các loại tương tự thuộc nhóm 38.08.
+
+5. Theo mục đích của nhóm 12.12, khái niệm "tảo biển và các loại tảo biển khác" không bao gồm:
+
+(a) Các vi sinh đơn bào ngừng hoạt động thuộc nhóm 21.02;
+
+(b) Các vi sinh nuôi cấy thuộc nhóm 30.02; hoặc
+
+(c) Phân bón thuộc nhóm 31.01 hoặc 31.05.
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của phân nhóm 1205.10, cụm từ "hạt cải dầu có hàm lượng axit erucic thấp" có nghĩa là hạt cải dầu (Rape hoặc Colza seeds) có chứa một lượng dầu nhất định với hàm lượng axit erucic chiếm dư ới 2% tính theo trọng lượng và thành phần rắn chứa dưới 30 micromol glucosinolate trên 1 gram.
+
+Chương 13
+
+NHỰA CÁNH KIẾN ĐỎ; GÔM, NHỰA CÂY, CÁC CHẤT NHỰA VÀ CÁC CHẤT CHIẾT XUẤT TỪ THỰC VẬT KHÁC
+
+Chú giải.
+
+1. Nhóm 13.02 áp dụng cho các chất chiết xuất từ cây cam thảo và cây kim cúc, cây hublong (hoa bia), cây lô hội và cây thuốc phiện.
+
+Nhóm này không áp dụng cho:
+
+(a) Chất chiết xuất từ cây cam thảo có hàm lượng trên 10% tính theo trọng lượng là đường sucroza hoặc kẹo (nhóm 17.04);
+
+(b) Chất chiết xuất từ malt (nhóm 19.01);
+
+(c) Chất chiết xuất từ cà phê, chè hay chè paragoay (nhóm 21.01);
+
+(d) Các loại nhựa hoặc chất chiết xuất thực vật để làm đồ uống có cồn (Chương 22);
+
+(e) Long não (Camphor), glycyrrhizin hay các sản phẩm khác thuộc nhóm 29.14 hoặc 29.38;
+
+(f) Dịch chiết đậm đặc từ thân cây anh túc có chứa hàm lượng alkaloid từ 50% trở lên tính theo trọng lượng (nhóm 29.39);
+
+(g) Dược phẩm thuộc nhóm 30.03 hoặc 30.04 hoặc thuốc thử nhóm máu (nhóm 30.06);
+
+(h) Chất chiết xuất làm thuốc nhuộm hoặc thuộc da (nhóm 32.01 hoặc 32.03);
+
+(i) Tinh dầu, thể rắn, nguyên chất, chất tựa nhựa, nhựa dầu, nước cất tinh dầu hoặc dung dịch nước của tinh dầu hoặc các chế phẩm từ chất có m ùi thơm sử dụng để sản xuất đồ uống (Chương 33); hoặc
+
+(k) Cao su tự nhiên, nhựa cây balata, nhựa két, nhựa cây cúc cao su, nhựa hồng xiêm hoặc các loại nhựa tự nhiên tương tự (nhóm 40.01).
+
+Chương 14
+
+VẬT LIỆU THỰC VẬT DÙNG ĐỂ TẾT BỆN; CÁC SẢN PHẨM THỰC VẬT CHƯA ĐƯỢC CHI TIẾT HOẶC GHI Ở NƠI KHÁC
+
+Chú giải.
+
+1. Chương này không bao gồm các sản phẩm sau đây đã được xếp trong Phần XI: vật liệu thực vật hoặc xơ từnguyên liệu thực vật đã chế biến chủ yếu dùng cho ngành dệt, hoặc các vật liệu thực vật khác, đã xử lý thích hợp chỉ để dùng làm vật liệu dệt.
+
+2. Nhóm 14.01 áp dụng cho, các loại tre (đã hoặc chưa chẻ, xẻ dọc, cắt dọc, tiện tròn đầu, tẩy, chống cháy, đánh bóng hoặc nhuộm), liễu giỏ đã tách, sậy và các loại tương tự, lõi mây hoặc mây chẻ. Nhóm này không áp dụng cho nan gỗ (nhóm 44.04).
+
+3. Nhóm 14.04 không áp dụng cho sợi gỗ (nhóm 44.05) và túm hoặc búi đã làm sẵn dùng để làm chổi hoặc bàn chải (nhóm 96.03).
+
+Phần III
+
+MỠ VÀ DẦU ĐỘNG VẬT HOẶC THỰC VẬT VÀ CÁC SẢN PHẨM TÁCH TỪ CHÚNG;MỠ ĂN ĐƯỢC ĐÃ CHẾ BIẾN; CÁC LOẠI SÁP ĐỘNG VẬT HOẶC THỰC VẬT
+
+Chương 15
+
+MỠ VÀ DẦU ĐỘNG VẬT HOẶC THỰC VẬT VÀ CÁC SẢN PHẨM TÁCH TỪ CHÚNG; MỠ ĂN ĐƯỢC ĐÃ CHẾ BIẾN; CÁC LOẠI SÁP ĐỘNG VẬT HOẶC THỰC VẬT
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Mỡ lợn hoặc mỡ gia cầm thuộc nhóm 02.09;
+
+(b) Bơ ca cao, mỡ hoặc dầu ca cao (nhóm 18.04);
+
+(c) Các chế phẩm ăn được có chứa hàm lượng trên 15% tính theo trọng lượng các sản phẩm của nhóm 04.05 (thường thuộc Chương 21);
+
+(d) T óp mỡ (nhóm 23.01) hoặc phế liệu t hu ộc nhóm 23.04 đến 23.06;
+
+(e) A xít béo, sáp đã chế biến, dược phẩm, sơn, vecni, xà phòng, nước hoa, mỹ phẩm hoặc sản phẩm trang điểm (vệ sinh), dầu đã được sulphonat hoá hay các mặt hàng khác thuộc Phần VI; hoặc
+
+(f) Chất thay thế cao su được điều chế từ dầu (nhóm 40.02).
+
+2. Nhóm 15.09 không áp dụng cho các loại dầu ôliu thu được bằng phương pháp tách chiết dung môi (nhóm 15.10).
+
+3. Nhóm 15.18 không bao gồm mỡ hoặc dầu hay phân đoạn của chúng, đã bị làm biến chất, những loại đó được xếp vào nhóm thích hợp tương ứng với các loại mỡ và dầu và phân đoạn của chúng chưa bị biến chất.
+
+4. Nguyên liệu sản xuất xà phòng, cặn dầu, hắc ín stearin, hắc ín glycerin và phế liệu mỡ lông cừu xếp vào nhóm 15.22.
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của các phân nhóm 1514.11 và 1514.19, cụm từ "dầu hạt cải (Rape hoặc Colza seeds) có hàm lượng axít erucic thấp" có nghĩa là một lượng dầu nhất định có chứa hàm lượng axit eruxic dưới 2% tính theo trọng lượng.
+
+Phần IV
+
+THỰC PHẨM CHẾ BIẾN; ĐỒ UỐNG, RƯỢU MẠNH VÀ GIẤM; THUỐC LÁ VÀ CÁC LOẠI NGUYÊN LIỆU THAY THẾ THUỐC LÁ ĐÃ CHẾ BIẾN
+
+Chú giải.
+
+1. Trong Phần này khái niệm "bột viên" (pellets) chỉ các sản phẩm được liên kết bằng phương pháp ép trực tiếp hay bằng cách pha thêm chất kết dính theo tỷ lệ không quá 3% tính theo trọng lượng.
+
+Chương 16
+
+CÁC CHẾ PHẨM TỪ THỊT, CÁ HAY ĐỘNG VẬT GIÁP XÁC, ĐỘNG VẬT THÂN MỀM HOẶC ĐỘNG VẬT THUỶ SINH KHÔNG XƯƠNG SỐNG KHÁC 
+
+Chú giải.
+
+1. Chương này không bao gồm các loại thịt, các phụ phẩm dạng thịt sau giết mổ, cá, động vật giáp xác, động vật thân mềm hay động vật thuỷ sinh không xương sống khác, đã chế biến hay bảo quản theo các quy trình đã ghi trong Chương 2 hoặc Chương 3 hoặc nhóm 05.04.
+
+2. Chế phẩm thực phẩm được xếp vào Chương này với điều kiện các chế phẩm này chứa trên 20% tính theo trọng lượng là xúc xích, thịt, các phụ phẩm dạng thịt sau giết mổ, tiết, cá hoặc động vật giáp xác, động vật thân mềm hay động vật thuỷ sinh không xương sống khác, hoặc hỗn hợp bất kỳ của các loại trên. Nếu chế phẩm có chứa 2 hay nhiều thành phần trên, thì xếp vào nhóm tương ứng với thành phần hoặc những thành phần chiếm trọng lượng lớn hơn trong chế phẩm đó thuộc Chương 16. Những quy định này không áp dụng với các sản phẩm nhồi thuộc nhóm 19.02 hay các chế phẩm thuộc nhóm 21.03 hay 21.04.
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của phân nhóm 1602.10, khái niệm "chế phẩm đồng nhất" được hiểu là chế phẩm từ thịt, các phụ phẩm dạng thịt sau giết mổ hoặc tiết, được làm đồng nhất mịn, dùng làm thực phẩm cho trẻ em hoặc để ăn kiêng, đóng gói để bán lẻ với trọng lượng tịnh không quá 250g. Khi ứng dụng định nghĩa này không cần quan tâm đến những thành phần có trọng lượng nhỏ thêm vào làm gia vị, để bảo quản hoặc các mục đích khác. Các chế phẩm này có thể chứa một lượng nhỏ mảnh vụn thịt hoặc phụ phẩm dạng thịt sau giết mổ có thể nhìn thấy được. Phân nhóm này được xếp đầu tiên trong nhóm 16.02.
+
+2. Cá, động vật giáp xác, động vật thân mềm và động vật thủy sinh không xương sống khác được ghi theo tên thông thường trong các phân nhóm của nhóm 16.04 hoặc 16.05, là các loài cùng tên tương ứng được chi tiết ở Chương 3.
+
+Chương 17
+
+ĐƯỜNG VÀ CÁC LOẠI KẸO ĐƯỜNG
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Các loại kẹo đường chứa ca cao (nhóm 18.06);
+
+(b) Các loại đường tinh khiết về mặt hoá học (trừ sucroza, lactoza, maltoza, glucoza và fructoza) hoặc các sản phẩm khác của nhóm 29.40; hoặc (c) Thuốc hoặc các sản phẩm khác của Chương 30.
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của các phân nhóm 1701.12, 1701.13 và 1701.14, khái niệm "đường thô" có nghĩa là các loại đường có hàm lượng sucroza tính theo trọng lượng, ở thể khô, dư ới 99,5o đọc kết quả tương ứng trên phân cực k ế.
+
+2. Phân nhóm 1701.13 chỉ bao gồm đường mía, thu được không qua quá trình ly tâm, trong đó hàm lượng đường saccaro tính theo trọng lượng, ở thể khô, tương ứng với kết quả trên phân cực kế từ 69o đến dưới 93o. Sản phẩm này chỉ chứa các vi tinh thể anhedran tự nhiên, có hình dạng không đ ều, không thể quan sát được bằng mắt thường, được bao phủ bằng phế liệu từ mật mía và các thành phần khác của cây mía đường.
+
+Chương 18
+
+CA CAO VÀ CÁC CHẾ PHẨM TỪ CA CAO
+
+Chú giải.
+
+1. Chương này không bao gồm các chế phẩm thuộc các nhóm 04.03, 19.01, 19.04, 19.05, 21.05, 22.02, 22.08, 30.03 hoặc 30.04.
+
+2. Nhóm 18.06 bao gồm các loại kẹo đường có chứa ca cao và, các loại chế phẩm thực phẩm khác chứa ca cao, trừ các chế phẩm thuộc các nhóm đã ghi trong Chú giải 1 Chương này.
+
+Chương 19
+
+CHẾ PHẨM TỪ NGŨ CỐC, BỘT, TINH BỘT HOẶC SỮA; CÁC LOẠI BÁNH
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Các chế phẩm thực phẩm có chứa trên 20% tính theo trọng lượng là xúc xích, thịt, phụ phẩm dạng thịt sau giết mổ, tiết, cá hoặc động vật giáp xác, động vật thân mềm hay động vật thuỷ sinh không xương sống khác, hay hỗn hợp các loại trên (thuộc Chương 16), trừ các sản phẩm được nhồi thuộc nhóm 19.02;
+
+(b) Bánh bích quy hoặc các sản phẩm khác làm từ bột hoặc tinh bột, được chế biến đặc biệt dùng để chăn nuôi động vật (nhóm 23.09); hoặc
+
+(c) Thuốc hoặc các sản phẩm khác thuộc Chương 30.
+
+2. Theo mục đích của nhóm 19.01:
+
+(a) Thuật ngữ "tấm " có nghĩa là t ấm từngũ cốc thuộc Chương 11;
+
+(b) Thuật ngữ "bột" và "bột thô" có nghĩa là:
+
+(1) Bột và bột thô từngũ cốc thuộc Chương 11, và (2) Bột, bột thô và bột mịn nguồn gốc thực vật ở bất kỳ Chương nào, trừ bột, bột thô hoặc bột mịn của rau khô (nhóm 07.12), của khoai tây (nhóm 11.05) hoặc của các loại rau họ đậu khô (nhóm 11.06).
+
+3. Nhóm 19.04 không bao gồm các chế phẩm có chứa trên 6% tính theo trọng lượng là ca cao được tính trên cơ sở đã khử toàn bộchất béo hoặc được phủ sô cô la hay các chế phẩm thực phẩm khác có chứa ca cao thuộc nhóm 18.06 (nhóm 18.06).
+
+4. Theo mục đích nhóm 19.04, thuật ngữ "chế biến cách khác" có nghĩa là được chế biến hoặc gia công ngoài phạm vi quy định tại các nhóm hoặc các Chú giải của các Chương 10 hoặc 11.
+
+Chương 20
+
+CÁC CHẾ PHẨM TỪ RAU, QUẢ, QUẢ HẠCH HOẶC CÁC SẢN PHẨM KHÁC CỦA CÂY
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Các loại rau, quả hoặc quả hạch, được chế biến hoặc bảo quản theo quy trình đã ghi trong Chương 7, 8 hoặc 11;
+
+(b) Các chế phẩm thực phẩm có trên 20% tính theo trọng lượng là xúc xích, thịt, phụ phẩm dạng thịt sau giết mổ, tiết, cá hoặc động vật giáp xác, động vật thân mềm hay các loại động vật thuỷ sinh không xương sống, hoặc hỗn hợp của các sản phẩm trên (Chương 16);
+
+(c) Các loại bánh và sản phẩm khác thuộc nhóm 19.05; hoặc
+
+(d) Các chế phẩm thực phẩm tổng hợp đồng nhất thuộc nhóm 21.04.
+
+2. Các nhóm 20.07 và 20.08 không áp dụng cho các loại thạch trái cây, bột nhão từ quả, các loại quả hạnh bọc đường hoặc các sản phẩm tượng tự chế biến dưới dạng kẹo đường (nhóm 17.04) hoặc kẹo sôcôla (nhóm 18.06).
+
+3. Các nhóm 20.01, 20.04 và 20.05, tuỳ theo từng trường hợp, chỉ bao gồm những sản phẩm thuộc Chương 7 hay nhóm 11.05 hoặc 11.06 (trừ bột, bột thô và bột mịn của các sản phẩm đã ghi trong Chương 8) đã được chế biến hay bảo quản theo các quy trình khác với quy trình đã ghi trong Chú giải 1(a).
+
+4. Nước ép cà chua có hàm lượng chất khô từ 7% trở lên được xếp vào nhóm 20.02.
+
+5. Theo mục đích của nhóm 20.07, khái niệm "thu được từ quá trình đun nấu" có nghĩa là thu được bằng cách xử lý nhiệt ở áp suất không khí hoặc giảm áp suất để làm tăng độ dẻo của một sản phẩm thông qua việc giảm lượng nước hoặc thông qua biện pháp khác.
+
+6. Theo mục đích của nhóm 20.09, khái niệm "các loại nước ép, Chưa lên men và chưa pha rượu" để chỉ các loại nước ép có nồng độ rượu không quá 0,5% tính theo thể tích (xem thêm Chú giải (2) của Chương 22).
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của phân nhóm 2005.10, khái niệm "rau đồng nhất" chỉ các loại chế phẩm từ rau, đã đồng nhất mịn, dùng làm thức ăn cho trẻ em hoặc để ăn kiêng, đóng gói để bán lẻ, trong bao bì với trọng lượng tịnh không quá 250 gam. Đối với các chế phẩm này không cần quan tâm đến những thành phần có trọng lượng nhỏ cho thêm vào làm gia vị, để bảo quản hoặc đáp ứng các mục đích khác. Các chế phẩm này có thể chứa một trọng lượng nhỏ mảnh vụn rau có thể nhìn thấy được. Phân nhóm 2005.10 được xếp đầu tiên trong nhóm 20.05.
+
+2. Theo mục đích của phân nhóm 2007.10, khái niệm "chế phẩm đồng nhất" chỉ các loại chế phẩm của quả, đã đồng nhất mịn, dùng làm thức ăn cho trẻ em hoặc để ăn kiêng, đóng gói để bán lẻ trong bao bì với trọng lượng tịnh không quá 250 gam. Khi áp dụng định nghĩa này không cần quan t âm đến những thành phần có trọng lượng nhỏ cho thêm vào làm gia vị, để bảo quản hoặc đáp ứng các mục đích khác. Các chế phẩm này có thể chứa một trọng lượng nhỏ mảnh vụn quả có thể nhìn th ấy được. Phân nhóm 2007.10 được xếp đầu tiên trong nhóm 20.07.
+
+3. Theo mục đích của các phân nhóm 2009.12, 2009.21, 2009.31, 2009.41, 2009.61 và 2009.71, khái niệm "giá trị Brix" có nghĩa là đọc trực tiếp độ Brix từ tỷ trọng kế Brix hoặc của chỉ số khúc xạ được biểu thị theo khái niệm tỷ lệ phần trăm thành phần sucroza đo bằng khúc xạ kế, ở nhiệt độ 20°C hoặc được hiệu chỉnh về 20°C nếu phép đo được tiến hành ở một nhiệt độ khác.
+
+Chương 21
+
+CÁC CHẾ PHẨM ĂN ĐƯỢC KHÁC
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Các loại rau hỗn hợp thuộc nhóm 07.12;
+
+(b) Các chất thay thế cà phê rang có chứa cà phê theo tỷ lệ bất kỳ (nhóm 09.01);
+
+(c) Chè đã pha hương liệu (nhóm 09.02);
+
+(d) Các gia vị hoặc các sản phẩm khác thuộc các nhóm từ 09.04 đến 09.10; 
+
+(e) Các chế phẩm thực phẩm, trừ các sản phẩm ghi trong nhóm 21.03 hoặc
+
+21.04, có chứa trên 20% tính theo trọng lượng của xúc xích, thịt, phụ phẩm dạng thịt sau giết mổ, tiết, cá hay động vật giáp xác, động vật thân mềm hay động vật thuỷ sinh không xương sống khác, hoặc hỗn hợp các sản phẩm trên (Chương 16);
+
+(f) Men được đóng gói như dược phẩm hay các sản phẩm khác thuộc nhóm 30.03 hay 30.04; hoặc (g) Enzim đã pha chế thuộc nhóm 35.07.
+
+2. Các chiết xuất từ các chất thay thế ghi trong Chú giải 1(b) trên đây được xếp vào nhóm 21.01.
+
+3. Theo mục đích của nhóm 21.04, khái niệm "chế phẩm thực phẩm tổng hợp đồng nhất" có nghĩa là các loại chế phẩm bao gồm một hỗn hợp đồng nhất mịn của hai hay nhiều thành phần cơ bản như thịt, cá, rau, quả hoặc quả hạch, được đóng gói với trọng lượng tịnh không quá 250g để bán lẻ, dùng làm thức ăn cho trẻ em hoặc ăn kiêng. Khi ứng dụng định nghĩa này, không cần quan tâm đến thành phần những trọng lượng nhỏ cho thêm vào để làm gia vị, để bảo quản hoặc cho các mục đích khác. Các chế phẩm này có thể chứa một lượng nhỏ những mẩu vụn có thể nhìn thấy được của thành phần nói trên.
+
+Chương 22
+
+ĐỒ UỐNG, RƯỢU VÀ GIẤM
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Các sản phẩm của Chương này (trừ các sản phẩm của nhóm 22.09) được chế biến cho mục đích nấu nướng và không phù hợp để làm đồ uống (thường ở nhóm 21.03);
+
+(b) Nước biển (nhóm 25.01);
+
+(c) Nước cất hoặc nước khử độ dẫn hay các loại nước khử độ tinh khiết tương tự (nhóm 28.53);
+
+(d) Axít axetic đậm đặc có nồng độ axet ic trên 10% tính theo trọng lượng (nhóm 29.15);
+
+(e) Dược phẩm thuộc nhóm 30.03 hay 30.04; hoặc 
+
+(f) Các chế phẩm nước hoa hoặc chế phẩm vệ sinh (Chương 33).
+
+2. Theo mục đích của Chương này và các Chương 20 và 21, "nồng độ cồn tính theo thể tích" sẽ được xác định ở nhiệt độ 20oC.
+
+3. Theo mục đích của nhóm 22.02, khái niệm "đồ uống không chứa cồn" có nghĩa là các loại đồ uống có nồng độ cồn không quá 0,5% tính theo thể tích. Đồ uống có cồn được xếp vào các nhóm thích hợp từ 22.03 đến 22.06 hoặc nhóm 22.08.
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của phân nhóm 2204.10, khái niệm "rượu vang có ga nhẹ" là Loại rượu khi bảo quản ở nhiệt độ 20oC trong thùng kín, có mức áp suất vượt từ 3 bars.
+
+Chương 23
+
+PHẾ LIỆU VÀ PHẾ THẢI TỪ NGÀNH CÔNG NGHIỆP THỰC PHẨM; THỨC ĂN GIA SÚC ĐÃ CHẾ BIẾN
+
+Chú giải.
+
+1. Nhóm 23.09 kể cả các sản phẩm dùng trong chăn nuôi động vật, chưa được ghi hoặc chi tiết ở nơi khác, thu được từ quá trình chế biến nguyên liệu gốc thực vật hoặc động vật đến mức các nguyên liệu đó mất hết tính chất cơ bản của nguyên liệu ban đầu, trừ các phế liệu thực vật, phế thải thực vật và các sản phẩm phụ từ quá trình chế biến đó.
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của phân nhóm 2306.41, khái niệm "cây cải dầu hoặc hạt cải dầu có hàm lượng axít erucic thấp" có nghĩa là các loại hạt đã được định nghĩa trong Chú giải phân nhóm 1 của Chương 12.
+
+Chương 24
+
+THUỐC LÁ VÀ NGUYÊN LIỆU THAY THẾ THUỐ C LÁ LÁ ĐÃ CHẾ BIẾN
+
+Chú giải.
+
+1. Chương này không bao gồm các loại thuốc lá dược phẩm (Chương 30).
+
+Chú giải phân nhóm
+
+1. Theo mục đích của phân nhóm 2403.11, thuật ngữ "thuốc lá để sử dụng với tẩu nước" có nghĩa là thuốc lá hút sử dụng bằng tẩu nước và thuốc lá này bao gồm hỗn hợp thuốc lá và glycerol, có hoặc không có thêm dầu thơm và tinh dầu, mật mía hoặc đường, có hoặc không chứa hương thơm từ quả. Tuy nhiên, những sản phẩm không chứa thuốc lá dùng để hút sử dụng tẩu nước thì bị loại trừ ra khỏi phân nhóm này.
+
+Phần V
+
+KHOÁNG SẢN
+
+Chương 25
+
+MUỐI; LƯU HUỲNH; ĐẤT VÀ ĐÁ; THẠCH CAO, VÔI VÀ XI MĂNG
+
+Chú giải.
+
+1. Trừ một số trường hợp hoặc Chú giải (4) của Chương này có những yêu cầu khác, các nhóm của Chương này chỉ bao gồm các sản phẩm ở dạng thô hoặc mới chỉ được làm sạch (thậm chí có thể dùng các chất hoá học để khử những tạp chất nhưng không làm thay đổi cơ cấu sản phẩm), đã nghiền, ép, nghiền thành bột, bột mịn, đã rây, sàng, tuyển bằng phương pháp tuyển nổi, tách bằng từ hay các qui trình cơ hoặc lý khác (trừ sự kết tinh), nhưng không phải là các sản phẩm đã nung, tôi hoặc thu được từ việc trộn lẫn hoặc từ qui trình khác với qui trình đã ghi trong từng nhóm hàng.
+
+Các sản phẩm của Chương này có thể chứa chất chống bụi với điều kiện các phụ gia đó không làm cho sản phẩm đặc biệt phù hợp cho công dụng riêng hơn là công dụng chung.
+
+2. Chương này không bao gồm:
+
+(a) Lưu huỳnh thăng hoa, lưu huỳnh kết tủa hoặc lưu huỳnh dạng keo (nhóm 28.02);
+
+(b) Chất màu từ đất có chứa từ 70% tính theo trọng lượng trở lên là sắt hoá hợp như Fe2O3 (nhóm 28.21);
+
+(c) Dược phẩm hoặc các sản phẩm khác thuộc Chương 30;
+
+(d) Nước hoa, mỹ phẩm hoặc các chế phẩm vệ sinh (Chương 33);
+
+(e) Đá lát, đá lát lề đường hoặc phiến đá lát đường (nhóm 68.01); đá khối để khảm tranh hoặc các loại tương tự (nhóm 68.02); đá lợp mái, đá ốp mặt hoặc đá kè đập (nhóm 68.03);
+
+(f) Đá quý hoặc đá bán quý (nhóm 71.02 hoặc 71.03);
+
+(g) Tinh thể cấy (trừ các bộ phận quang học), mỗi tinh thể nặng từ 2,5g trở lên bằng natri clorua hay oxit magiê, thuộc nhóm 38.24; các bộ phận quang học làm từ natri clorua hay oxit magiê (nhóm 90.01);
+
+(h) Phấn chơi bi-a (nhóm 95.04); hoặc
+
+(ij) Phấn vẽ hoặc phấn viết hoặc phấn dùng cho thợ may (nhóm 96.09).
+
+3. Bất kỳ sản phẩm nào có thể xếp vào nhóm 25.17 và vào bất kỳ nhóm nào khác của Chương này thì phải được xếp vào nhóm 25.17.
+
+4. Trong số những mặt hàng khác nhau được xếp vào nhóm 25.30, có thể kể đến: đá vecmiculit, đá trân châu và clorit, Chưa giãn nở; chất màu từ đất đã hoặc chưa nung, hoặc pha trộn với nhau; các loại oxit sắt mica tự nhiên; đá bọt biển (đã hoặc chưa làm thành dạng viên đánh bóng); hổ phách; đá bọt biển kết tụ và hổ phách kết tụ, ở dạng phiến, thanh, que hoặc các dạng tương tự, Chưa gia công sau khi đúc; hạt huyền; strontianit ( đã hoặc Chưa nung), trừ oxit stronti; mảnh vỡ của đồ gốm, gạch hoặc bê tông.
+
+Chương 26
+
+QUẶNG, XỈ VÀ TRO
+
+Chú giải
+
+1. Chương này không bao gồm:
+
+(a) Xỉ hay các phế liệu công nghiệp tương tự đã được gia công như đá dăm (nhóm 25.17);
+
+(b) Magiê carbonat tự nhiên (magnesite) đã hoặc Chưa nung (nhóm 25.19);
+
+(c) Cặn từ thùng chứa dầu có nguồn gốc từ dầu mỏ, chứa chủ yếu là các loại dầu này (nhóm 27.10);
+
+(d) Xỉ bazơ thuộc Chương 31;
+
+(e) Sợi xỉ, sợi silicat hoặc các loại sợi khoáng tương tự (nhóm 68.06);
+
+(f) Phế liệu hoặc mảnh vụn của kim loại quý hay kim loại dát phủ kim loại quý; phế liệu hoặc phế thải khác chứa kim loại quý hoặc hỗn hợp kim loại quý, thuộc Loại sử dụng chủ yếu cho việc thu hồi kim loại quý (nhóm 71.12); hoặc 
+
+(g) Đồng, niken hay coban sten sản xuất bằng quy trình n ấu chảy (Phần X V).
+
+2. Theo mục đích của các nhóm từ 26.01 đến 26.17, thuật ngữ "quặng" dùng để chỉ các loại quặng khoáng dùng trong công nghiệp luyện kim để tách thuỷ ngân và kim loại thuộc nhóm 28.44 hoặc các kim loại thuộc Phần XIV hoặc X V, ngay cả khi các quặng này không dùng để luyện kim. Tuy nhiên, các nhóm từ 26.01 đến 26.17 không bao gồm các loại khoáng đã qua các quy trình không thông thường đối với ngành công nghiệp luyện kim.
+
+3. Nhóm 26.20 chỉ áp dụng đối với:
+
+(a) Xỉ, tro và cặn dùng trong công nghiệp tách kim loại hay dùng để sản xuất các hợp kim hoá học, trừ tro và cặn từ quá trình đốt rác thải của đô thị (nhóm 26.21); và
+
+(b) Xỉ, tro và cặn chứa arsen, có chứa hay không chứa kim loại, là loại dùng để tách arsen hoặc kim loại hoặc dùng để sản xuất các hợp chất hoá học của chúng.
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của phân nhóm 2620.21, "cặn của xăng pha chì và cặn của hợp chất chì chống kích nổ " nghĩa là cặn thu được từ các thùng chứa xăng pha chì và các hợp chất chì chống kích nổ (ví dụ, chì tetraethyl), và bao gồm chủ yếu là chì, hợp chất chì và ôxit sắt.
+
+2. Xỉ, tro và cặn chứa asen, thuỷ ngân, tali hoặc các hỗn hợp của chúng, thuộc Loại dùng để tách arsen hoặc những kim loại trên hoặc dùng để sản xuất các hợp chất hoá học của chúng, được phân loại vào phân nhóm 2620.60.
+
+Chương 27
+
+NHIÊN LIỆU KHOÁNG, DẦU KHOÁNG VÀ CÁC SẢN PHẨM CHƯNG CẤT TỪ CHÚNG; CÁC CHẤT CHỨA BI-TUM; CÁC LOẠI SÁP KHOÁNG CHẤT
+
+Chú giải
+
+1. Chương này không bao gồm:
+
+(a) Các hợp chất hữu cơ đã được xác định riêng về mặt hoá học, trừ metan và propan nguyên chất đã được phân Loại ở nhóm 27.11;
+
+(b) Dược phẩm thuộc nhóm 30.03 hoặc 30.04; hoặc
+
+(c) Hỗn hợp hydro carbon Chưa no thuộc nhóm 33.01, 33.02 hoặc 38.05.
+
+2. Trong nhóm 27.10, khái niệm "dầu có nguồn gốc từ dầu mỏ và các loại dầu thu được từ khoáng bi-tum" không chỉ bao gồm dầu có nguồn gốc từ dầu mỏ và dầu thu được từ khoáng bi-tum mà còn bao gồm các loại dầu tương tự, cũng như loại dầu khác chủ yếu chứa hỗn hợp hydrô carbon chưa no, thu được bằng phương pháp bất kỳ, với điều kiện trọng lượng cấu tử không thơm cao hơn cấu tử thơm.
+
+Tuy nhiên, khái niệm này không bao gồm các polyolefin tổng hợp lỏng, loại dưới 60% thể tích chưng cất ở 300oC, sau khi sử dụng phương pháp chưng cất giảm áp suất s ẽ chuyển đổi sang 1.013 millibar (Chương 39)
+
+3. Theo mục đích của nhóm 27.10, "dầu thải" có nghĩa là các chất t hải chứa chủ yếu là dầu có nguồn gốc từ dầu mỏ và các loại dầu chế từ khoáng bitum (theo mô tả Chú giải 2 của Chương này), có hoặc không có nước. Bao gồm:
+
+(a) Các loại dầu không còn dùng được như là sản phẩm ban đầu (ví dụ, dầu bôi trơn đã sử dụng, dầu thuỷ lực đã sử dụng và dầu biến thế đã sử dụng);
+
+(b) Dầu cặn từ bể chứa dầu có nguồn gốc từ dầu mỏ, chứa chủ yếu là dầu này và nồng độchất phụ gia cao (ví dụ, hoá chất) dùng để sản xuất các sản phẩm gốc; và (c) các loại dầu này ở dạng nhũ tương trong nước hoặc hoà lẫn với nước, như dầu thu hồi từ dầu tràn, từ rửa b ể chứa dầu, hoặc từ dầu cắt để chạy máy.
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của phân nhóm 2701.11, "than antraxit" có nghĩa là loại than có giới hạn chất dễ bay hơi (trong điều kiện khô, không có khoáng chất) không vượt quá 14%.
+
+2. Theo mục đích của phân nhóm 2701.12, "than bi-tum" là loại than có giới hạn chất dễ bay hơi (trong điều kiện khô, không có khoáng chất) trên 14% và giới hạn nhiệt lượng từ 5.833 kcal/kg trở lên (trong điều kiện ẩm, không có khoáng chất).
+
+3. Theo mục đích của các phân nhóm 2707.10, 2707.20, 2707.30 và 2707.40 khái niệm "benzen", "toluen", "xylen" và "naphthalen" chỉ áp dụng cho các sản phẩm chứa hơn 50% tính theo trọng lượng tương ứng là benzen, toluen, xylen hoặc naphthalen.
+
+4. Theo mục đích của phân nhóm 2710.12, "dầu nhẹ và các chế phẩm" là các loại dầu có thể tích thành phần cất từ 90% trở lên (kể cả hao hụt) ở nhiệt độ 210o C (theo phương pháp ASTM D 86).
+
+5. Theo mục đích của các phân nhóm thuộc nhóm 27.10, thuật ngữ "diesel sinh học" có nghĩa là mono-alkyl este của các axít béo, Loại sử dụng làm nhiên liệu, được làm từ dầu mỡ động thực vật đã hoặc chưa qua sử dụng.
+
+Phần VI
+
+SẢN PHẨM CỦA NGÀNH CÔNG NGHIỆP HOÁ CHẤT HOẶC CÁC NGÀNH CÔNG NGHIỆP LIÊN QUAN
+
+Chú giải.
+
+1. (A) Các mặt hàng (trừ quặng phóng xạ) đáp ứng các mô tả trong nhóm 28.44 hoặc 28.45 phải được xếp vào các nhóm đó và không được đưa vào nhóm nào khác của Danh mục.
+
+(B) Theo Chú giải mục (A) trên, các mặt hàng đáp ứng các mô tả trong nhóm 28.43, 28.46 hoặc 28.52 được xếp vào các nhóm đó và không được đư a vào nhóm nào khác của Phần này.
+
+2. Theo Chú giải 1 ở trên, các mặt hàng xếp vào các nhóm 30.04, 30.05, 30.06, 32.12, 33.03, 33.04, 33.05, 33.06, 33.07, 35.06, 37.07 hoặc 38.08 vì đã được đóng gói theo liều lượng hoặc đóng gói để bán lẻ được xếp vào các nhóm đó và không xếp vào bất cứ nhóm nào khác của Danh mục.
+
+3. Các mặt hàng đóng gói thành bộ gồm từ hai hoặc nhiều phần cấu thành riêng biệt, trong đó một vài hay tất cả các phần cấu thành của các mặt hàng đó n ằm trong Phần này và chúng được trộn với nhau để tạo ra một sản phẩm của Phần VI hay VII, phải được xếp vào nhóm phù hợp với sản phẩm đó, với điều kiện là các chất cấu thành phải:
+
+(a) theo cách thức đóng gói của chúng cho thấy rõ ràng là chúng được sử dụng cùng nhau mà không cần phải đóng gói lại;
+
+(b) được trình bày đi kèm cùng với nhau; và
+
+(c) có thể nhận biết là chúng nh ằm bổ sung cho nhau, thông qua bản chất hoặc tỷ lệ tương ứng của chúng trong sản phẩm.
+
+Chương 28
+
+HOÁ CHẤT VÔ CƠ; CÁC HỢP CHẤT VÔ CƠ HAY HỮU CƠ CỦA KIM LOẠI QUÝ, KIM LOẠI ĐẤT HIẾM, CÁC NGUYÊN TỐ PHÓNG XẠ HOẶC CÁC CHẤT ĐỒNG VỊ
+
+Chú giải.
+
+1. Trừ khi có yêu cầu khác, các nhóm thuộc Chương này chỉ bao gồm:
+
+(a) Các nguyên tố hoá học riêng biệt và các hợp chất được xác định về mặt hoá học riêng biệt, có hoặc không chứa tạp chất;
+
+(b) Các sản phẩm được nêu ở mục (a) trên đây đã được hoà tan trong nước;
+
+(c) Các sản phẩm nêu ở mục (a) trên đây hoà tan trong các dung môi khác miễn là sự hoà tan chỉ là một phương pháp thông thường và cần thiết để đóng gói những sản phẩm nhằm mục đích duy nhất là bảo đảm an toàn hoặc để v ận chuyển và dung môi ấy không làm cho sản phẩm có công dụng đặc biệt ngoài công dụng thông thường của nó;
+
+(d) Các sản phẩm được đề cập ở mục (a), (b) hoặc (c) trên đây có thêm một chất ổn định (kể cả chất chống đóng cứng) cần thiết cho sự bảo quản hay vận chuyển;
+
+(e) Các sản phẩm được đề cập ở mục (a), (b), (c) hoặc (d) trên đây có thêm chất chống bụi hoặc chất màu để dễ nhận biết hay để đảm bảo an toàn miễn là sự pha thêm này không làm cho sản phẩm có công dụng đặc biệt ngoài công dụng thông thường của nó.
+
+2. Thêm vào dithionit và sulphosilat, đã được làm ổn định bằng các chất hữu cơ (nhóm 28.31), carbonat và peroxocarbonat của các bazơ vô cơ (nhóm 28.36), xianua, oxit xianua và xianua phức của các bazơ vô cơ (nhóm 28.37), fulminat, xyanat và thioxyanat, của các bazơ vô cơ (nhóm 28.42), các sản phẩm hữu cơ thuộc các nhóm từ 28.43 đến 28.46 và 28.52 và cacbua (nhóm 28.49), chỉ các hợp chất carbon sau đây là được xếp vào Chương này:
+
+(a) Oxit carbon, hydroxianua và axit funminic, isoxianic, thioxianic và các axit xianic đơn hoặc phức khác (nhóm 28.11);
+
+(b) Các oxít halogenua của carbon (nhóm 28.12);
+
+(c) Carbon disulphua (nhóm 28.13);
+
+(d) Thiocarbonat, selenocarbonat, tellurocarbonat, selenocyanat, telluroxianat, tetrathio-xianat-diamminocromat và các xianat phức khác, của các bazơ vô cơ (nhóm 28.42);
+
+(e) Peroxit hydrô, được làm rắn bằng urê (nhóm 28.47), oxysunphua carbon, halogenua t hiocarbonyl, xianogen, halogenua xianogen và xianam it và các dẫn xuất kim loại của chúng (nhóm 28.53) trừ xianamit canxi, dạng tinh khiết hoặc không tinh khiết (Chương 31).
+
+3. Theo Chú giải 1 của Phần VI, Chương này không bao gồm:
+
+(a) Natri clorua hoặc magiê oxit, tinh khiết hoặc không tinh khiết, hay các sản phẩm khác của Phần V;
+
+(b) Các hợp chất hữu cơ - vô cơ trừ các hợp chất đã nêu tại Chú giải 2 trên đây;
+
+(c) Các sản phẩm nêu tại Chú giải 2, 3, 4 hoặc 5 của Chương 31;
+
+(d) Các sản phẩm vô cơ sử dụng như chất phát quang, thuộc nhóm 32.06; hỗn hợp nấu thuỷ tinh và thuỷ tinh khác ở dạng bột, hạt hoặc mảnh, thuộc nhóm 32.07;
+
+(e) Graphit nhân tạo (nhóm 38.01); các sản phẩm dùng như chất dập lửa, để nạp cho bình cứu hoả hoặc lựu đạn dập lửa, thuộc nhóm 38.13; chất tẩy mực đóng gói để bán lẻ, thuộc nhóm 38.24; tinh thể nuôi cấy (trừ các bộ phận quang học) halogenua kim loại kiềm hoặc kiềm thổ được tạo ra nặng không dưới 2,5g mỗi tinh thể, thuộc nhóm 38.24;
+
+(f) Đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo) hay bụi hoặc bột của các loại đá đó (nhóm 71.02 đến 71.05), hay kim loại quý hoặc hợp kim kim loại quý thuộc Chương 71;
+
+(g) Kim loại, nguyên chất hoặc không nguyên chất, các hợp kim hoặc gốm kim loại, kể cả cacbua kim loại được thiêu kết (cacbua kim loại được thiêu kết với kim loại), thuộc Phần XV; hoặc
+
+(h) Các bộ phận quang học, ví dụ, loại làm bằng halogenua kim loại kiềm hay kiềm thổ (nhóm 90.01).
+
+4. Các axit phức đã được xác định về mặt hoá học bao gồm một axit phi kim loại thuộc phân Chương II và một axit kim loại thuộc phân Chương IV phải được xếp vào nhóm 28.11.
+
+5. Các nhóm 28.26 đến 28.42 chỉ bao gồm muối kim loại hoặc muối amoni hoặc muối peroxy.
+
+Loại trừ có yêu cầu khác, các mu ố i kép và phức được phân loại trong nhóm 28.42
+
+6. Nhóm 28.44 chỉ áp dụng cho:
+
+(a) Tecneti (nguyên tố số 43), prometi (nguyên tố số 61), poloni (nguyên tố số 84) và tất cả các nguyên tố có số thứ tự trong bảng tuần hoàn lớn hơn 84;
+
+(b) Các chất đồng vị phóng xạ tự nhiên hoặc nhân tạo (kể cả các chất đồng vị phóng xạ của kim loại quý hay kim loại cơ bản thuộc Phần XIV và XV), đã hoặc chưa pha trộn với nhau;
+
+(c) Hợp chất, vô cơ hay hữu cơ, của các nguyên tố hoặc các chất đồng vị của chúng, đã hoặc Chưa xác định về mặt hoá học, đã hoặc chưa trộn với nhau;
+
+(d) Hợp kim, các chất phân tán (kể cả gốm kim loại), các sản phẩm gốm và hỗn hợp chứa các nguy ên tố hoặc chất đồng vị hoặc các hợp chất vô cơ hoặc hữu cơ từ các chất đó, có nồng độ phóng xạ riêng (đặc trưng) trên 74 Bq/g (0,002 μCi/g);
+
+(e) Ống (cartridges) nhiên liệu đã bức xạ của lò phản ứng hạt nhân; 
+
+(f) Chất thải phóng xạ còn sử dụng được hoặc không.
+
+Theo mục đích của Chú giải này và cách diễn đạt của các nhóm 28.44 và 28.45, thuật ngữ “chất đồng vị”, đề cập tới:
+
+- các hạt nhân riêng lẻ, không kể những hạt nhân tồn tại trong thiên nhiên dưới dạng chất đồng vị đơn;
+
+- hỗn hợp các chất đồng vị của một nguyên tố và nguyên tố đó, đã được làm giàu bằng một hay vài chất đồng vị nói trên, nghĩa là các nguyên tố mà thành phần đồng vị tự nhiên đã được làm thay đổi một cách nhân tạo.
+
+7. Nhóm 28.48 kể cả phospho đồng (đồng phospho) có chứa hơn 15% tính theo trọng lượng của phospho.
+
+8. Các nguyên tố hoá học (ví dụ, silíc và selen) đã được kích tạp dùng trong ngành điện tử phải xếp vào Chương này, nhưng chúng phải ở dạng chưa gia công như kéo, hoặc ở dạng hình trụ hay dạng que. Khi được cắt thành hình đĩa, miếng hoặc hình dáng tương tự, chúng phải được xếp vào nhóm 38.18.
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của phân nhóm 2852.10, thuật ngữ "xác định về mặt hóa học" có nghĩa là tất cả các hợp chất vô cơ hoặc hữu cơ của thủy ngân đáp ứng yêu cầu của đoạn (a) tới (e) của Chú giải 1 Chương 28 hoặc đoạn (a) tới (h) của Chú giải 1 chương 29.
+
+Chương 29
+
+HOÁ CHẤT HỮU CƠ
+
+Chú giải.
+
+1. Trừ khi có yêu cầu khác, các nhóm của Chương này chỉ bao gồm:
+
+(a) Các hợp chất hữu cơ riêng biệt, đã được xác định riêng về mặt hoá học, có hoặc không chứa tạp chất;
+
+(b) Các hỗn hợp của hai hay nhiều chất đồng phân của cùng một hợp chất hữu cơ (có hoặc không chứa tạp chất), trừ hỗn hợp các chất đồng phân hydro carbon mạch hở (trừ các chất đồng phân lập thể), no hoặc chưa no (Chương 27);
+
+(c) Các sản phẩm thuộc các nhóm từ 29.36 đến 29.39 hoặc ete đường, acetal đường và este đường, và các muối của chúng, của nhóm 29.40, hoặc các sản phẩm của nhóm 29.41, đã hoặc Chưa xác định về mặt hoá học;
+
+(d) Các sản phẩm được nêu ở mục (a), (b) hoặc (c) đã hoà tan trong nước;
+
+(e) Các sản phẩm được nêu ở (a), (b) hoặc (c) trên đây đã hoà tan trong các dung môi khác nhưng sự hoà tan chỉ là một phương pháp thông thường và cần thiết để đóng gói những sản phẩm nhằm mục đích duy nhất là bảo đảm an toàn hoặc để vận chuyển và dung môi này không tạo cho sản phẩm một công dụng đặc biệt nào khác ngoài công dụng thông thường của chúng;
+
+(f) Các sản phẩm đã nêu ở (a), (b), (c), (d) hoặc (e) trên đây đã pha thêm chất ổn định (kể cả chất chống đóng cứng) cần thiết để bảo quản hoặc vận chuyển;
+
+(g) Các sản phẩm đã nêu ở (a), (b), (c), (d), (e) hoặc (f) đã pha thêm tác nhân chống bụi hoặc chất màu hay chất có mùi thơm để dễ nhận biết hoặc vì lý do an toàn, việc pha thêm đó không làm cho sản phẩm trên có công dụng đặc biệt ngoài công dụng thông thường của nó;
+
+(h) Các sản phẩm dưới đây, pha loãng theo nồng độ tiêu chuẩn, để sản xuất thuốc nhuộm azo: muối diazoni, các chất tiếp hợp dùng cho loại muối này và các chất amin có khả năng diazo hoá và các muối của chúng.
+
+2. Chương này không bao gồm:
+
+(a) Hàng hoá thuộc nhóm 15.04 hoặc glyxerin thô thuộc nhóm 15.20;
+
+(b) Cồn êtylic (nhóm 22.07 hoặc 22.08);
+
+(c) Metan hoặc propan (nhóm 27.11);
+
+(d) Hợp chất carbon được nêu ở Chú giải 2 của Chương 28;
+
+(e) Sản phẩm miễn dịch thuộc nhóm 30.02;
+
+(f) Urê (nhóm 31.02 hoặc 31.05);
+
+(g) Chất màu gốc động vật hoặc thực vật (nhóm 32.03), chất màu hữu cơ tổng hợp, các sản phẩm hữu cơ tổng hợp được sử dụng như tác nhân tăng sáng huỳnh quang hay chất phát quang (nhóm 32.04) hoặc thuốc nhuộm hay chất màu khác được làm thành một dạng nhất định hoặc đóng gói để bán lẻ (nhóm 32.12);
+
+(h) Enzim (nhóm 35.07);
+
+(ij) Metaldehyde, hexam ethylennetetramine hoặc chất tương tự, làm thành dạng nhất định (ví dụ, viên, que hay các dạng tương tự) để sử dụng như nhiên liệu, hoặc nhiên liệu lỏng hay khí hoá lỏng đựng trong đồ chứa có dung tích không quá 300cm3 dùng để bơm hoặc bơm lại ga bật lửa hút thuốc hoặc các loại bật lửa tương tự (nhóm 36.06);
+
+(k) Các sản phẩm dùng như chất dập lửa để nạp cho các bình cứu hoả hoặc các loại lựu đạn dập lửa, thuộc nhóm 38.13; các chất tẩy mực đóng gói để bán lẻ, thuộc nhóm 38.24; hoặc(l) Các bộ phận quang học, ví dụ, ethylenediamine t artrate (nhóm 90.01).
+
+3. Các mặt hàng có thể xếp vào hai hay nhiều nhóm thuộc Chương này phải xếp vào nhóm có số thứ tự sau cùng.
+
+4. Đối với các nhóm từ 29.04 đến 29.06, từ 29.08 đến 29.11 và từ 29.13 đến 29.20, khi đề cập đến các dẫn xuất halogen hoá, sulphonat hoá, nitrat hoá hoặc nitroso hoá đều đề cập đến các dẫn xuất hợp chất, như sulpho-halogen hoá, nitro- halogen hoá, nitro-sulpho hoá hoặc nitro-sulpho-halogen hoá.
+
+Theo mục đích của nhóm 29.29, các nhóm nitro hoá hay nitroso hoá không được coi là có "chức nitơ".
+
+Theo mục đích của các nhóm 29.11, 29.12, 29.14, 29.18 và 29.22, "chức ôxi" được hạn chế trong khuôn khổ các chức được nói đến trong nhóm 29.05 đến 29.20 (các nhóm có chứa ôxi hữu cơ đặc trưng).
+
+5. (A) Este của hợp chất hữu cơ chức axit thuộc phân Chương I đến VII với các hợp chất hữu cơ của các phân Chương này phải xếp cùng nhóm với các hợp chất ấy có nghĩa là được xếp vào nhóm có số thứ tự sau cùng trong các phân Chương này.
+
+(B) Este của cồn etylic với các hợp chất hữu cơ có chức axit trong phân Chương từ I đến VII phải xếp vào cùng nhóm với các hợp chất có chức axit tương ứng.
+
+(C) Theo Chú giải 1 của Phần VI và Chú giải 2 của Chương 28 thì:
+
+(1) Muối vô cơ của các hợp chất hữu cơ như các hợp chất có chức axit-, phenol- hoặc enol - hoặc các bazơ hữu cơ, của các phân Chương từ I đến X hoặc nhóm 29.42, phải được xếp vào trong nhóm tương ứng với hợp chất hữu cơ; 
+
+(2) Các muối được tạo nên giữa các hợp chất hữu cơ của các phân Chương I đến X hoặc nhóm 29.42 phải được xếp vào nhóm tương ứng với bazơ hay axit (kể cả các hợp chất có chức phenol hay enol) mà chính từ đó chúng được tạo thành, phải xếp vào nhóm có số thứ tự sau cùng trong Chương; và 
+
+(3) Hợp chất phối trí, trừ các sản phẩm có thể được phân loại trong phân Chương XI hoặc nhóm 29.41, được phân Loại trong nhóm có thứ tự sau cùng trong Chương 29, trong số những phân đoạn phù hợp được tạo bởi “quá trình bẻ gãy ” của tất cả các liên kết kim loại, trừ liên kết carbon – kim loại.
+
+(D) Alcoholate kim loại phải xếp vào cùng nhóm với rượu tương ứng trừ rượu etanol (nhóm 29.05).
+
+(E) Halogenua của axit cacboxylic phải xếp vào cùng nhóm với axit tương đương.
+
+6. Các hợp chất của các nhóm 29.30 và 29.31 là các hợp chất hữu cơ mà trong đó các phân tử chứa, cả các nguyên tử hydro, oxy hoặc nitơ, cả các nguyên tử của các phi kim loại hoặc của kim loại khác (như lưu huỳnh, asen hay chì) liên kết trực tiếp với các nguyên tử carbon.
+
+Nhóm 29.30 (hợp chất lưu huỳnh hữu cơ) và nhóm 29.31 (hợp chất vô cơ - hữu cơ khác) không bao gồm các dẫn xuất đã sulphonat hoá hoặc halogen hoá (kể cả các dẫn xuất hợp chất), ngoài hydro, oxy và nitơ, chỉ có nguyên tử của lưu huỳnh hoặc halogen trực tiếp liên kết với carbon, điều này làm cho các hợp chất trên mang tính chất của dẫn xuất halogen hoá hoặc sulphonat hoá (hoặc các hợp chất dẫn xuất).
+
+7. Nhóm 29.32, 29.33 và 29.34 không bao gồm epoxit có vòng 3 cạnh (có 3 nguyên tử ở trên vòng), xeton peroxit, polyme vòng của aldehyt hoặc của thioaldehyt, anhydrit của các axit carboxilic đa bazơ, este vòng của rượu đa chức hoặc phenol đa chức với axit đa bazơ, hoặc imit của axit đa bazơ.
+
+Các quy định này chỉ áp dụng khi các dị tố Loại ở trên vòng là kết quả duy nhất của chức năng đóng vòng hay các chức năng kể đến ở đây.
+
+8. Theo mục đích của nhóm 29.37:
+
+(a) thuật ngữ “hormon” bao gồm các yếu tố làm tiết hormon hoặc kích thích hormon, các chất ức chế và kháng hormon (anti-hormon);
+
+(b) khái niệm "được sử dụng chủ yếu như hoóc môn" không chỉ bao gồm những dẫn xuất hormon và những chất có cấu trúc tương tự được sử dụng với tác dụng chủ yếu như horm on, mà còn bao gồm những dẫn xuất hormon và những chất có cấu trúc tương tự được sử dụng chủ yếu như chất trung gian trong quá trình tổng hợp các sản phẩm thuộc nhóm này.
+
+Chú giải phân nhóm.
+
+1. Trong bất kỳ nhóm nào của Chương này, các dẫn xuất của một hợp chất hoá học (hay một nhóm các hợp chất hoá học) cần được xếp vào cùng một phân nhóm với hợp chất ấy (hay nhóm hợp chất) với điều kiện là không có sự miêu tả đặc trưng hơn trong các phân nhóm khác và không có phân nhóm nào mang tên “Loại khác” trong những phân nhóm có liên quan.
+
+2. Chú giải 3 Chương 29 không áp dụng cho các phân nhóm của Chương này.
+
+Chương 30
+
+DƯỢC PHẨM
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Đồ ăn hay đồ uống (như đồ ăn theo chế độ ăn kiêng, tiểu đường hoặc đồ ăn để bồi dưỡng sức khoẻ, thực phẩm bổ sung, đồ uống tăng lực và nước khoáng), trừ các chế phẩm dinh dưỡng để truyền tĩnh mạch (Phần IV);
+
+(b) Chế phẩm, như ở dạng viên, kẹo nhai hoặc dạng miếng (thẩm thấu qua da), để trợ giúp người nghiện thuốc lá cai thuốc (nhóm 21.06 hoặc 38.24);
+
+(c) Thạch cao đã nung hoặc nghiền mịn dùng trong nha khoa (nhóm 25.20);
+
+(d) Nước cất hoặc dung dịch nước của các loại tinh dầu, dùng cho y tế (nhóm 33.01);
+
+(e) Các chế phẩm thuộc các nhóm từ 33.03 đến 33.07, ngay cả khi các chế phẩm đó có tính năng phòng bệnh hay chữa bệnh;
+
+(f) Xà phòng hoặc các sản phẩm khác thuộc nhóm 34.01 có chứa thêm dược phẩm;
+
+(g) Các chế phẩm dùng trong nha khoa với thành phần cơ bản là thạch cao (nhóm 34.07); hoặc
+
+(h) Albumin máu chưa điều chế để dùng cho phòng bệnh hoặc chữa bệnh (nhóm 35.02).
+
+2. Theo mục đích của nhóm 30.02, cụm từ "các sản phẩm miễn dịch" áp dụng cho peptit và protein (trừ hàng hóa của nhóm 29.37) chúng liên quan trực tiếp đến sự điều chỉnh các quá trình miễn dịch, như kháng thể đơn dòng (MAB), mảng kháng thể, tiếp hợp kháng thể và tiếp hợp mảng kháng thể, interleukins, interferons (IFN), chemokines và các nhân tố tiêu diệt u bướu (TNF), nhân tố phát triển (GF), hematopoietins và các nhân tố kích thích khuẩn lạc (CSF).
+
+3. Theo mục đích của nhóm 30.03 và 30.04 và Chú giải 4(d) của Chương này, những mục dưới đây cần hiểu như sau:
+
+(a) Những sản phẩm không pha trộn gồm:
+
+(1) Sản phẩm không pha trộn đã hoà tan trong nước;
+
+(2) Toàn bộcác mặt hàng thuộc Chương 28 hoặc 29; và
+
+(3) Các chiết xuất thực vật bằng phương pháp đơn giản thuộc nhóm 13.02, mới chỉ được chuẩn hoá hoặc hoà tan trong dung môi bất kỳ;
+
+(b) Những sản phẩm đã pha trộn:
+
+(1) Các dung dịch keo và huyền phù (trừ lưu huỳ nh dạng keo);
+
+(2) Các chiết xuất thực vật thu được từ việc xử lý hỗn hợp các nguyên liệu thực vật; và
+
+(3) Muối và chất cô đặc thu được từ việc làm bay hơi nước khoáng tự nhiên.
+
+4. Nhóm 30.06 chỉ áp dụng cho các chất sau đây, những chất này phải xếp vào nhóm này và không thể đưa vào nhóm nào khác của Danh mục:
+
+(a) Chỉ cat gut phẫu thuật vô trùng, các vật liệu vô trùng tương tự (kể cả chỉ phẫu thuật tự tiêu và chỉ nha khoa vô trùng) và băng dính vô trùng dùng băng bó vết thương trong phẫu thuật;
+
+(b) Tảo nong và nút tảo nong vô trùng;
+
+(c) Các sản phẩm cầm máu vô trùng dùng cho giải phẫu hoặc nha khoa; các miếng chắn dính vô trùng dùng trong phẫu thuật hoặc nha khoa, có hay không tự tiêu;
+
+(d) Chất cản quang dùng để chiếu, chụp X-quang và các thuốc thử chẩn đoán bệnh cho bệnh nhân là các sản phẩm không pha trộn đóng gói theo liều lượng hoặc các sản phẩm gồm hai thành phần trở lên đã pha trộn dùng cho mục đích trên;
+
+(e) Thuốc thử nhóm máu;
+
+(f) Xi măng hàn răng và các chất hàn răng khác; xi măng gắn xương;
+
+(g) Hộp và bộ dụng cụ cấp cứu;
+
+(h) Chế phẩm hoá học tránh thai dựa trên hormon, trên các sản phẩm khác thuộc nhóm 29.37 hoặc trên các chất diệt tinh trùng;
+
+(ij) Các chế phẩm gel được sản xuất để sử dụng cho người hoặc thú y như chất bôi trơn cho các bộ phận của cơ thể khi tiến hành phẫu thuật hoặc khám bệnh hoặc như một chất gắn kết giữa cơ thể và các thiết bị y tế;
+
+(k) Phế thải dược phẩm, đó là, các loại dược phẩm không thích hợp đối với mục đích dự kiến ban đầu của nó, ví dụ, hết hạn sử dụng; và
+
+(l) Dụng cụ chuyên dụng cho mổ tạo hậu môn giả, đã được cắt thành hình dạng nhất định và gắn với các viên nhện hoặc tấm mặt của chúng dùng cho như thông ruột, hồi tràng và mở niệu đạo.
+
+Chương 31
+
+PHÂN BÓN
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Máu động vật thuộc nhóm 05.11;
+
+(b) Các hợp chất riêng biệt đã được xác định về mặt hoá học (trừ những mặt hàng đã ghi trong các Chú giải 2(a), 3(a), 4(a) hoặc 5 dưới đây); hoặc (c) Các tinh thể kali clorua nuôi cấy (trừ các bộ phận quang học) mỗi tinh thể nặng từ 2,5g trở lên, thuộc nhóm 38.24; các bộ phận quang học bằng kali clorua (nhóm 90.01).
+
+2. Nhóm 31.02 chỉ áp dụng cho các mặt hàng sau đây, với điều kiện không được tạo thành các hình dạng hoặc đóng gói theo cách thức đã được m ô t ả trong nhóm 31.05:
+
+(a) Mặt hàng đáp ứng một trong các mô tả sau:
+
+(i) Natri nitrat, tinh khiết hoặc không tinh khiết;
+
+(ii) Amoni nitrat, tinh khiết hoặc không tinh khiết;
+
+(iii) Muối kép, tinh khiết hoặc không tinh khiết, của amoni sulphat và amoni nitrat;
+
+(iv) Amoni sulphat, tinh khiết hoặc không tinh khiết;
+
+(v) Muối kép (tinh khiết hoặc không tinh khiết) hoặc hỗn hợp canxi nitrat và amoni nitrat;
+
+(vi) Muối kép (tinh khiết hoặc không tinh khiết) hoặc hỗn hợp canxi nitrat và magie nitrat;
+
+(vii) Canxi xianam it, tinh khiết hoặc không tinh khiết hoặc xử lý bằng dầu;
+
+(viii) Urê, tinh khiết hoặc không tinh khiết.
+
+(b) Phân bón gồm bất kỳ các loại nào đã ghi trong mục (a) trên được pha trộn với nhau.
+
+(c) Phân bón chứa amoni clorua hoặc các loại bất kỳ đã ghi trong mục (a) hoặc (b) trên đây được pha trộn với đá phấn, thạch cao hoặc các chất vô cơ không phải là phân bón.
+
+(d) Phân bón ở dạng lỏng gồm những mặt hàng ghi trong mục (a)(ii) hoặc (viii) kể trên, hoặc hỗn hợp của những mặt hàng này, ở dạng dung dịch nước hoặc dạng dung dịch amoniac.
+
+3. Nhóm 31.03 chỉ áp dụng cho các mặt hàng dưới đây, với điều kiện không được tạo thành các hình dạng hoặc đóng gói theo cách thức đã được m ô t ả trong nhóm 31.05:
+
+(a) Mặt hàng đáp ứng một trong các mô tả sau:
+
+(i) Xỉ bazơ;
+
+(ii) Phosphat tự nhiên thuộc nhóm 25.10, đã nung hoặc xử lý bằng nhiệt để loại bỏ tạp chất;
+
+(iii) Supephosphat (đơn, kép hoặc ba);
+
+(iv) Canxi hydro orthophosphat có hàm lượng flo từ 0,2% trở lên tính trên trọng lượng sản phẩm khô khan nước.
+
+(b) Phân bón gồm bất kỳ các loại được mô tả ở mục (a) trên đây đã pha trộn với nhau, nhưng không xem xét hàm lượng flo.
+
+(c) Phân bón chứa bất kỳ các loại được mô tả trong mục (a) hoặc (b) trên đây, nhưng không hạn chế hàm lượng flo, được trộn với đá phấn, t hạch cao hoặc các chất vô cơ khác không phải là phân bón.
+
+4. Nhóm 31.04 chỉ áp dụng cho các loại mặt hàng dưới đây, với điều kiện là chúng không được tạo thành các hình dạng hoặc đóng gói theo cách thức được m ô tả ở nhóm 31.05:
+
+(a) Mặt hàng đáp ứng với một trong các mô tả sau:
+
+(i) Muối kali tự nhiên dạng thô (ví dụ, cacnalit, kainit và xinvit);
+
+(ii) Kali clorua, tinh khiết hoặc không tinh khiết, trừ loại ghi trong Chú giải 1(c) ở trên;
+
+(iii) Kali sulphat, tinh khiết hoặc không tinh khiết;
+
+(iv) Magiê kali sulphat, tinh khiết hoặc không tinh khiết.
+
+(b) Phân bón gồm bất kỳ các loại đã mô tả trong mục (a) trên đây được pha trộn với nhau.
+
+5. Amoni dihydroorthophosphat (monoamoni phosphat) và diamoni hydroorthophosphat (diamoni phosphat), tinh khiết hoặc không tinh khiết, và hỗn hợp của 2 loại đó, được xếp vào nhóm 31.05.
+
+6. Theo mục đích của nhóm 31.05, khái niệm "các loại phân bón khác" chỉ áp dụng cho các sản phẩm cùng loại được sử dụng như phân bón và chứa ít nhất một trong các nguyên tố cấu thành cơ bản của phân bón như nitơ, phospho hoặc kali.
+
+Chương 32
+
+CÁC CHẤT CHIẾT XUẤT LÀM THUỐC NHUỘM HOẶC THUỘC DA; TA NANH VÀ CÁC CHẤT DẪN XUẤT CỦA CHÚNG; THUỐC NHUỘM, THUỐC MÀU VÀ CÁC CHẤT MÀU KHÁC; SƠN VÀ VÉCNI; CHẤT GẮN VÀ CÁC LOẠI MATÍT KHÁC; CÁC LOẠI MỰC
+
+Chú giải
+
+1. Chương này không bao gồm:
+
+(a) Các nguyên tố hoặc hợp chất đã được xác định riêng về mặt hoá học (tr ừ những chất hay hợp chất thuộc nhóm 32.03 hay 32.04, các chất vô cơ sử dụng như chất phát quang (nhóm 32.06), thuỷ tinh thu được từ thạch anh nung chảy hoặc silic đã nung chảy khác ở dạng đã nêu trong nhóm 32.07, và kể cả thuốc nhuộm và các chất màu khác đã làm thành dạng nhất định hay đóng gói để bán lẻ thuộc nhóm 32.12);
+
+(b) Tanat hoặc các chất dẫn xuất tananh khác của các sản phẩm thuộc các nhóm từ 29.36 đến 29.39, 29.41 hoặc 35.01 đến 35.04; hoặc
+
+(c) Matit asphalt hoặc matit bitum khác (nhóm 27.15).
+
+2. Nhóm 32.04 kể các các hỗn hợp của muối diazoni ổn định và các chất tiếp hợp để sản xuất các phẩm nhuộm azo.
+
+3. Các nhóm 32.03, 32.04, 32.05 và 32.06 chỉ áp dụng cho các chế phẩm dựa trên các chất màu (kể cả trường hợp thuộc nhóm 32.06, các chất màu thuộc nhóm 25.30 hoặc Chương 28, vảy và bột kim loại) sử dụng để nhuộm màu mọi chất liệu hoặc dùng như là nguyên liệu trong việc sản xuất các chế phẩm màu. Tuy nhiên nhóm này không áp dụng cho các chất màu phân tán trong môi trường không chứa nước, ở dạng lỏng hoặc dạng bột nhão, dùng để sản xuất sơn, kể cả chất men tráng (nhóm 32.12) hay dùng cho các chế phẩm khác thuộc nhóm 32.07, 32.08, 32.09, 32.10, 32.12, 32.13 hoặc 32.15.
+
+4. Nhóm 32.08 kể cả các dung dịch (trừ colodion) gồm có sản phẩm bất kỳ đã mô tả trong các nhóm từ 39.01 đến 39.13 trong các dung môi hữu cơ dễ bay hơi khi trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch.
+
+5. Khái niệm "chất màu" trong Chương này không bao gồm các sản phẩm dùng như chất độn trong các loại sơn dầu, mặc dù có hoặc không phù hợp cho các chất keo màu.
+
+6. Khái niệm "lá phôi dập" trong nhóm 32.12 chỉ áp dụng cho các tấm mỏng thuộc loại dùng để in, ví dụ, bìa sách hoặc dải băng mũ, và làm bằng:
+
+(a) Bột kim loại (kể cả các kim loại quý) hoặc chất màu, đông kết bằng keo, gelatin hoặc chất kết dính khác; hoặc
+
+(b) Kim loại (kể cả kim loại quý) hoặc chất màu, kết tủa trên một tấm làm nền bằng vật liệu bất kỳ.
+
+Chú giải mặt hàng.
+
+1. Mặt hàng “Bán thành phẩm của sơn ”, tuỳ theo loại sơn được phân loại vào các phân nhóm 32.08, 32.09, 32.10 là sản phẩm ở dạng lỏng và dạng bột nhão, (không phải là chất màu thuộc các nhóm 32.04, 32.06 và 32.12), có tính chất, hàm lượng chất màu, chất tạo màng gần tương tự như sơn, sau khi được pha thêm một ít loại phụ gia và dung môi hữu cơ là tạo thành sơn thành phẩm
+
+Chương 33
+
+TINH DẦU VÀ CÁC CHẤT TỰA NHỰA; NƯỚC HOA, MỸ PHẨM HOẶC CÁC CHẾ PHẨM DÙNG CHO VỆ SINH
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Nhựa dầu tự nhiên hoặc chiết xuất thực vật thuộc nhóm 13.01 hoặc 13.02;
+
+(b) Xà phòng hoặc các sản phẩm khác thuộc nhóm 34.01; hoặc
+
+(c) Gôm, dầu gỗ thông hoặc dầu thông sulphat hoặc các sản phẩm khác thuộc nhóm 38.05.
+
+2. Khái niệm "chất thơm" trong nhóm 33.02 chỉ liên quan tới các chất thuộc nhóm 33.01, các thành phần thơm tách từ các chất đó hoặc chất thơm tổng hợp.
+
+3. Các nhóm từ 33.03 đến 33.07 áp dụng, không kể những cái khác, cho các sản phẩm, đã hoặc chưa pha trộn (trừ nước cất tinh dầu và dung dịch nước của tinh dầu), phù hợp dùng cho các hàng hoá đã ghi trong các nhóm này và được đóng gói để bán lẻ.
+
+4. Khái niệm “ nước hoa, mỹ phẩm hoặc các chế phẩm dùng cho vệ sinh ” của nhóm 33.07 áp dụng, không kể những cái khác, cho các sản phẩm sau đây: các túi nhỏ đựng nước hoa; các chế phẩm có hương thơm khi đốt; giấy thơm và các loại giấy đã thấm hoặc tẩm mỹ phẩm; dung dịch dùng cho kính áp tròng hoặc mắt nhân tạo; mền xơ, phớt và các sản phẩm không dệt, đã thấm tẩm, tráng hoặc phủ nước hoa hoặc mỹ phẩm; các chế phẩm vệ sinh dùng cho động vật.
+
+Chương 34
+
+XÀ PHÒNG, CÁC CHẤT HỮU CƠ HOẠT ĐỘNG BỀ MẶT, CÁC CHẾ PHẨM DÙNG ĐỂ GIẶT, RỬA, CÁC CHẾ PHẨM BÔI TRƠN, CÁC LOẠI SÁP NHÂN T ẠO, SÁP CHẾ BIẾN, CÁC CHẾ PHẨM DÙNG ĐỂ ĐÁNH BÓNG HOẶC TẨY SẠCH, NẾN VÀ CÁC SẢN PHẨM TƯƠNG TỰ, BỘT NHÃO DÙNG LÀM HÌNH MẪU, SÁP DÙNG TRONG NHA KHOA VÀ CÁC CHẾ PHẨM DÙNG TRONG NHA KHOA CÓ THÀNH PHẦN CƠ BẢN LÀ THẠCH CAO
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Chế phẩm hay hỗn hợp ăn được chế biến từ mỡ hay dầu động vật hoặc thực vật được dùng như chế phẩm tách khuôn (nhóm 15.17);
+
+(b) Các hợp chất đã xác định về mặt hoá học riêng biệt; hoặc
+
+(c) Dầu gội đầu, bột hoặc kem đánh răng, kem cạo râu và b ọt cạo râu, hoặc các chế phẩm dùng để tắm, chứa xà phòng hay chất hữu cơ hoạt động bề mặt khác (nhóm 33.05, 33.06 hoặc 33.07).
+
+2. Theo mục đích của nhóm 34.01, khái niệm "xà phòng" chỉ áp dụng cho loại xà phòng hoà tan trong nước. Xà phòng và các sản phẩm khác thuộc nhóm 34.01 có thể ch ứa các chất phụ trợ (ví dụ chất tẩy, bột mài mòn, chất độn hoặc dược phẩm ). Các sản phẩm có chứa bột mài mòn phải xếp vào nhóm 34.01 nếu dùng ở dạng thanh, bánh dạng viên hay dạng khuôn nén. Các dạng khác sẽ được xếp vào nhóm 34.05 như "bột cọ rửa và các chế phẩm tương tự".
+
+3. Theo mục đích của nhóm 34.02 "các chất hữu cơ hoạt động bề mặt" là các sản phẩm khi hoà tan trong nước với nồng độ 0,5% ở nhiệt độ 20oC, để trong một giờ ở nhiệt độ như trên:
+
+(a) Cho một chất lỏng trong suốt hay trắng m ờ hoặc thể sữ a mà không bị phân tách các chất không hoà tan; và.
+
+(b) Giảm sức căng bề mặt nước xuống 4,5 x 10-2 N/m (45 dyne/cm) hoặc thấp hơn
+
+4.Trong nhóm 34.03 khái niệm "dầu có nguồn gốc từ dầu mỏ và dầu thu được từ khoáng bitum" áp dụng với các sản phẩm như đã định nghĩa tại Chú giải 2 Chương 27.
+
+5. Trong nhóm 34.04, căn cứ vào giới hạn quy định dưới đây, khái niệm “sáp nhân tạo và sáp chế biến" chỉ áp dụng cho:
+
+(a) Các sản phẩm hữu cơ có tính chất sáp được sản xuất bằng phương pháp hoá học, có hoặc không hoà tan trong nước;
+
+(b) Các sản phẩm thu được bằng phương pháp pha trộn các loại sáp khác nhau;
+
+(c) Các sản phẩm có tính chất sáp với thành phần cơ bản là một hay nhiều loại sáp và chứa chất béo, nhựa, khoáng chất hay nguyên liệu khác.
+
+Nhóm này không áp dụng với:
+
+(a) Các sản phẩm thuộc nhóm 15.16, 34.02 hoặc 38.23 ngay cả khi các sản phẩm đó có tính chất sáp;
+
+(b) Sáp động vật hoặc thực vật không pha trộn, đã hoặc chưa tinh chế hoặc pha màu của nhóm 15.21;
+
+(c) Sáp khoáng chất hay sản phẩm tương tự thuộc nhóm 27.12, đã hoặc chưa trộn lẫn hay mới chỉ pha màu; hoặc
+
+(d) Sáp pha trộn, phân tán hay hoà tan trong dung môi lỏng (nhóm 34.05, 38.09, v.v...)
+
+Chú giải mặt hàng.
+
+1. Mặt hàng “Phôi xà phòng” thuộc phân nhóm 3401.20.20 là xà phòng ở dạng bán thành phẩm, chưa có bao bì, nhãn mác.
+
+2. Mặt hàng “Chế phẩm dập lửa” được sửa đổi tên gọi thành "Chất hoạt động bề mặt thích hợp để sản xuất chế phẩm chữa cháy" thuộc phân nhóm 3402.19.10 phải có xác nhận của Cục Cảnh sát phòng cháy chữa cháy về công dụng.
+
+Chương 35
+
+CÁC CHẤT CHỨA ANBUMIN; CÁC DẠNG TINH BỘT BIẾN TÍNH; KEO HỒ; ENZIM 
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Men (nhóm 21.02);
+
+(b) Các phân đoạn của máu (trừ anbumin máu chưa điều chế dùng cho phòng bệnh hoặc chữa bệnh), thuốc hoặc các sản phẩm khác thuộc Chương 30; 
+
+(c) Các chế phẩm enzym dùng để chuẩn bị thuộc da (nhóm 32.02);
+
+(d) Các chế phẩm enzym dùng để ngâm, rửa hoặc các sản phẩm khác thuộc Chương 34;
+
+(e) Các loại prot ein làm cứng (nhóm 39.13); hoặc
+
+(f) Các sản phẩm gelatin thuộc ngành công nghiệp in (Chương 49).
+
+2. Theo mục đích của nhóm 35.05, khái niệm "dextrin" chỉ các sản phẩm tinh bột đã phân giải với hàm lượng đường khử, tính theo hàm lượng chất khô dextroza, không quá 10%.
+
+Như vậy các sản phẩm có hàm lượng đường khử trên 10% sẽ thuộc nhóm 17.02.
+
+Chương 36
+
+CHẤT NỔ; CÁC SẢN PHẨM PHÁO; DIÊM; CÁC HỢP KIM TỰ CHÁY; CÁC CHẾ PHẨM DỄ CHÁY KHÁC
+
+Chú giải.
+
+1. Chương này không bao gồm các hợp chất đã được xác định riêng về mặt hoá học trừ những loại được mô tả ở Chú giải 2(a) hoặc 2(b) dưới đây.
+
+2. Khái niệm “các sản phẩm làm từ vật liệu dễ cháy ” thuộc nhóm 36.06 chỉ áp dụng cho:
+
+(a) Metaldehyde, hexamethylenetetram ine và các chất tương tự, đã làm thành dạng nhất định (ví dụ, viên, que hoặc các dạng tương tự) dùng làm nhiên liệu; nhiên liệu có thành phần chủ yếu là cồn, và nhiên liệu đã điều chế tương tự, ở dạng rắn hoặc bán rắn;
+
+(b) Nhiên liệu lỏng hoặc nhiên liệu khí hoá lỏng đựng trong bình dùng cho nạp hoặc nạp lại ga bật lửa châm thuốc hoặc các bật lửa tương tự và có dung tích không quá 300 cm3; và
+
+(c) Nhựa thông, các vật tạo sáng bằng lửa và loại tương tự.
+
+Chương 37
+
+VẬT LIỆU ẢNH HOẶC ĐIỆN ẢNH
+
+Chú giải.
+
+1. Chương này không bao gồm các phế liệu hoặc phế thải.
+
+2. Trong Chương này từ “ảnh” liên quan đến quá trình tạo các ảnh có thể nhìn thấy được, bằng cách chiếu tia sáng hoặc bằng tác động các dạng tia phát xạ khác lên bề mặt nhạy sáng trực tiếp hay gián tiếp.
+
+Chương 38
+
+CÁC SẢN PHẨM HÓA CHẤT KHÁC
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Các nguyên tố hoặc các hợp chất được xác định riêng về mặt hoá học trừ những trường hợp sau:
+
+(1) Graphit nhân tạo (nhóm 38.01);
+
+(2) Thuốc trừ sâu và côn trùng gây hại, thuốc diệt nấm, thuốc diệt cỏ, thuốc chống n ảy mầm, thuốc điều hoà sinh trưởng cây trồng, thuốc khử trùng và các sản phẩm tương tự đã đóng gói theo cách thức được mô tả ở nhóm 38.08;
+
+(3) Các sản phẩm dùng như vật liệu nạp cho bình dập lửa hoặc lựu đạn dập lửa (nhóm 38.13);
+
+(4) Các chất quy chiếu được chứng nhận nêu tại Chú giải 2 dưới đây;
+
+(5) Các sản phẩm ghi trong Chú giải 3(a) hoặc 3(c) dưới đây;
+
+(b) Hỗn hợp hoá chất với thực phẩm hoặc các chất có giá trị dinh dưỡng khác, dùng trong quá trình chế biến thực phẩm cho người (chủ yếu thuộc nhóm 21.06);
+
+(c) Xỉ, tro và cặn bã (kể cả bùn cặn, trừ bùn cặn của nước thải) chứa kim loại, arsen hoặc hỗn hợp của chúng và tho ả mãn các yêu cầu của Chú giải 3(a) hoặc 3(b) thuộc Chương 26 (nhóm 26.20);
+
+(d) D ược phẩm (nhóm 30.03 hoặc 30.04); hoặc
+
+(e) Chất xúc tác đã qua sử dụng dùng cho tách kim loại cơ bản hoặc dùng cho sản xuất các hợp chất hoá học của kim loại (nhóm 26.20), chất xúc tác đã qua sử dụng dùng chủ yếu cho việc thu hồi kim loại quý (nhóm 71.12) hoặc chất xúc tác chứa các kim loại hoặc các hợp kim kim loại ở các dạng, ví dụ, bột mịn hoặc được sàng qua lưới dệt (Phần XIV hoặc X V).
+
+2.(A) Theo mục đích của nhóm 38.22, thuật ngữ “các chất qui chiếu được chứng nhận ” có nghĩa là các chất qui chiếu được cấp một giấy chứng nhận công bố các tiêu chu ẩn về các tính chất được công nhận, các phương pháp để xác định những tiêu chuẩn đó, độ tin cậy của mỗi tiêu chu ẩn phù hợp cho mục đích phân tích, chu ẩn hoá hoặc qui chiếu.
+
+(B) Ngo ại trừ các sản phẩm của Chương 28 hoặc 29, để phân loại các chất qui chiếu được chứng nhận, nhóm 38.22 sẽ được ư u tiên trước so với bất cứ một nhóm nào khác trong Danh mục.
+
+3. Nhóm 38.24 kể cả những hàng hoá được nêu dưới đây, những hàng hoá này không được xếp vào bất kỳ nhóm nào trong Danh mục:
+
+(a) Tinh thể nuôi cấy (trừ các bộ phận quang học) có trọng lượng mỗi tinh thể không dưới 2,5 g, bằng oxit magiê hoặc các muối halogenua của kim loại kiềm hoặc kiềm th ổ;
+
+(b) Dầu rượu tạp; dầu dippel;
+
+(c) Chất tẩy mực đã đóng gói để bán lẻ;
+
+(d) Chất sửa giấy n ến, các chất lỏng dùng để xoá khác và băng xóa (trừ các sản phẩm thuộc nhóm 96.12), được đóng gói để bán lẻ; và
+
+(e) Chất thử gia nhiệt gốm sứ, nóng chảy được (ví dụ, nón Seger).
+
+4. Trong toàn bộ Danh mục, “rác thải đô thị” có nghĩa là rác thải được thu hồi từ các hộ gia đình, khách sạn, nhà hàng, bệnh viện, cửa hàng, văn phòng,… rác thải thu được do quét vỉa hè và đường phố cũng như rác thải thu được do phá huỷ và xây dựng. Nhìn chung rác thải đô thị chứa một lượng lớn các vật liệu như nhựa, cao su, gỗ, giấy, các sản phẩm dệt, thuỷ tinh, kim loại, thức ăn, đồ đạc nội thất bị hỏng và các vật dụng bị hỏng hoặc thải loại khác. Tuy nhiên, thuật ngữ “rác thải đô thị”, không bao gồm:
+
+(a) Vật liệu hoặc vật phẩm riêng biệt đã được phân loại từ rác thải, như phế thải nhựa, cao su, gỗ, giấy, đồ dệt, thuỷ tinh hoặc kim loại và ắc qui đã qua sử dụng, được đưa vào các nhóm phù hợp của chúng trong Danh mục;
+
+(b) Phế thải công nghiệp;
+
+(c) Phế thải dược phẩm, như được ghi trong Chú giải 4 (k) của Chương 30; hoặc
+
+(d) Rác thải bệnh viện, như được nêu trong Chú giải 6 (a) dưới đây.
+
+5. Theo mục đích của nhóm 38.25, “bùn cặn của nước thải” có nghĩa là bùn cặn thu được từ nhà máy xử lý nước thải đô thị và kể cả phế thải trước khi xử lý, các chất phát sinh do cọ rửa và bùn cặn chưa làm ổn định. Bùn cặn đã làm ổn định thích hợp để sử dụng như phân bón bị loại trừ khỏi Chương này (Chương 31).
+
+6. Theo mục đích của nhóm 38.25, khái niệm “ chất thải khác” áp dụng đối với:
+
+(a) Rác thải bệnh viện, là rác thải bẩn từ việc nghiên cứu y khoa, chẩn đoán, điều trị hoặc từ các khâu y khoa khác, phẫu thuật, nha khoa hoặc thú y, thường chứa các mầm bệnh và các chất dược liệu và đòi hỏi quy trình xử lý đặc biệt (ví dụ, băng bẩn, găng tay đã sử dụng và ống tiêm đã sử dụng);
+
+(b) Dung môi hữu cơ thải;
+
+(c) Chất thải từ dung dịch tẩy kim loại, chất lỏng thuỷ lực, chất lỏng dùng cho phanh và chất lỏng chống đông; và
+
+(d) Chất thải khác từ ngành công nghiệp hoá chất hoặc các ngành công nghiệp có liên quan.
+
+Tuy nhiên, khái niệm “chất thải khác” không bao gồm chất thải chứa chủ yếu dầu có nguồn gốc từ dầu mỏ hoặc dầu thu được từ các khoáng bitum (nhóm 27.10).
+
+7. Theo mục đích nhóm 38.26, thuật ngữ "diesel sinh học" nghĩa là este mono-alkyl của các axit béo được sử dụng làm nhiên liệu, có nguồn gốc từ dầu, mỡ của động thực vật, đã hoặc chưa sử dụng.
+
+Chú giải phân nhóm.
+
+1. Phân nhóm 3808.50 chỉ bao gồm những hàng hoá thuộc nhóm 38.08, chứa một hay nhiều các chất sau đây: aldrin (ISO); binap acryl (ISO); camphechlor (ISO) (toxaphene); captafol (ISO); chlordane (ISO); chlordimeform (ISO); chlorobenzilate (ISO); DDT (ISO) (clofenot ane (INN), 1,1,1-trichloro-2,2-bis(p-chlorophenyl)ethane); dieldrin (ISO, INN); 4,6-dinitro-o-cresol (DNOC (ISO)) hoặc muối của nó; dinoseb (ISO), các muối hoặc các este của chúng; ethylene dibromide (ISO) (1,2- dibromoethane); ethylene dichloride (ISO) (1,2-dichloroethane); fluoroacet amide (ISO); heptachlor (ISO); hexachlorobenzene (ISO); 1,2,3,4,5,6-hexachlorocy clohexane (HCH (ISO)), kể cả lindan (ISO, INN); các hợp chất của thuỷ ngân; met hamidophos (ISO); m onocrotophos (ISO); oxirane (ethylene oxide); p arathion (ISO); parathion- methyl (ISO) (methyl-parathion); pentachlorophenol (ISO), các muối hoặc các este của chúng; phospham idon (ISO); 2,4,5-T (ISO) (2,4,5-trichlorophenoxyacetic acid), các muối của chúng hoặc các este của chúng; hợp chất của chúng.
+
+Phân nhóm 3808.50 cũng bao gồm các bột có khả năng tạo thành kích thước hạt mịn hơn chứa hỗn hợp của benomy l (ISO), carbofuran (ISO) và thiram (ISO). 
+
+2. Theo mục đích của các phân nhóm 3825.41 và 3825.49, “dung môi hữu cơ thải” là các chất thải có chứa chủ yếu dung môi hữu cơ, không còn phù hợp để sử dụng tiếp như các sản phẩm ban đầu, được hoặc không được sử dụng cho mục đích thu hồi dung môi.
+
+Chú giải mặt hàng.
+
+1. Mặt hàng “Chất kết dính Ca2LS Lignosulphonat Canxi (Calcium Lignosulfonate) dùng trong sản xuất gạch chịu lửa” thuộc phân nhóm 3804.00.90 là một loại polyme thiên nhiên được sử dụng với vai trò chất kết dính hữu cơ dùng trong sản xuất gạch chịu lửa có thành phần cấu tạo như sau:
+
+- Calcium Lignosulfonat e;
+
+- Sulphite sulphur khoảng 2,3%;
+
+- Tổng Sulphur khoảng 6,9%;
+
+- Reducing Surgar khoảng 5%;
+
+- Reducing Sugar Hexoses khoảng 3,8%;
+
+- Ash khoảng 14%;
+
+- pH khoảng 6,5%.
+
+Phần VII
+
+PLASTIC VÀ CÁC SẢN PHẨM BẰNG PLASTIC; CAO SU VÀ CÁC SẢN PHẨM BẰNG CAO SU
+
+Chú giải.
+
+1. Các mặt hàng xếp thành bộ từ hai hay nhiều phần cấu thành riêng biệt, trong đó một số hoặc tất cả các phần cấu thành của các mặt hàng nằm trong Phần này được trộn với nhau để tạo ra một sản phẩm của Phần VI hay VII, phải được xếp vào nhóm phù hợp với sản phẩm đó, với điều kiện các phần cấu thành đó thoả mãn:
+
+(a) theo cách thức đóng gói của chúng cho th ấy rõ ràng là chúng được sử dụng cùng nhau mà không cần phải đóng gói lại;
+
+(b) được đi kèm cùng với nhau; và (c) có thể nh ận biết, thông qua t ính chất hoặc tỷ lệ tương đối mà các phần cấu thành tạo nên, b ổ sung cho nhau.
+
+2. Trừ những mặt hàng trong nhóm 39.18 hoặc 39.19, plastic, cao su và các sản phẩm của chúng, đã in hoa văn, các ký tự hoặc biểu tượng tranh ảnh, mà không chỉ đơn thu ần phụ c vụ cho công dụng chính của sản phẩm đó, được xếp vào Chương 49.
+
+Chương 39
+
+PLASTIC VÀ CÁC SẢN PHẨM BẰNG PLASTIC
+
+Chú giải.
+
+1. Trong toàn bộ Danh mục khái niệm “plastic” có nghĩa là các loại nguyên liệu thuộc nhóm 39.01 đến 39.14 có khả năng tạo thành hình dạng dưới tác động bên ngoài (thường là nhiệt độ, áp suất, nếu cần có thể thêm dung môi hay các chất hóa dẻo) tại thời điểm polyme hóa hoặc tại các giai đoạn tiếp theo bằng phương pháp đúc, đổ khuôn, đùn, cán hay các quá trình tạo hình khác và giữ nguyên hình dạng khi không còn tác động bên ngoài.
+
+Trong toàn bộ Danh mục, bất kỳ nội dung nào liên quan đến “plastic” cũng bao gồm sợi lưu hóa. Tuy nhiên, thuật ngữ này không áp dụng đối với các vật liệu được coi là vật liệu dệt thuộc Phần XI.
+
+2. Chương này không bao gồm:
+
+(a) Các chế phẩm dầu bôi trơn của nhóm 27.10 hoặc 34.03;
+
+(b) Các loại sáp thuộc nhóm 27.12 hay 34.04;
+
+(c) Các hợp chất hữu cơ được xác định riêng về mặt hóa học (Chương 29);
+
+(d) Heparin hoặc muối của nó (nhóm 30.01);
+
+(e) Dung dịch (trừ dung dịch keo) gồm các sản phẩm bất kỳ được mô tả trong nhóm 39.01 đến 39.13 trong các dung môi hữu cơ dễ bay hơi khi trọng lượng dung môi vượt quá 50% tính theo trọng lượng dung dịch (nhóm 32.08); lá phôi dập thuộc nhóm 32.12;
+
+(f) Các chất hữu cơ hoạt động bề mặt hoặc các chế phẩm thuộc nhóm 34.02; 
+
+(g) Gôm nấu chảy hoặc gôm este (nhóm 38.06);
+
+(h) Các chất phụ gia đã điều chế dùng cho dầu khoáng (kể cả xăng) hoặc cho các loại chất lỏng sử dụng như dầu khoáng (nhóm 38.11);
+
+(ij) Các chất lỏng thuỷ lực đã được điều chế từ polyglycol, silicon hoặc các polyme khác thuộc Chương 39 (nhóm 38.19);
+
+(k) Chất thử chuẩn đoán hoặc chất thử thí nghiệm có lớp bồi bằng nhựa (nhóm 38.22);
+
+(l) Cao su tổng hợp, như định nghĩa của Chương 40, hoặc các sản phẩm của chúng;
+
+(m) Bộ đồ yên cương (nhóm 42.01) hay các loại hòm, vali, túi xách tay hay các loại hộp đựng khác thuộc nhóm 42.02;
+
+(n) Dây tết bện, các sản phẩm bằng liễu gai hoặc các sản phẩm khác thuộc Chương 46;
+
+(o) Các loại tấm phủ tường thuộc nhóm 48.14;
+
+(p) Các mặt hàng thuộc Phần XI (nguyên liệu và các sản phẩm dệt);
+
+(q) Các mặt hàng thuộc Phần XII (ví dụ, hàng giầy dép, mũ và các vật đội đầu khác, dù, ô che nắng, batoong, roi da, roi điều khiển súc vật kéo hay các bộ phận của các mặt hàng trên);
+
+(r) Đồ trang sức làm bằng chất liệu khác thuộc nhóm 71.17;
+
+(s) Các mặt hàng thuộc Phần XVI (máy và các thiết bị cơ khí hay điện);
+
+(t) Phụ tùng máy bay hoặc xe thuộc Phần XVII;
+
+(u) Các mặt hàng thuộc Chương 90 (ví dụ, các bộ phận quang học, gọng kính đeo, dụng cụ vẽ);
+
+(v) Các mặt hàng thuộc Chương 91 (ví dụ, vỏ đồng hồ thời gian hay vỏ đồng hồ cá nhân);
+
+(w) Các mặt hàng thuộc Chương 92 (ví dụ, nhạc cụ hay các bộ phận của nhạc cụ );
+
+(x) Các mặt hàng thuộc Chương 94 (ví dụ, đồ nội thất, đèn và bộ đèn, biển hiệu được chiếu sáng, nhà lắp ghép);
+
+(y) Các mặt hàng thuộc Chương 95 (ví dụ, đồ chơi, thiết bị trò chơi, dụng cụ thể thao); hoặc
+
+(z) Các mặt hàng thuộc Chương 96 (ví dụ, bàn chải, khuy, khoá kéo, lược, ống tẩu hút thuốc lá, đót thuốc lá hay các loại tương tự, bộ phận bình chân không hoặc các loại tương tự, bút, bút chì bấm ).
+
+3. Nhóm 39.01 đến 39.11 chỉ áp dụng đối với các mặt hàng được sản xuất bằng phương pháp tổng hợp hoá học, thuộc các loại sau:
+
+(a) Các loại polyolefin tổng hợp dạng lỏng có hàm lượng dưới 60% tính theo thể tích cất thu được bằng phương pháp chưng cất giảm áp ở nhiệt độ 300oC, áp suất 1.013 milibar (nhóm 39.01 và 39.02);
+
+(b) Các loại nhựa chưa được polyme hoá ở mức độcao, thuộc loại comarone- indene (nhóm 39.11);
+
+(c) Các loại polyme tổng hợp khác trung bình có tối thiểu 5 đơn vị monome trong mạch;
+
+(d) Silicon (nhóm 39.10);
+
+(e) Resol (nhóm 39.09) và các tiền polyme khác.
+
+4. Thuật ngữ “copolyme” dùng để chỉ tất cả các loại polyme trong thành phần của nó không chứa loại monome đơn nào chiếm 95% tính theo trọng lượng trở lên của tổng hàm lượng polyme.
+
+Theo mục đích của Chương này, trừ khi có yêu cầu khác, các copolyme (kể cả copolyme ngưng tụ, các sản phẩm copolyme cộng hợp, copolyme khối và copolyme ghép) và hỗn hợp polyme pha trộn được xếp vào nhóm các loại polyme của đơn vị comonome nào chiếm tỷ trọng cao hơn các đơn vị comonome đơn khác. Theo mục đích của Chú giải này các đơn vị comonome cấu thành các polyme thuộc cùng nhóm sẽ cùng được xem xét.
+
+Nếu không có loại comonome đơn nào chiếm tỷ trọng cao hơn, các copolyme hay hỗn hợp polyme pha trộn trong trường hợp này s ẽ được xếp vào nhóm cuối cùng theo số t hứ tự, trong các nhóm tương đương được xem xét.
+
+5. Các loại polyme đã biến đổi về mặt hoá học, đó là những polyme mà chỉ có phần thêm vào trong mạch chính polyme bị biến đổi do phản ứng hóa học, chúng được xếp vào nhóm cùng với các loại polyme chưa biến đổi. Quy định này không áp dụng đối với các copolyme ghép.
+
+6. Trong các nhóm từ 39.01 đến 39.14, thuật ngữ “dạng nguyên sinh” chỉ áp dụng với những dạng sau:
+
+(a) Dạng lỏng và dạng bột nhão, kể cả dạng phân tán (dạng nhũ tương và huyền phù) và dạng dung dịch;
+
+(b) Các khối với hình dạng không đều, cục, bột (kể cả bột đúc khuôn), hạt, mảnh và các dạng khối tương tự.
+
+7. Nhóm 39.15 không áp dụng đối với các loại phế liệu, phế thải và mảnh vụn của một loại vật liệu nhựa nhiệt dẻo đơn, đã được chuyển sang dạng nguyên sinh (các nhóm từ 39.01 đến 39.14).
+
+8. Theo mục đích của nhóm 39.17 thuật ngữ “ống, ống dẫn và ống mềm” dùng để chỉ các sản phẩm rỗng nòng ở dạng bán thành phẩm hoặc thành phẩm, loại thường dùng làm ống dẫn vận chuyển, đường ống dẫn hoặc phân phối khí hoặc chất lỏng (ví dụ, ống mềm tưới trong vườn, ống đục lỗ). Thuật ngữ này cũng bao gồm các vỏ xúc xích và các loại ống vỏ có thành mỏng khác. Tuy nhiên, trừ những loại nêu trong phần cuối này, những sản phẩm có mặt cắt trong không phải hình tròn, ô van, chữ nhật (chiều dài không quá 1,5 lần chiều rộng) hoặc dạng hình đa giác đều sẽ không được xem là ống, ống dẫn và ống mềm, mà phải xem như là ở dạng hình.
+
+9. Theo mục đích của nhóm 39.18, thuật ngữ “tấm phủ tường hoặc phủ trần bằng plastic” sẽ áp dụng đối với các sản phẩm ở dạng cuộn, có chiều rộng từ 45 cm trở lên, thích hợp cho việc trang trí tường hoặc trần, loại tấm này được phủ plastic trên lớp nền bằng vật liệu bất kỳ trừ giấy, lớp plastic (trên một mặt) được sơn giả vân, rập nổi, tạo màu, in các mẫu thiết kế hoặc được trang trí bằng cách khác.
+
+10. Trong nhóm 39.20 và 39.21, thuật ngữ “tấm, phiến, màng, lá và dải" chỉ áp dụng cho các loại tấm, phiến, màng, lá và dải (trừ loại thuộc Chương 54) và cho các dạng khối hình học đều, đã hoặc chưa in hay được gia công bề mặt bằng cách khác, chưa cắt hay được cắt thành hình chữ nhật (kể cả hình vuông) nhưng chưa được gia công thêm (thậm chí khi cắt như vậy chúng trở thành các sản phẩm có thể dùng ngay được).
+
+11. Nhóm 39.25 chỉ áp dụng đối với các sản phẩm sau đây, những sản phẩm không thuộc các nhóm trước của phân Chương II:
+
+(a) Các loại thùng, bể ( kể cả bể tự ho ại), vại và các loại đồ chứa tương tự, có dung tích trên 300 lít;
+
+(b) Các cấu kiện dùng trong xây dựng, ví dụ, làm sàn, tường, vách ngăn, trần hoặc mái nhà;
+
+(c) Ống máng và các phụ kiện của chúng;
+
+(d) Cửa ra vào, cửa sổ và bộ khung của chúng và ngưỡng cửa ra vào;
+
+(e) Ban công, lan can, hàng rào, cổng và các loại hàng rào ch ắn tương tự;
+
+(f) Cửa chớp, rèm che (kể cả mành chớp) và các sản phẩm tương tự và các phụ tùng và phụ kiện của chúng;
+
+(g) Các giá, kệ có kích thước lớn để lắp ráp và lắp đ ặt cố định, ví dụ, lắp trong cửa hiệu, công xưởng, kho tàng;
+
+(h) Các cấu kiện kiến trúc trang trí, ví dụ, nếp máng cong, vòm nhà, chuồng chim câu; và
+
+(ij) Các phụ kiện và khung giá để lắp cố địnhở trong hoặc trên cửa ra vào, cửa sổ, cầu thang, tường hoặc các bộ phận khác của nhà, ví dụ, tay cầm, quả đấm, bản lề cửa, công-xon, tay vịn lan can, thanh vắt khăn mặt, biển xoay và các loại biển bảo vệ khác.
+
+Chú giải phân nhóm.
+
+1. Trong Chương này, polyme (kể cả copolyme) và polyme đã thay đổi về mặt hóa học được phân loại theo các nguyên tắc sau: 
+
+(a) Khi có phân nhóm “Loại khác” trong các phân nhóm của cùng một nhóm:
+
+(1) Việc gọ i tên một polyme trong 1 phân nhóm với tiếp đầu ngữ “poly ” (ví dụ như polyetylen và polyamit -6,6) nghĩa là đơn vị monome cấu thành hoặc các đơn vị monome của polyme đã được gọi tên phải chiếm 95% tính theo trọng lượng trở lên trong tổng thành phần polyme.
+
+(2) Các copolyme được gọi tên trong các phân nhóm 3901.30, 3903.20, 3903.30 và 3904.30 được phân loại vào các phân nhóm đó, với điều kiện là các đơn vị comonome của copolyme được gọi tên chiếm 95% tính theo trọng lượng trở lên trong tổng thành phần polyme.
+
+(3) Các polyme biến đổi về mặt hóa học được xếp vào phân nhóm “Loại khác”, với điều kiện các polyme đã biến đổi về mặt hóa học không được mô tả chi tiết hơn trong các phân nhóm khác.
+
+(4) Các polyme không thỏa mãn các điều kiện (1), (2) hoặc (3) ở trên, sẽ được xếp vào phân nhóm còn lại của nhóm, bao gồm các polyme của đơn vị monome có trọng lượng cao hơn tất cả các đơn vị comonome đơn khác. Do đó, các đơn vị monome cấu thành polyme thuộc cùng một phân nhóm cũng sẽ được xem xét. Chỉ có các đơn vị comonome cấu thành các polyme trong nhóm của các phân nhóm được xem xét mới được so sánh.
+
+(b) Khi không có phân nhóm “ Loại khác” trong các phân nhóm của cùng một nhóm:
+
+(1) Các polyme được phân loại vào phân nhóm bao gồm các polyme của đơn vị monome có trọng lượng cao hơn tất cả các đơn vị com onome đơn khác. Do đó, các đơn vị monome cấu thành polyme thuộc cùng một phân nhóm cũng sẽ được xem xét. Chỉ có các đơn vị comonome cấu thành các polyme trong các nhóm được xem xét mới được so sánh.
+
+(2) Các polyme biến đổi hóa học được phân loại vào phân nhóm tương ứng với polyme chưa biến đổi.
+
+Các hỗn hợp polyme pha trộn được phân loại vào cùng một phân nhóm như các polyme của cùng các đơn vị monom e theo các tỷ lệ giống nhau.
+
+2. Theo mục đích của nhóm 3920.43, thuật ngữ “chất hóa dẻo ” kể cả chất hóa dẻo thứ cấp.
+
+Chương 40
+
+CAO SU VÀ CÁC SẢN PHẨM B ẰNG CAO SU
+
+Chú giải.
+
+1. Trừ khi có yêu cầu khác, trong toàn bộ Danh mục, khái niệm “cao su ” chỉ những sản phẩm dưới đây, đã hoặc chưa lưu hóa hoặc ở dạng cứng: cao su tự nhiên, nhựa cây balata, nhựa két, nhựa cây cúc cao su, nhựa cây họ sacolasea và các loại nhựa tự nhiên tương tự, cao su tổng hợp, các dẫn xuất thế cao su từ các loại dầu, và những chất như vậy được tái sinh.
+
+2. Chương này không bao gồm:
+
+(a) Các loại hàng hóa trong Phần XI (nguyên liệu dệt và các sản phẩm dệt);
+
+(b) Giầy dép và các bộ phận của giầy dép thuộc Chương 64;
+
+(c) Mũ và các vật đội đầu khác hoặc các bộ phận của chúng (kể cả mũ tắm) thuộc Chương 65;
+
+(d) Dụng cụ điện hoặc cơ khí và các bộ phận của chúng thuộc Phần XVI (kể cả đồ điện các loại), làm bằng cao su cứng;
+
+(e) Sản phẩm thuộc các Chương 90, 92, 94 hoặc 96; hoặc
+
+(f) Sản phẩm thuộc Chương 95 (trừ găng tay thể thao, găng hở ngón, găng tay bao và các sản phẩm thuộc các nhóm từ 40.11 đến 40.13).
+
+3. Trong các nhóm 40.01 đến 40.03 và 40.05, khái niệm “dạng nguyên sinh” chỉ áp dụng cho các dạng dưới đây:
+
+(a) Dạng lỏng và dạng bột nhão (kể cả lat ex, đã hay chưa tiền lưu hóa, và các dạng phân tán và dung dịch khác);
+
+(b) Các khối có hình dạng không đều, cục, tấm, phiến, bột, hạt, miếng và dạng khối tương tự.
+
+4. Theo Chú giải 1 của Chương này và nhóm 40.02, khái niệm “ cao su tổng hợp ” chỉ các sản phẩm sau:
+
+(a) Các chất tổng hợp chưa no mà chúng có thể chuyển đổi một chiều thành chất nhựa nhiệt cứng (non-thermoplastic) bằng quá trình lưu hóa với lưu huỳnh, chất này khi ở khoảng nhiệt độ từ 180C và 290C, sẽ không đứt dù cho kéo dãn đến ba lần chiều dài ban đầu của chúng, và nó sẽ co lại nhiều nhất đến 1,5 lần chiều dài ban đầu, trong vòng 5 phút sau khi bị kéo giãn tới 2 lần chiều dài ban đầu. Theo mục đích của phương pháp thử này thì các chất tạo liên kết ngang, như các chất xúc tác hoặc các chất kích hoạt lưu hoá, có thể được thêm vào; s ự có mặt của các chất theo quy định của Chú giải 5(B)(ii) và (iii) cũng được ch ấp nh ận. Tuy nhiên, sự có mặt của bất kỳ một chất nào không cần thiết để tạo liên kết ngang, như chất độn, chất hoá dẻo và chất trương nở, là không được chấp nhận;
+
+(b) Chất dẻo lưu huỳnh (TM); và
+
+(c) Cao su tự nhiên đã biến đổi do ghép hoặc pha trộn với plastic, cao su tự nhiên đã khử trùng hợp, hỗn hợp của các chất tổng hợp chưa no với các polyme tổng hợp no với điều kiện là các sản phẩm kể trên đáp ứng các yêu cầu về lưu hoá và đàn hồi như đã nêu ở mục (a) trên.
+
+5. (A) Các nhóm 40.01 và 40.02 không áp dụng cho bất kỳ loại cao su hay hỗn hợp cao su nào đã kết hợp trước hoặc sau khi đông tụ với:
+
+(i) các chất lưu hoá, chất xúc tác, chất hãm hoặc các chất kích hoạt (trừ các chất được thêm vào để chuẩn bị quá trình tiền lưu hoá mủ cao su);
+
+(ii) bột mầu hoặc các chất m ầu khác, trừ trường hợp những chất này thêm vào chỉ để nhận biết;
+
+(iii) các chất hoá dẻo hoặc chất trương nở (trừ dầu khoáng trong trường hợp cao su chịu dầu), chất độn, tác nhân gia cố, các dung môi hữu cơ hay bất kỳ chất nào khác, trừ những chất trong mục (B);
+
+(B) Sự có mặt của những chất dưới đây trong bất kỳ một loại cao su hay hỗn hợp cao su nào sẽ không ảnh hư ởng đến việc phân loại mặt hàng đó trong nhóm 40.01 hoặc 40.02, miễn là cao su hoặc hỗn hợp cao su đó v ẫn giữ được đặc trưng cơ bản như một nguyên liệu thô, có thể trong những trường hợp sau:
+
+(i) các chất nhũ hoá hoặc chất chống dính;
+
+(ii) một lượng nhỏ các sản phẩm để phân nhỏ chất nh ũ hoá;
+
+(iii) một lượng rất nhỏ các chất sau đây: chất nhạy nhiệt (thông thường để sản xuất latex cao su nhạy nhiệt), tác nhân hoạt động bề mặt cation (thông thường sản xuất cao su có điện dương), chất chống oxy hoá, chất đông tụ, chất làm bở, chất chịu lạnh, chất bảo quản, chất pepti hoá, chất ổn định, chất điều chỉnh độ nhớt hoặc các chất phụ gia với mục đích đặc biệt tương tự.
+
+6. Theo mục đích của nhóm 40.04, khái niệm “phế liệu, phế thải và mảnh vụn" chỉ các chất thải cao su, chất phế liệu, mảnh vụn từ quá trình sản xuất hoặc gia công cao su và các sản phẩm cao su không còn sử dụng được như mục đích ban đầu của chúng vì cắt ra thành từng mảnh, mài m òn hoặc các lý do khác. 
+
+7. Sợi dây hoàn toàn bằng cao su lưu hoá, có kích t hước mặt cắt ngang trên 5 mm, được phân loại như các loại dải, t hanh hoặc dạng hình khác thuộc nhóm 40.08. 
+
+8. Nhóm 40.10 gồm cả băng tải, đai tải, băng truyền (dây curoa) hoặc dây truyền bằng vải dệt đã ngâm tẩm, tráng, phủ, hoặc ép với cao su hoặc làm từ sợi dệt, dây bện đã ngâm tẩm, tráng phủ hoặc bao ngoài bằng cao su.
+
+9. Trong các nhóm 40.01, 40.02, 40.03, 40.05 và 40.08 khái niệm “tấm ","lá" và "dải” chỉ áp dụng cho các loại tấm, lá, và dải và khối hình học đều, chưa cắt hoặc mới chỉ cắt đơn giản thành hình chữ nhật (kể cả hình vuông), có hoặc chưa có tính chất của sản phẩm đã hoặc chưa in hoặc gia công bề mặt theo cách khác, nhưng chưa cắt thành hình hoặc gia công theo cách khác.
+
+Trong nhóm 40.08 khái niệm “thanh ” và “dạng hình” chỉ áp dụng cho sản phẩm như đã mô tả, đã hoặc chưa cắt theo chiều dài hoặc gia công bề mặt nhưng chưa gia công cách khác.
+
+Phần VIII
+
+DA SỐNG, DA THUỘC, DA LÔNG VÀ CÁC SẢN PHẨM TỪ DA; BỘ ĐỒ YÊN CƯƠNG, HÀNG DU LỊCH, TÚI XÁCH TAY VÀ CÁC LOẠI ĐỒ CHỨA TƯƠNG TỰ CÁC M ẶT HÀNG TỪ RUỘT ĐỘNG VẬT (TRỪ TƠ TỪ RUỘT CON TẰM)
+
+Chương 41
+
+DA SỐNG (TRỪ DA LÔNG) VÀ DA THUỘC
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Da vụn và phế liệu tương tự từ da sống (nhóm 05.11);
+
+(b) Da chim hoặc các phần da chim, còn lông v ũ hoặc lông tơ, thuộc nhóm 05.05 hoặc nhóm 67.01; hoặc
+
+(c) Da sống còn lông đã thuộc ta nanh hoặc chuộ i (Chương 43). T uy nhiên, những sản phẩm sau vẫn được xếp vào Chương 41, các loại da sống còn lông, của động vật họ trâu bò (kể cả trâu), ngựa, cừu (trừ các loại cừu Astrakhan, cừu Broadtail, cừu Ba Tư, hoặc cừu Ấn độ, cừu Trung Quốc, cừu Mông cổ hoặc cừu Tây tạng) hoặc thuộc loài dê (trừ dê Yemen, dê Mông Cổ hoặc dê Tây tạng), lợn (kể cả lợn lòi Pecari), sơn dương, linh dương gazen, lạc đà (kể cả lạc đà một bư ớu), tu ần lộc, nai Anxet, hươu, hoẵng hoặc chó.
+
+2. (A) Các nhóm từ 41.04 đến 41.06 không bao gồm da sống đã qua quy trình thuộc ta nanh (kể cả chuẩn bị thuộc da) có thể lộn được (các nhóm từ 41.01 đến 41.03, trong trường hợp có thể).
+
+(B) Theo mục đích của các nhóm từ 41.04 đến 41.06, thuật ngữ “da mộc” kể cả da sống đã được thuộc lại, nhuộm mầu hoặc được thấm nhũ tương dầu (thêm chất béo) trước khi làm khô.
+
+3. Trong toàn bộ Danh mục khái niệm “da tổng hợp” chỉ các chất liệu quy định trong nhóm 41.15.
+
+Chương 42
+
+Các sản phẩm bằng da thuộc; yên cương và bộ yên cương; các mặt hàng du lịch, túi xách và các loại đồ chứa tương tự; các sản phẩm làm từ ruột động vật (trừ tơ từ ruột con tằm )
+
+Chú giải.
+
+1. Theo mục đích của chương này, thuật ngữ "da thuộc" gồm cả da thuộc của sơn dương (bao gồm cả da sơn dương kết hợp), da thuộc đã làm bóng, da thuộc gắn lớp mặt bóng và da thuộc kim loại.
+
+2. Chương này không bao gồm:
+
+(a) Chỉ cat gut vô trùng dùng trong phẫu thuật hoặc các vật liệu khâu vô trùng tương tự dùng trong phẫu thuật (nhóm 30.06);
+
+(b) Hàng may mặc hoặc đồ phụ trợ quần áo (trừ găng tay, găng hở ngón và găng tay bao), được lót bằng da lông hoặc da lông nhân tạo hoặc gắn da lông hoặc da lông nhân tạo ở mặt ngoài trừ đồ trang trí thuần túy (nhóm 43.03 hoặc 43.04);
+
+(c) Các loại lưới hoàn chỉnh (nhóm 56.08);
+
+(d) Các mặt hàng thuộc Chương 64;
+
+(e) Mũ và các vật đội đầu khác hoặc các bộ phận của các sản phẩm trên thuộc Chương 65;
+
+(f) Roi da, roi điều khiển súc vật hoặc các mặt hàng khác thuộc nhóm 66.02; (g) Khuy măng sét, vòng tay hoặc các đồ trang sức làm bằng chất liệu khác (nhóm 71.17);
+
+(h) Các đồ gắn trang trí cho bộ đồ yên cương, như bàn đạp ở yên cương ngựa, hàm thiếc ngựa, yếm ngựa và khóa yên ngựa, được trình b ầy riêng (chủ yếu ở Phần XV);
+
+(ij) Dây da, da để làm trống hoặc loại tương tự, hoặc các bộ phận khác của nhạc cụ (nhóm 92.09);
+
+(k) Các sản phẩm thuộc Chương 94 (ví dụ, đồ nội thất (giường, tủ, bàn, ghế…), đèn và bộ đèn);
+
+(l) Các sản phẩm thuộc Chương 95 (ví dụ, đồ chơi, thiết bị trò chơi, dụng cụ thể thao); hoặc
+
+(m) Khuy các loại, cúc b ấm, khuy tán bấm, cốt khuy bọc hoặc phụ tùng khác của các vật phẩm này, khuy bán thành phẩm thuộc nhóm 96.06.
+
+3. (A) Ngoài các loại trừ của Chú giải 1 nói trên, nhóm 42.02 không bao gồm:
+
+(a) Túi làm bằng các tấm plastic, có hoặc không được in, có tay cầm, không được thiết kế để sử dụng lâu dài (nhóm 39.23);
+
+(b) Sản phẩm bằng vật liệu tết bện (nhóm 46.02).
+
+(B) Các sản phẩm của nhóm 42.02 và 42.03 có các bộ phận làm bằng kim loại quý hoặc kim loại mạ kim loại quý, ngọc trai tự nhiên hay nuôi cấy, đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo) cũng được phân loại vào nhóm này ngay cả khi các bộ phận như vậy không chỉ nằm ghép nối hoặc trang trí đơn giản, miễn là chúng không làm cho sản phẩm có thêm đặc tính khác. Trong trường hợp, các bộ phận đó tạo ra đặc tính cho sản phẩm thì sản phẩm đó được xếp vào Chương 71.
+
+4. Theo mục đích của nhóm 42.03, thuật ngữ “hàng may mặc và đồ phụ trợ quần áo ” chỉ các loại găng tay, găng hở ngón và găng tay bao (kể cả các loại găng dùng trong thể thao và bảo hộ), tạp dề và các loại quần áo bảo hộ khác, thắt lưng, dây đeo quần, dây đeo súng và đai da cổ tay, nhưng trừ dây đeo đồng hồ (nhóm 91.13).
+
+Chương 43
+
+DA LÔNG VÀ DA LÔNG NHÂN TẠO; CÁC SẢN PHẨM LÀM TỪ DA LÔNG VÀ DA LÔNG NHÂN TẠO
+
+Chú giải.
+
+1. Trong toàn bộ Danh mục những nội dung liên quan đến “da lông”, trừ da lông sống thuộc nhóm 43.01, áp dụng cho da sống hoặc da của các loài động vật có lông đã thuộc hoặc chuội, còn lông.
+
+2. Chương này không bao gồm:
+
+(a) Da chim hoặc mảnh da chim, có lông vũ hoặc lông tơ (nhóm 05.05 hay 67.01);
+
+(b) Da sống, còn lông thuộc Chương 41 (xem Chú giải 1(c) Chương này);
+
+(c) Găng tay, găng hở ngón và găng tay bao, bằng da thuộc và da lông hoặc bằng da thuộc và da lông nhân tạo (nhóm 42.03);
+
+(d) Các vật phẩm thuộc Chương 64;
+
+(e) Mũ và các vật đội đầu khác hoặc các bộ phận của chúng thuộc Chương 65; hoặc
+
+(f) Các mặt hàng thuộc Chương 95 (ví dụ, đồ chơi, thiết bị trò chơi, dụng cụ thể thao).
+
+3. Nhóm 43.03 kể cả da lông và các phần da lông, được ghép cùng với vật liệu khác, và da lông và các chi tiết bằng da lông, được may lại với nhau tạo thành quần áo hay các chi tiết hoặc phụ trợ quần áo hoặc dưới dạng sản phẩm khác.
+
+4. Hàng may mặc và phụ trợ quần áo (trừ các sản phẩm mà phần Chú giải 2 đã loại trừ) được lót bằng da lông hoặc da lông nhân tạo hoặc ở mặt ngoài được đính da lông hoặc da lông nhân tạo trừ đồ trang trí thuần túy được xếp vào nhóm 43.03 hay 43.04 tùy theo từng trường hợp.
+
+5. Trong toàn bộ Danh mục cụm từ “da lông nhân tạo” là loại giả da lông gồm lông cừu, lông động vật hay các loại sợi khác được gắn hoặc may lên da thuộc, lên vải dệt hoặc lên các loại vật liệu khác, nhưng không bao gồm giả da lông làm bằng cách dệt thoi hay dệt kim (thông thường, thuộc nhóm 58.01 hay 60.01).
+
+Phần IX
+
+GỖ VÀ CÁC MẶT HÀNG BẰNG GỖ; THAN TỪ GỖ; LIE VÀ CÁC SẢN PHẨM BẰNG LIE; CÁC SẢN PHẨM TỪ RƠM, CỎ GIẤY HOẶC CÁC VẬT LIỆU TẾT BỆN KHÁC; CÁC SẢN PHẨM BẰNG LIỄU GAI VÀ SONG MÂY
+
+Chương 44
+
+GỖ VÀ CÁC MẶT HÀNG BẰNG GỖ; THAN TỪ GỖ 
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Gỗ, dưới dạng mảnh, mẩu vụn, vỏ bào, được nghiền hoặc tán nhỏ thành bột, dùng chủ yếu trong công nghệ làm nước hoa, dược phẩm, hoặc thuốc diệt côn trùng, diệt nấm hay các mục đích tương tự (nhóm 12.11);
+
+(b) Tre nứa hoặc các vật liệu khác có tính chất như gỗ loại chủ yếu dùng để tết bện, dạng thô, đã hoặc chưa chẻ, xẻ hoặc cắt theo chiều dài (nhóm 14.01); 
+
+(c) Gỗ, dưới dạng mảnh, mẩu vụn, đã được nghiền thành bột, dùng chủ yếu cho công nghệ nhuộm hoặc thuộc da (nhóm 14.04);
+
+(d) Than hoạt tính (nhóm 38.02);
+
+(e) Các sản phẩm thuộc nhóm 42.02;
+
+(f) Các mặt hàng thuộc Chương 46;
+
+(g) Giầy dép hoặc các bộ phận của chúng thuộc Chương 64;
+
+(h) Các mặt hàng thuộc Chương 66 (ví dụ, ô dù, batoong và các bộ phận của chúng);
+
+(ij) Các mặt hàng thuộc nhóm 68.08;
+
+(k) Đồ trang sức làm bằng chất liệu khác thuộc nhóm 71.17;
+
+(l) Các mặt hàng thuộc Phần XVI hoặc Phần XVII (ví dụ, các bộ phận của máy móc, hòm, vỏ, hộp dùng cho máy móc, thiết bị và đồ dùng của thợ đóng xe);
+
+(m) Các mặt hàng thuộc Phần XVIII (ví dụ, vỏ đồng hồ, nhạc cụ và các bộ phận của chúng);
+
+(n) Các bộ phận của súng (nhóm 93.05);
+
+(o) Các mặt hàng thuộc Chương 94 (ví dụ, đồ nội thất (giường, tủ, bàn ghế…), đèn và bộ đèn, nhà lắp ghép);
+
+(p) Các mặt hàng thuộc Chương 95 (ví dụ, đồ chơi, thiết bị trò chơi, dụng cụ thể thao);
+
+(q) Các mặt hàng thuộc Chương 96 (ví dụ, tẩu hút thuốc và phụ tùng của chúng, khuy, bút chì) trừ thân và tay cầm, bằng gỗ, dùng cho các sản phẩm thuộc nhóm 96.03; hoặc
+
+(r) Các mặt hàng thuộc Chương 97 (ví dụ, các tác phẩm nghệ thuật).
+
+2. Trong Chương này, khái niệm "gỗ đã được làm tăng độ rắn" chỉ loại gỗ đã qua xử lý về mặt hoá học hoặc lý học (trong trường hợp loại gỗ này, được cấu tạo bằng các lớp được liên kết với nhau, việc xử lý thêm chỉ để đảm bảo sự liên kết tốt giữa các lớp), và do đó đã tăng tỷ trọng (mật độ) hoặc độcứng cũng như tăng sức bền cơ học hoặc độ bền khi có tác động hoá học hoặc điện.
+
+3. Các nhóm từ 44.14 đến 44.21 bao gồm các mặt hàng có mô tả riêng của các loại ván dăm hoặc tương tự, ván sợi ép, ván ghép hoặc gỗ đã được làm tăng độ rắn.
+
+4. Các mặt hàng thuộc nhóm 44.10, 44.11 hoặc 44.12 có thể được gia công tạo hình như đã đưa ra trong nhóm 44.09, đã được uốn cong, uốn thành múi, đục lỗ, được cắt hoặc tạo dáng thành các hình dạng khác nhau, trừ hình chữ nhật hoặc hình vuông, hoặc tạo dáng kiểu khác, miễn là không tạo cho chúng những đặc trưng của các mặt hàng thuộc nhóm khác.
+
+5. Nhóm 44.17 không bao gồm các dụng cụ có lưỡi, gờ, bề mặt hoặc bộ phận làm việc khác được tạo ra từ vật liệu bất kỳ được chi tiết ở Chú giải 1 của Chương 82.
+
+6. Theo mục đích của Chú giải 1 ở trên và trừ khi có yêu cầu khác, khái niệm "gỗ" trong một nhóm của Ch ương này cũng kể cả tre nứ a và các vật liệu khác có tính chất gỗ.
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của phân nhóm 4401.31, thuật ngữ "viên gỗ" có nghĩa là các sản phẩm phụ như mùn cưa, vỏ bào của quá trình chế biến gỗ cơ học trong công nghiệp, trong công nghiệp làm đồ nội thất hoặc trong các quá trình chế biến gỗ khác đã được đông kết bằng cách ép trự c tiếp hoặc thêm chất kết dính với hàm lượng không quá 3% theo trọng lượng. Những "viên gỗ" đó có hình trụ với đường kính không vượt quá 25mm và chiều dài không quá 100mm.
+
+2. Theo mục đích của các phân nhóm từ 4403.41 đến 4403.49, 4407.21 đến 4407.29, 4408.31 đến 4408.39 và 4412.31, thuật ngữ "gỗ nhiệt đới" chỉ một trong các loại gỗ dưới đây: Abura, Acajou d'Afrique, Afrorm osia, Ako, Alan, Andiroba, Aningré, Avodiré, Azobé, Balau, Balsa, Bossé clair, Bossé foncé, Cativo, Cedro, Dabema, M eranti đỏ sẫm, Dibétou, Doussié, Framiré, Freijo, Fromager, Fuma, Gerongang, Ilomba, Imbuia, Ipé, Iroko, Jaboty, Jelutong, Jequit iba, Jongkong, Kapur, Kempas, Keruing, Kosipo, Kotibé, Koto, Meranti đỏ nhạt, Limba, Louro, Macaranduba, Mahogany, Makoré, Mandioqueira, Mansonia, Mengkulang, Meranti Bakau, Merawan, Merbau, Merpauh, Mersawa, Moabi, Niangon, Nyatoh, Obeche, Okoumé, Onzabili, Orey, Ovengkol, Ozigo, Padauk, Paldao, Palissandre de Guatemala, Palissandre de Para, Palissandre de Rio, Palissandre de Rose, Pau Amarelo, Pau Marfim, Pulai, Punah, Quaruba, Ramin, Sapelli, Saqui-Saqui, Sepetir, Sipo, Sucupira, Suren, Tauari, Teak, Tiama, Tola, Virola, Lauan trắng, M eranti trắng, Seraya trắng, Meranti vàng. 
+
+Chương 45
+
+LIE VÀ CÁC SẢN PHẨM BẰNG LIE
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Giầy dép hoặc các bộ phận của giầy dép thuộc Chương 64;
+
+(b) Mũ và các vật đội đầu khác hay các bộ phận của chúng thuộc Chương 65; hoặc
+
+(c) Các mặt hàng thuộc Chương 95 (ví dụ, đồ chơi, thiết bị trò chơi, dụng cụ thể thao).
+
+Chương 46
+
+SẢN PHẨM LÀM TỪ RƠM, CỎ GIẤY HOẶC TỪ CÁC LOẠI VẬT LIỆU TẾT BỆN KHÁC; CÁC SẢN PHẨM BẰNG LIỄU GAI VÀ SONG MÂY
+
+Chú giải
+
+1. Trong Chương này khái niệm "vật liệu tết bện" dùng để chỉ các loại vật liệu ở trạng thái hoặc hình dạng thích hợp cho việc tết bện hoặc gia công tương tự; kể cả rơm, liễu gai hoặc liễu, tre, b ấc, sậy, dải gỗ mỏng, dải từ vật liệu gốc thực vật khác (ví dụ, dải v ỏ cây, các lá dài hẹp chiều ngang, cây cọ sợi hoặc các dải khác thu được từ các lá to), sợi dệt tự nhiên chưa xe, sợi monofilam en, dải và dạng tương tự bằng plastic và dải giấy, nhưng không bao gồm dải bằng da thuộc hoặc da tổng hợp hoặc dải bằng nỉ hay sản phẩm không dệt, tóc, lông đuôi hoặc bờm ngựa, sợi dệt thô hoặc sợi dệt, hoặc monofilament, dải và dạng tương tự thuộc Chương 54.
+
+2. Chương này không bao gồm:
+
+(a) Tấm phủ tường thuộc nhóm 48.14;
+
+(b) Dây xe, chão bện (cordage), thừng hoặc cáp, đã hoặc chưa tết bện (nhóm 56.07);
+
+(c) Giầy, dép hoặc m ũ và các vật độ i đầu khác hoặc các bộ phận của chúng thuộc Chương 64 hoặc 65;
+
+(d) X e hoặc thân xe bằng song m ây (thuộc Chương 87); hoặc
+
+(e) Các mặt hàng thuộc Chương 94 (ví dụ, đồ nội thất (giường, tủ, bàn, ghế...), các loại đèn và bộ đèn).
+
+3. Theo mục đích của nhóm 46.01, khái niệm "vật liệu tết bện, dây bện và các sản phẩm tương tự bằng vật liệu tết bện, đã kết lại với nhau thành các tao dây song song" dùng để chỉ các vật liệu tết bện, các dây bện và các sản phẩm tương tự bằng vật liệu tết bện, đã được xếp kề cạnh và liên kết với nhau, thành dạng tấm, có hoặc không có vật liệu kết nối là vật liệu dệt đã xe.
+
+Phần X
+
+BỘT GIẤY TỪ GỖ HOẶC TỪ NGUYÊN LIỆU XƠ SỢI XENLULO KHÁC; GIẤY LOẠI HOẶC BÌA LOẠI THU HỒI (PHẾ LIỆU VÀ VỤN THỪA) GIẤY VÀ BÌA VÀ CÁC SẢN PHẨM CỦA CHÚNG
+
+Chương 47
+
+BỘT GIẤY TỪ GỖ HOẶC TỪ NGUYÊN LIỆU XƠ XENLULO KHÁC; GIẤY LOẠI HOẶC BÌA LOẠI THU HỒ I (PHẾ LIỆU VÀ VỤN THỪ A)
+
+Chú giải.
+
+1. Theo mục đích của nhóm 47.02, khái niệm "bột giấy hoá học từ gỗ, loại hoà tan" có nghĩa là bột giấy hoá học từ gỗ có hàm lượng phần không hoà tan từ 92% trở lên đối với bột giấy sản xuất bằng phương pháp sulphat hoặc kiềm hoặc 88% trở lên đối với bột giấy sản xuất bằng phương pháp sulphit sau khi ngâm một giờ trong dung dịch natri hydroxit (NaOH) nồng độ 18% ở nhiệt độ 20°C, và đối với bột giấy sản xuất bằng phương pháp sulphit hàm lượng tro không được lớn hơn 0,15% tính theo trọng lượng.
+
+Chương 48
+
+GIẤY VÀ BÌA; CÁC SẢN PHẨM LÀM BẰNG BỘT GIẤY, BẰNG GIẤY HOẶC BẰNG BÌA
+
+Chú giải.
+
+1. Theo mục đích của Chương này, trừ khi có yêu cầu khác, mọi sự đề cập đến “giấy ” đều kể đến bìa (bất kể độ dày hoặc định lượng).
+
+2. Chương này không bao gồm:
+
+(a) Các sản phẩm thuộc Chương 30;
+
+(b) Lá phôi dập của nhóm 32.12;
+
+(c) Các loại giấy thơm hoặc các loại giấy đã thấm tẩm hoặc tráng bằng các loại mỹ phẩm (Chương 33);
+
+(d) Giấy hoặc tấm lót xenlulo đã thấm tẩm, tráng hoặc phủ bằng xà phòng hoặc chất tẩy (nhóm 34.01), hoặc bằng các chất đánh bóng, kem hoặc các chế phẩm tương tự (nhóm 34.05);
+
+(e) Giấy hoặc bìa có phủ lớp chất nhạy thuộc các nhóm từ 37.01 đến 37.04;
+
+(f) Giấy được thấm tẩm chất thử chẩn đoán hoặc chất thử dùng trong thí nghiệm (nhóm 38.22);
+
+(g) Giấy được gia cố bằng tấm plastic, hoặc một lớp giấy hoặc bìa được tráng hoặc phủ một lớp plastic, lớp plastic này dày hơn 1/2 tổng bề dày, hoặc các sản phẩm làm bằng loại giấy này, trừ các tấm phủ tường thuộc nhóm 48.14 (Chương 39);
+
+(h) Các sản phẩm thuộc nhóm 42.02 (ví dụ hàng du lịch);
+
+(ij) Các sản phẩm thuộc Chương 46 (các sản phẩm làm bằng vật liệu tết bện);
+
+(k) Sợi giấy hoặc các sản phẩm dệt bằng sợi giấy (Phần XI);
+
+(l) Các sản phẩm thuộc Chương 64 hoặc 65;
+
+(m) Bìa hoặc giấy ráp (nhóm 68.05) hoặc bìa hoặc giấy bồi mica (nhóm 68.14) (tuy nhiên, bìa hoặc giấy tráng phủ với bột mica, được xếp vào Chương này);
+
+(n) Lá kim loại bồi trên giấy hoặc bìa (thường thuộc Phần XIV hoặc XV);
+
+(o) Các sản phẩm thuộc nhóm 92.09;
+
+(p) Các sản phẩm thuộc Chương 95 (ví dụ, đồ chơi, thiết bị trò chơi, dụng cụ thể thao); hoặc
+
+(q) Các sản phẩm thuộc Chương 96 (ví dụ, các loại khuy, cúc, băng (miếng) và nút bông vệ sinh, tã lót (bỉm) và khăn lót vệ sinh cho trẻ.
+
+3. Theo nội dung Chú giải 7, các nhóm từ 48.01 đến 48.05 kể cả giấy và bìa được cán láng, cán láng cao cấp, làm bóng hoặc hoàn thiện bằng các phương pháp tương tự, làm giả hình bóng nước hoặc gia keo bề mặt, và cũng kể cả các loại giấy, bìa, tấm xenlulo và màng xơ sợi xenlulo, đã nhuộm màu hoặc tạo vân toàn bộchiều dày bằng phương pháp bất kỳ. Trừ khi nhóm 48.03 có yêu cầu khác, các nhóm này không áp dụng cho giấy, bìa, màng xơ sợi xenlulo hoặc súc xơ sợi xenlulo được xử lý theo các phương pháp khác.
+
+4. Trong Chương này "giấy in báo" có nghĩa là loại giấy không tráng sử dụng để in báo, có hàm lượng bột gỗ thu được từ quá trình cơ học hoặc quá trình hoá cơ-hóa học không nhỏ hơn 50% so với tổng lượng bột giấy, không gia keo hoặc được gia keo nhẹ, có độ nhám bề mặt Parker Print Surf (1MPa) cho cả hai mặt trên 2,5 micromet (microns), định lượng từ 40 g/m2 đến 65 g/m2.
+
+5. Theo mục đích của nhóm 48.02, các thuật ngữ “ giấy và bìa, loại dùng để viết, in hoặc các mục đích đồ bản khác” và “ giấy làm thẻ và giấy băng chưa đục lỗ” nghĩa là giấy và bìa được làm chủ yếu từ bột giấy tẩy trắng hoặc bột giấy thu được từ quá trình cơ học hoặc quá trình hoá học-cơ học và thoả mãn một trong những tiêu chí sau đây:
+
+Đối với loại giấy hoặc bìa định lượng không quá 150 g/m2:
+
+(a) có hàm lượng bột giấy thu được từ quá trình cơ học hoặc quá trình hoá học- cơ học từ 10% so với tổng lượng bột giấy trở lên, và 
+
+1. định lượng không quá 80 g/m2, hoặc 
+
+2. được nhuộm màu toàn bộ; hoặc 
+
+(b) có hàm lượng tro trên 8%, và 
+
+1. định lượng không quá 80 g/m2, hoặc 
+
+2. được nhuộm màu toàn bộ; hoặc 
+
+(c) có hàm lượng tro trên 3% và độ trắng từ 60% trở lên; hoặc
+
+(d) có hàm lượng tro trên 3% đến 8%, độ trắng dưới 60%, và chỉ số bục từ 2,5 kPa.m2/g trở xuống; hoặc
+
+(e) có hàm lượng tro từ 3% trở xuống, độ trắng từ 60% trở lên và chỉ số bục từ 2,5 kPa.m2/g trở xuống.
+
+Đối với loại giấy hoặc bìa có định lượng trên 150 g/m2:
+
+(a). được nhuộm màu toàn bộ; hoặc
+
+(b) có độ trắng từ 60 % trở lên, và
+
+1. độ dày từ 225 m icromet trở xuống, hoặc
+
+2. độ dày trên 225 microm et (microns) đến 508 micromet và hàm lượng tro trên 3 %; hoặc
+
+(c) có độ trắng dưới 60%, độ dày từ 254 micromet (microns) trở xuống và hàm lượng tro trên 8 %.
+
+Tuy nhiên, nhóm 48.02 không bao gồm giấy hoặc bìa lọ c (kể cả giấy làm túi lọc chè) hoặc giấy nỉ hoặc bìa nỉ.
+
+6. Trong Chương này "giấy và bìa kraft" có nghĩa là loại giấy và bìa có hàm lượng bột giấy sản xuất bằng quá trình sulphat hoặc kiềm không dưới 80% so với tổng lượng bột giấy.
+
+7. Trừ khi nội dung của nhóm có yêu cầu khác, giấy, bìa, tấm xenlulo và màng xơ sợi xenlulo đáp ứng mô tả trong 2 hoặc nhiều nhóm từ 48.01 đến 48.11 được phân loại vào nhóm có số thứ tự cuối cùng trong Danh mục.
+
+8. Các nhóm 48.01 và từ 48.03 đến 48.09 chỉ áp dụng đối với giấy, bìa, tấm xenlulo và màng xơ sợi xenlulo:
+
+(a) ở dạng dải hoặc cuộn có chiều rộng trên 36 cm; hoặc (b) ở dạng tờ hình chữ nhật (kể cả hình vuông) với một chiều trên 36 cm và chiều kia trên 15 cm ở dạng không gấp.
+
+9. Theo mục đích của nhóm 48.14, khái niệm "giấy dán tường và các loại tấm phủ tường tương tự" chỉ áp dụng đối với:
+
+(a) Giấy ở dạng cuộn, chiều rộng từ 45 cm đến 160 cm, thích hợp với trang trí tường hoặc trần nhà:
+
+(i) Giả vân, rập nổi, tạo màu bề mặt, in các mẫu thiết kế hoặc trang trí bề mặt bằng cách khác (ví dụ, bằng vụn xơ dệt), có hoặc không tráng hoặc phủ bằng lớp plastic trong suốt để bảo vệ;
+
+(ii) Mặt gồ ghề do gắn trang trí bằng vụn rơm, vụn gỗ, v.v.;
+
+(iii) Tráng hoặc phủ bề mặt bằng plastic, lớp plastic được làm giả vân, rập nổi, tạo màu, in theo mẫu hoặc trang trí kiểu khác; hoặc 
+
+(iv) Phủ bề mặt bằng vật liệu tết bện, có hoặc không gắn với nhau theo kiểu các tao song song hoặc dệt thoi;
+
+(b) Các loại diềm và băng trang trí, bằng giấy, được xử lý như trên, có hoặc không ở dạng cuộn, thích hợp cho việc trang trí tường hoặc trần nhà;
+
+(c) Giấy phủ tường đã làm thành các tấm panel, ở dạng cuộn hoặc tờ, đã được in để ghép làm phông cảnh, mẫu thiết kế hoặc môtip khi phủ lên tường.
+
+Các sản phẩm bằng giấy hoặc bìa, thích hợp cho cả việc dùng để trải sàn và phủ tường, được phân loại trong nhóm 48.23.
+
+10. Nhóm 48.20 không bao gồm các loại tờ rời hoặc thiếp, thẻ rời, đã cắt theo cỡ, đã hoặc chưa in, rập nổi hoặc đục lỗ. 
+
+11. Nhóm 48.23 áp dụng cho các loại thiếp, thẻ đã đục lỗ, làm bằng giấy hoặc bìa dùng cho máy Jacquard hoặc các loại máy tương tự và ren giấy.
+
+12. T rừ các hàng hoá thuộc nhóm 48.14 hoặc 48.21, giấy, bìa, súc xơ sợi xenlulo và các sản phẩm của chúng, đã in các motip, các ký tự hoặc biểu tượng tranh ảnh, mà không chỉ đơn thu ần phục vụ cho công dụng chính của sản phẩm đó, được xếp vào Chương 49.
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của phân nhóm 4804.11 và 4804.19, "kraft lớp mặt" có nghĩa là loại giấy và bìa được sản xuất hoàn chỉnh trực tiếp trên máy hoặc làm bóng bề mặt trên máy, có hàm lượng bột giấy sản xuất theo quá trình sulphat hoặc kiềm từ 80% trở lên so với tổng lượng bột giấy tính theo trọng lượng, ở dạng cuộn, định lượng lớn hơn 115 g/m2 và có độ bụ c tối t hiểu như đã chỉ ra trong bảng dưới đây hoặc giá trị tương đương nội suy hoặc ngoại suy tuyến tính cho các loại có định lượng khác.
+
+2. Theo mục đích của các phân nhóm 4804.21 và 4804.29, "giấy kraft làm bao" có nghĩa là loại giấy được sản xuất hoàn chỉnh trực tiếp trên máy, có hàm lượng bột giấy sản xuất theo quá trình sulphat hoặc kiềm từ 80% trở lên so với tổng lượng bột giấy tính theo trọng lượng, ở dạng cuộn, định lượng từ 60 g/m2 đến 115 g/m2 và thoả mãn một trong các bộ tiêu chí sau đây:
+
+a) Chỉ số b ụ c không dưới 3,7 kPa.m2/g và hệ số giãn dài trên 4,5% theo chiều ngang và trên 2% theo chiều dọc.
+
+b) Có độ bền xé và độ bền kéo tối thiểu được chỉ ra trong bảng sau đây hoặc giá trị tương đương nội suy tuyến tính cho các định lượng khác:
+
+3. Theo mục đích của phân nhóm 4805.11, "giấy để tạo lớp sóng sản xuất từ bột giấy bán hoá học" có nghĩa là giấy, ở dạng cuộn, mà hàm lượng bột giấy gỗ cứng chưa tẩy trắng thu được từ việc kết hợp quá trình sản xuất cơ học và hóa học không nhỏ hơn 65% so với tổng lượng bột giấy tính theo trọng lượng, và có độ bền nén CMT 30 (phép thử độ bền nén phẳng sau khi đã làm sóng trong phòng thí nghiệm với thời gian để điều hoà mẫu 30 phút) lớn hơn 1,8 N/g/m2 trong điều kiện thử nghiệm có độ ẩm tương đối là 50%, nhiệt độ 230C.
+
+4. Phân nhóm 4805.12 bao gồm giấy, dạng cuộn, được làm chủ yếu từ bột giấy rơm rạ thu được từ việc kết hợp quá trình sản xuất cơ học và hóa học, định lượng từ 130 g/m2 trở lên, và có độ bền nén CMT 30 (phép thử độ bền nén ph ẳng sau khi đã làm sóng trong phòng thí nghiệm với thời gian để điều hoà mẫu 30 phút) trên 1,4 N/g/m2 trong điều kiện thử nghiệm có độ ẩm tương đối là 50 %, nhiệt độ 23oC.
+
+5. Các phân nhóm 4805.24 và 4805.25 bao gồm giấy và bìa được làm toàn bộ hoặc chủ yếu bằng bột giấy tái chế từ giấy loại và bìa loại (phế liệu và mảnh vụn). Bìa lớp mặt có thể có mặt trên được nhuộm màu hoặc được làm từ bột giấy không phải là bột giấy tái chế đã tẩy trắng hoặc không tẩy trắng. Các sản phẩm này có chỉ số bục không nhỏ hơn 2 kPa·m2/g.
+
+6. Theo mục đích của phân nhóm 4805.30, "giấy bao gói làm từ bột giấy sulphit" có nghĩa là loại giấy được làm bóng trên máy, có hàm lượng bột giấy từ gỗ thu được từ quá trình sulphit trên 40% so với tổng lượng bột giấy tính theo trọng lượng, hàm lượng tro không quá 8 % và chỉ số bụ c Mullen không dưới 1,47 kPa·m2/g. 
+
+7. Theo mục đích của phân nhóm 4810.22, "giấy tráng nhẹ" là loại giấy, được tráng 2 mặt, có định lượng không quá 72 g/m2, trọng lượng chất tráng trên mỗi mặt không quá 15 g/m2, trên giấy nền có hàm lượng bột giấy từ gỗ thu được từ quá trình cơ học không nhỏ hơn 50% so với tổng lượng bột giấy tính theo trọng lượng.
+
+Chú giải mặt hàng.
+
+1. Mặt hàng “Giấy làm vỏ bao xi măng” thuộc các mã số 4804.21.10 và 4804.31.50 phải thoả mãn các tiêu chu ẩn kỹ thuật về giấy làm vỏ bao xi măng quy định tại TCVN 7062: 2007 do Bộ Khoa học và Công nghệ công bố .
+
+2. Mặt hàng “Giấy phức hợp đã in và mặt hàng hộp loại chưa ghép hoặc đã ghép thành hình ống, chưa tạo thành hộp hoàn chỉnh ”, kể cả các mặt hàng “giấy và các tông, đã tráng hoặc phủ lớp nhôm ở mặt trong, có gắn chữ hoặc nhãn để chỉ ra r ằng loại giấy hoặc các tông này được dùng để đựng sữ a” và mặt hàng “vỏ bao, vỏ tút thuốc lá, có cấu tạo ở dạng giấy, các tông đã in hình, in chữ, mới chỉ gấp n ếp theo hình vỏ tút, vỏ bao thuốc lá, chưa phải là hộp hoàn chỉnh” được phân loại vào phân nhóm 4811, mã số 4811.90.49, 4811.90.99 tuỳ theo từng chủng loại; nếu nhập khẩu ở dạng cắt rời thành từng chiếc thì thuộc nhóm 4819, mã số 4819.50.00.
+
+3. Mặt hàng “Giấy tạo vân” thuộc mã số 4811.90.99, là giấy tạo bề mặt sản phẩm giả da, có vân gồ ghề, vân mịn hoặc láng bóng. Cấu tạo gồm có: 
+
+- Lớp đế: là giấy chịu nhiệt cao từ 150 độc – 220 độc.
+
+- Lớp mặt: là màng plastic hay silicon.
+
+- Đáp ứng các tiêu chu ẩn kỹ thuật sau:
+
++ Chịu nhiệt cao từ 150 độc – 220 độc;
+
++ Xử lý quay vòng đến 20 lần;
+
++ Độ dày: 0.15 mm – 0,25 mm;
+
++ Dạng cuộn, khổ 150 cm – 155 cm;
+
++ Trọng lượng 115 – 220 g/m2;
+
++ Chịu được trong môi trường dung môi: Metyl Etyl Xeton, Toluen.
+
+Chương 49
+
+SÁCH, BÁO, TRANH ẢNH VÀ CÁC SẢN PHẨM KHÁC CỦA CÔNG NGHIỆP IN; CÁC LOẠI BẢN TH ẢO VIẾT BẰNG TAY, ĐÁNH MÁY VÀ SƠ ĐỒ
+
+Chú giải
+
+1. Chương này không bao gồm:
+
+(a) Phimảnh âm bản hoặc dương bản (Chương 37);
+
+(b) Bản đồ, sơ đồ hoặc quả địa cầu, dạng nổi, đã hoặc chưa in (nhóm 90.23);
+
+(c) Bộ bài để chơi hoặc hàng hoá khác thuộc Chương 95; hoặc
+
+(d) Bản khắc, bản in hoặc bản in đá gốc (nhóm 97.02), tem bưu chính hoặc tem thuế, dấu in cước, phong bì ngày phát hành đầu tiên, ấn phẩm bưu chính hoặc những loại hàng hoá tương tự thuộc nhóm 97.04, đồ cổ có tuổi trên 100 năm hoặc các loại hàng hoá khác thuộc Chương 97.
+
+2. Theo mục đích của Chương 49, khái niệm " đã in" cũng có nghĩa là đã được tái bản bằng máy nhân bản, được tạo ra nh ờ một máy xử lý dữ liệu tự động, được rập nổ i, được chụp lại, được photocopy, được copy nhiệt hoặc được đánh m áy.
+
+3. Các loại báo, tạp chí chuyên ngành và các xuất bản phẩm định kỳ được đóng thành tập có từ 2 số trở lên trong một bìa, khác với các loại báo, tạp chí chuyên ngành, xuất bản phẩm định kỳ thông thường, thì phải được xếp vào nhóm 49.01, có hoặc không chứa tư liệu quảng cáo.
+
+4.Nhóm 49.01 cũng bao gồm:
+
+(a) Bộ sưu tập các tái bản, ví dụ như của các tác phẩm nghệ thuật hoặc tranh vẽ, có kèm theo phần lời đề mục, chủ đề, với cách đánh số trang phù hợp để đóng gói thành một hoặc nhiều tập;
+
+(b) Tập tranh ảnh minh họa, và phụ lục cho một cuốn sách; và (c) các phần đã in của sách hoặc sách nhỏ, ở dạng đã xếp thành tập hoặc tờ rời hoặc đã có ký hiệu trang để đóng gói thành bộ hoàn chỉnh hoặc từng phần của tác phẩm hoàn chỉnh và được thiết kế để đóng quyển.
+
+Tuy nhiên, các loại tranh ảnh minh họa đã in không kèm theo lời đề mục, hoặc ở dạng tập có số trang hoặc ở dạng tờ rời, thì được xếp vào nhóm 49.11.
+
+5. Theo Chú giải 3 của Chương này, nhóm 49.01 không bao gồm các xuất bản phẩm chỉ dành riêng cho việc quảng cáo (ví dụ, các loại sách gấp, sách chuyên đề (pamphlet), sách mỏng, tờ rơi, catalogue quảng cáo thương mại, niên giám do các tổ chức thương mại, cơ quan tuyên truyền du lịch xuất bản). Các ấn phẩm này được phân loại trong nhóm 49.11.
+
+6. Theo mục đích của nhóm 49.03, khái niệm "sách tranh ảnh cho trẻ em" có nghĩa là loại sách dành cho trẻ em trong đó chủ yếu là tranh ảnh và lời chỉ là phụ.
+
+Phần XI
+
+NGUYÊN LIỆU DỆT VÀ CÁC SẢN PHẨM DỆT
+
+Chú giải.
+
+1. Phần này không bao gồm:
+
+(a) Lông cứng hoặc lông động vật dùng làm bàn chải (nhóm 05.02); lông đuôi hoặc bờm ngựa hoặc phế liệu lông đuôi hoặc bờm ngựa (nhóm 05.11);
+
+(b) Tóc hoặc các sản phẩm bằng tóc (nhóm 05.01, 67.03 hoặc 67.04), trừ vải lọc dùng trong công nghệ ép dầu hoặc tương tự (nhóm 59.11);
+
+(c) Xơ nhung tách từ hạt bông hoặc các vật liệu th ực vật khác thuộc Chương 14;
+
+(d) Amiăng (asbest os) thuộc nhóm 25.24 hoặc các sản phẩm từ amiăng hoặc các sản phẩm khác thuộc nhóm 68.12 hoặc 68.13;
+
+(e) Các sản phẩm thuộc nhóm 30.05 hoặc 30.06; chỉ tơ nha khoa, đóng gói để bán lẻ, thuộc nhóm 33.06;
+
+(f) Các loại vải dệt có phủ lớp chất nhạy thuộc các nhóm từ 37.01 đến 37.04;
+
+(g) Sợi monofilament có kích thước mặt cắt ngang bất kỳ trên 1 mm hoặc sợi dạng dải hoặc các dạng tương tự (ví dụ, rơm nhân tạo) có chiều rộng biểu kiến trên 5 mm, bằng plastic (Chương 39), hoặc các loại dây tết bện hoặc vải hoặc sản phẩm dạng song mây tre đan khác hoặc liễu gai làm bằng sợi monofilamen hoặc sợi dạng dải đó (Chương 46);
+
+(h) Các loại vải dệt thoi, dệt kim hoặc móc, phớt hoặc sản phẩm không dệt, đã ngâm tẩm, tráng, phủ hoặc ép với plastic, hoặc các sản phẩm làm từ các vật liệu đó, thuộc Chương 39;
+
+(ij) Các loại vải dệt thoi, dệt kim hoặc móc, phớt hoặc sản phẩm không dệt, đã ngâm tẩm, tráng, phủ hoặc ép với cao su, hoặc các sản phẩm làm từ các vật liệu đó, thuộc Chương 40;
+
+(k) Da sống còn lông (Chương 41 hoặc 43) hoặc sản phẩm da lông, da lông nhân tạo hoặc các sản phẩm làm bằng các vật liệu đó, thuộc nhóm 43.03 hoặc 43.04;
+
+(l) Các loại hàng hoá làm bằng vật liệu dệt thuộc nhóm 42.01 hoặc 42.02;
+
+(m) Các sản phẩm hoặc hàng hoá thuộc Chương 48 (ví dụ, mền xơ xenlulo);
+
+(n) Giày dép hoặc các bộ phận của giày dép, ghệt hoặc xà cạp (legging) hoặc các mặt hàng tương tự thuộc Chương 64;
+
+(o) Lưới tóc hoặc các vật đội đầu khác hoặc các bộ phận của chúng thuộc Chương 65;
+
+(p) Hàng hoá thuộc Chương 67;
+
+(q) Vật liệu dệt đã phủ bột mài (nhóm 68.05) và sợi carbon hoặc các sản phẩm bằng sợi carbon thuộc nhóm 68.15;
+
+(r) Sợi thuỷ tinh hoặc các sản phẩm bằng sợi thuỷ tinh, trừ hàng thêu bằng chỉ thuỷ tinh trên vải lộ nền (Chương 70);
+
+(s) Hàng hoá thuộc Chương 94 (ví dụ, đồ nội thất, bộ đồ giường, đèn và bộ đèn);
+
+(t) Hàng hoá thuộc Ch ương 95 (ví dụ, đồ ch ơi, thiết bị trò chơi, dụng cụ thể thao và lưới);
+
+(u) Hàng hoá thuộc Chương 96 (ví dụ, bàn chải, bộ đồ khâu du lịch, khoá kéo và ruy băng máy chữ, băng (miếng) và nút bông vệ sinh, khăn và tã lót (bỉm) cho trẻ sơ sinh; hoặc
+
+(v) H àng hoá thuộc Chương 97.
+
+2.(A) Hàng hoá có thể phân loại vào các Chương từ 50 đến 55 hoặc các nhóm 58.09 hoặc 59.02 và được làm từ hỗn hợp của hai hay nhiều loại vật liệu dệt được phân loại như nó được làm duy nhất bằng một loại vật liệu dệt chiếm tỷ trọng trộ i hơn bất kỳ loại vật liệu dệt đơn nào khác.
+
+Khi không có một vật liệu dệt nào chiếm tỷ trọng trội hơn, hàng hoá sẽ được phân loại xem như nó được làm toàn bộ từ một vật liệu dệt của nhóm có thứ tự cuối cùng trong số các nhóm tương đương cùng đưa ra xem xét.
+
+(B) Qui t ắc trên được hiểu là:
+
+(a) Sợi quấn từ lông đuôi và bờm ngựa (nhóm 51.10) và sợi trộn kim loại (nhóm 56.05) được phân loại như một loại vật liệu dệt có trọng lượng bằng tổng trọng lượng của các thành phần của nó; để phân loại vải dệt thoi, sợi kim loại được coi như là một vật liệu dệt;
+
+(b) Để chọn nhóm thích hợp trước tiên phải lựa chọn Chương phù hợp và sau đó lự a chọn nhóm thích hợp trong Chương đó, kể cả trong thành phần hàng hóa không có loại vật liệu không thuộc Chương này;
+
+(c) Khi cả hai Chương 54 và 55 đều liên quan đến một Chương khác, thì Chương 54 và 55 được xem như một Chương;
+
+(d) Trường hợp một Chương hoặc một nhóm có các hàng hoá làm bằng vật liệu dệt khác nhau, các vật liệu dệt này được xem như một loại vật liệu đồng nhất. 
+
+(C) Các nguyên tắc của phần (A) và (B) trên đây cũng áp dụng cho các loại sợi nêu trong Chú giải 3, 4, 5 hoặc 6 dưới đây.
+
+3.(A) Theo mục đích của Phần này, và những nội dung loại trừ trong phần (B) tiếp theo, các loại sợi (đơn, xe hoặc cáp) mô tả dưới đây sẽ được xem như "sợi xe, chão bện (cordage), thừng và cáp":
+
+(a) Từ tơ tằm hoặc phế liệu tơ tằm, độ mảnh trên 20.000 decitex;
+
+(b) Từ các xơ nhân tạo (kể cả sợi từ 2 hoặc nhiều sợi monofilament thuộc Chương 54), độ mảnh trên 10.000 decitex;
+
+(c) Từ gai dầu hoặc lanh:
+
+(i) Đã chuốt hoặc làm bóng, độ mảnh 1.429 decitex trở lên; hoặc
+
+(ii) Chưa chuốt hoặc chưa làm bóng, độ mảnh trên 20.000 decitex;
+
+(d) Từ xơ dừa, chập 3 hoặc nhiều hơn;
+
+(e) Từ xơ thực vật khác, độ mảnh trên 20.000 decitex; hoặc
+
+(f) Được tăng cường bằng chỉ kim loại
+
+(B) Một số loại trừ:
+
+(a) Sợi bằng lông cừu hoặc lông động vật khác và bằng sợi giấy, trừ sợi được tăng cường bằng chỉ kim loại;
+
+(b) Bó sợi filament nhân tạo cắt ngắn thuộc Chương 55 và sợi multifilament không xoắn hoặc xoắn dưới 5 vòng xoắn trên mét thuộc Chương 54;
+
+(c) Đoạn tơ từ ruột con tằm thuộc nhóm 50.06, và các sợi monofilament thuộc Chương 54;
+
+(d) Sợi trộn kim loại thuộc nhóm 56.05; sợi được tăng cường bằng chỉ kim loại đã nêu trong thuộc Phần (A) (f) trên; và
+
+(e) Sợi sơnin, sợi quấn và sợi sùi vòng thuộc nhóm 56.06.
+
+4.(A) Theo với mục đích của các Chương 50, 51, 52, 54 và 55, khái niệm sợi "đóng gói để bán lẻ" có nghĩa là, lưu ý xem xét cả những loại trừ trong Phần (B) dưới đây, sợi ( đơn, xe hoặc cáp) đóng gói ở các dạng:
+
+(a) Trên bìa, guồng gờ, ống tuýp hoặc cuộn có lõi tương tự, với trọng lượng (kể cả lõi) không quá:
+
+(i) 85 g đối với tơ tằm, phế liệu tơ tằm hoặc sợi filament nhân tạo; hoặc
+
+(ii) 125 g đối với các loại sợi khác;
+
+(b) Dạng hình cầu, con sợi hoặc cuộn sợi với trọng lượng không quá:
+
+(i) 85 g đối với sợi filament nhân tạo độ mảnh dưới 3.000 decitex, tơ tằm hoặc phế liệu tơ tằm;
+
+(ii) 125g đối với các loại sợi khác có độ mảnh dưới 2.000 decitex; hoặc
+
+(iii) 500g đối với các loại sợi khác.
+
+(c) Dạng con sợi hoặc cuộn sợi gồm các con sợi hoặc cuộn sợi nhỏ hơn được phân cách nhau bởi các đường chỉ làm cho chúng độc lập với nhau, mỗi con sợi hoặc cuộn sợi nhỏ có trọng lượng đồng nhất không quá:
+
+(i) 85g đối với tơ tằm, phế liệu tơ tằm hoặc sợi filament nhân tạo; hoặc
+
+(ii) 125g đối với các loại sợi khác.
+
+(B) Loại trừ:
+
+(a) Sợi đơn bằng nguyên liệu dệt bất kỳ, trừ:
+
+(i) Sợi đơn bằng lông cừu hoặc lông động vật loại mịn, chưa tẩy trắng; và
+
+(ii) Sợi đơn bằng lông cừu hoặc lông động vật loại mịn, đã tẩy trắng, nhuộm hoặc đã in, độ mảnh trên 5.000 decitex;
+
+(b) Sợi xe hoặc sợi cáp, chưa tẩy trắng:
+
+(i) Bằng tơ tằm hoặc phế liệu tơ tằm, đã đóng gói; hoặc
+
+(ii) Bằng nguyên liệu dệt khác trừ lông cừu hoặc lông động vật loại mịn, ở dạng con sợi hoặc cuộn sợi;
+
+(c) Sợi xe hoặc sợi cáp bằng tơ tằm hoặc phế liệu tơ tằm, đã tẩy trắng, nhuộm hoặc in, độ mảnh từ 133 decitex trở xuống; và
+
+(d) Sợi đơn, sợi xe hoặc sợi cáp bằng nguyên liệu dệt bất kỳ:
+
+(i) Ở dạng con sợi hoặc cuộn sợi được guồng chéo; hoặc 
+
+(ii) Cuộn trên lõi hoặc cuộn cách khác chỉ ra sử dụng của nó trong công nghiệp dệt (ví dụ, cuộn trên ống sợi con, ống sợi xe, suốt ngang, bobin côn hoặc cọc sợi, hoặc cu ốn theo dạng kén tằm dùng cho các máy thêu).
+
+5. Theo mục đích của các nhóm 52.04, 54.01 và 55.08, khái niệm "chỉ khâu" có nghĩa là loại sợi xe hoặc sợi cáp:
+
+(a) Cuộn trên lõi (ví dụ, guồng gờ, ống t uýp) trọng lượng không quá 1.000g (kể cả lõi);
+
+(b) Đã hoàn tất để sử dụng làm chỉ khâu; và
+
+(c) Có xoắn "Z" cuối cùng.
+
+6. Theo mục đích của Phần này, khái niệm "sợi có độ bền cao" có nghĩa là loại sợi có độ bền tương đối đo bằng cN/t ex (xen ti newton một tex), lớn hơn các tiêu chuẩn sau đây:
+
+Sợi đơn bằng ni lông hoặc các polyamit khác, hoặc bằng polyeste.60 cN/tex 
+
+Sợi xe (folded) hoặc sợi cáp bằng ni lông hoặc các polyam it khác, hoặc bằng polyeste.53 cN/tex
+
+Sợi đơn, sợi xe (folded) hoặc sợi cáp bằng visco rayon.27 cN/tex
+
+7. Theo mục đích của Phần này, khái niệm "hoàn thiện" nghĩa là:
+
+(a) Đã cắt thành hình trừ hình vuông hoặc hình chữ nhật;
+
+(b) Sản phẩm đã hoàn tất, sẵn sàng để sử dụng (hoặc chỉ cần tách ra bằng cách cắt các đường chỉ phân chia) mà không cần phải khâu, may hoặc gia công thêm (ví dụ, khăn lau, khăn bông, khăn trải bàn, khăn vuông, m ền chăn);
+
+(c) C ắt theo cỡ và có ít nhất một cạnh được làm kín bằng nhiệt mà đường viền được nén hoặc vuốt thon nh ận ra dễ dàng và các cạnh khác được xử lý như đã mô tả trong phần khác bất kỳ của chú giải này, nhưng trừ các vải có các m ép đã được làm cho khỏi sổ bằng cách cắt nóng hoặc bằng các phương pháp đơn giản khác;
+
+(d) Đã viền lại hoặc cuộn mép, hoặc thắt nút tại bất kỳ mép nào nhưng trừ các loại vải có các mép cắt được làm cho khỏi sổ bằng cách khâu vắt hoặc các cách đơn giản khác;
+
+(e) C ắt theo cỡ và đã trải qua công đoạn gia công rút chỉ;
+
+(f) Đã ghép bằng cách khâu, may, dán dính hoặc cách khác (trừ loại hàng dệt tấm gồm ít nhất hai tấm có chất liệu dệt tương tự được ghép nối đuôi nhau và những tấm làm từ ít nhất hai loại vật liệu dệt được ghép thành lớp, có hoặc không có đệm); 
+
+(g) Đan hoặc móc thành các hình dạng, hoặc trình bày ở dạng các chi tiết riêng biệt hoặc ở dạng một số các chi tiết gắn thành một dải.
+
+8. Theo mục đích của các Chương từ 50 đến 60:
+
+(a) Các Chương từ 50 đến 55 và Chương 60 và, trừ khi có yêu cầu khác, các Chương từ 56 đến 59, không áp dụng cho hàng hoá hoàn thiện đã nêu tại mục 7 trên đây; và
+
+(b) Các Chương từ 50 đến 55 và Chương 60 không áp dụng cho các hàng hoá của các Chương từ 56 đến 59.
+
+9. Vải dệt thoi thuộc các Chương từ 50 đến 55 kể cả các loại vải có các lớp sợi dệt song song được đan đ ặt lên nhau theo góc nhọn hoặc góc vuông. Những lớp này được gắn tại các giao điểm của sợi bằng các chất dính hoặc liên kết bằng nhiệt.
+
+10. Sản phẩm có tính đàn hồi bằng những vật liệu dệt kết hợp với sợi cao su cũng được phân loại trong Phần này.
+
+11. Theo mục đích của Phần này, khái niệm "đã ngâm tẩm" kể cả " đã nhúng".
+
+12. Theo mục đích của Phần này, khái niệm "poly amit" gồm cả "aramit".
+
+13. Theo mục đích của Phần này và, cũng như một số trường hợp thuộc Danh mục này, khái niệm “sợi đàn hồi” có nghĩa là sợi filament, kể cả monofilament, bằng chất liệu dệt tổng hợp, trừ sợi dún, không bị đứt khi bị kéo dãn ra gấp ba lần độ dài ban đầu và khi kéo dãn ra gấp hai lần độ dài ban đầu trong thời gian năm phút sẽ co lại còn độ dài không lớn hơn 1,5 lần độ dài ban đầu.
+
+14. Trừ khi có quy định khác, hàng dệt may sẵn thuộc các nhóm khác nhau phải được phân loại theo các nhóm phù hợp của từng loại ngay cả khi sắp xếp theo bộ để bán lẻ. Theo mục đích của Chú giải này, khái niệm "hàng dệt may sẵn" nghĩa là các hàng hoá của các nhóm từ 61.01 đến 61.14 và từ 62.01 đến 62.11.
+
+Chú giải Phân nhóm.
+
+1. Trong Phần này cũng như những Phần khác của Danh mục, các khái niệm dưới đây có ý nghĩa là:
+
+(a) Sợi chưa tẩy trắng
+
+Là loại sợi:
+
+(i) có màu tự nhiên của các loại xơ gốc và chưa tẩy trắng, nhuộm (cả khối hoặc không) hoặc in; hoặc
+
+(ii) có màu không xác định được ("sợi xám"), được sản xuất từ nguyên liệu tái sinh.
+
+Loại sợi này có thể được xử lý bằng cách hồ không màu hoặc nhuộm không bền màu (mất màu sau khi giặt bình t hư ờng bằng xà phòng) và, nếu là xơ nhân tạo thì có thể được xử lý cả khối với tác nhân khử bóng (ví dụ, titan điôxit).
+
+(b) Sợi đã tẩy trắng
+
+Là loại sợi:
+
+(i) đã qua quá trình tẩy trắng, được làm từ các xơ đã tẩy trắng hoặc, trừ khi có qui định khác, đã được nhuộm tăng trắng (cả khối hoặc không hoàn toàn cả khối) hoặc đã xử lý bằng hồ trắng;
+
+(ii) gồm hỗn hợp của xơ đã tẩy trắng và chưa tẩy trắng; hoặc 
+
+(iii) sợi xe hoặc sợi cáp được làm từ sợi đã tẩy trắng và chưa tẩy trắng.
+
+(c) Sợi màu (đã nhuộm hoặc đã in)
+
+Là loại sợi:
+
+(i) đã nhuộm (cả khối hoặc không hoàn toàn cả khối) trừ màu trắng hoặc màu không bền, hoặc đã in, hoặc làm từ các loại xơ đã nhuộm hoặc đã in;
+
+(ii) gồm hỗn hợp của các xơ đã nhuộm từ màu khác nhau hoặc hỗn hợp của xơ chưa tẩy trắng hoặc đã tẩy trắng với các xơ màu (sợi macnơ hoặc sợi hỗn hợp), hoặc được in một hay nhiều màu cách khoảng tạo thành các chấm đốm;
+
+(iii) làm từ cúi hoặc sợi thô đã in; hoặc
+
+(iv) là sợi xe hoặc sợi cáp và gồm cả sợi đã tẩy trắng hoặc chưa tẩy trắng và sợi màu.
+
+Những định nghĩa trên đây cũng áp dụng, một cách tương tự, cho sợi monofilament và sợi dạng dải hoặc dạng tương tự của Chương 54.
+
+(d) Vải dệt thoi chưa tẩy trắng
+
+Vải dệt thoi được làm từ sợi chưa tẩy trắng và vải đó chưa được tẩy trắng, nhuộm hoặc in. Loại vải này có thể được xử lý bằng cách hồ không màu hoặc nhuộm không bền màu.
+
+(e) Vải dệt thoi đã tẩy trắng
+
+Loại vải dệt thoi:
+
+(i) đã được tẩy trắng hoặc, trừ khi có yêu cầu khác, nhuộm tăng trắng, hoặc xử lý bằng loại hồ tăng trắng, ở dạng mảnh;
+
+(ii) dệt từ sợi đã tẩy trắng; hoặc
+
+(iii) dệt từ sợi đã tẩy trắng và sợi chưa tẩy trắng.
+
+(f) Vải dệt thoi đã nhuộm
+
+Là loại vải dệt thoi:
+
+(i) đã được nhuộm đồng đ ều một màu trừ màu trắng (trừ một số trường hợp có yêu cầu khác) hoặc được xử lý bằng sự hoàn thiện màu trừ màu trắng (trừ một số trường hợp có yêu cầu khác), ở dạng mảnh; hoặc
+
+(ii) dệt từ sợi được nhuộm đồng đều một màu.
+
+(g) Vải dệt thoi bằng các loại sợi màu khác nhau
+
+Là vải dệt thoi (trừ vải dệt thoi đã in):
+
+(i) bằng các loại sợi có màu khác nhau hoặc các loại sợi cùng màu nhưng có ánh màu khác nhau (trừ màu tự nhiên của các loại xơ hợp thành);
+
+(ii) bằng các loại sợi chưa tẩy trắng hoặc đã tẩy trắng và sợi nhuộm màu; hoặc 
+
+(iii) dệt bằng sợi macnơ hoặc sợi hỗn hợp
+
+(Trong mọi trường hợp, loại trừ các loại sợi dùng làm sợi biên hoặc sợi đầu tấm).
+
+(h) Vải dệt thoi đã in
+
+Là loại vải dệt thoi đã được in ở dạng mảnh, được dệt hoặc không dệt từ các sợi có màu khác nhau.
+
+(Các loại sau đây cũng được xem như vải dệt thoi đã in: vải có các hình được tạo ra bằng cách, ví dụ, dùng bàn chải hoặc súng phun, dùng giấy chuyển màu, bằng cấy nhung hoặc bằng quá trình batik.)
+
+Quá trình kiềm bóng không ảnh hư ởng đến việc phân loại của các loại sợi hoặc các loại vải kể trên. Các định nghĩa tại các phần từ (d) đến (h) nêu trên cũng được áp dụng tương tự với các loại vải dệt kim hoặc móc.
+
+(ij) Vải dệt vân điểm
+
+Là loại vải có cấu trúc trong đó mỗi sợi ngang tu ần tự đan xen ở trên và ở dưới sợi dọc kế tiếp và mỗi sợi dọc tu ần tự đan xen ở trên và ở dưới sợi ngang kế tiếp.
+
+2. (A) Các sản phẩm thuộc các Chương từ 56 đến 63 làm từ hai hay nhiều loại vật liệu dệt được coi như chỉ làm từ một loại vật liệu duy nhất tương tự như quy định phân loại sản phẩm từ các Chương 50 đến 55 hoặc của nhóm 58.09 tại Chú giải 2 Phần này nghĩa là coi như các nguyên liệu trong nhóm giống nhau.
+
+(B) Để áp dụng qui tắc này:
+
+(a) Trong trường hợp thích hợp, chỉ có phần quyết định việc phân loại theo Qui tắc Giải thích 3 mới được đưa ra xem xét;
+
+(b) Trường hợp sản phẩm dệt làm từ một lớp vải nền và lớp bề mặt có tuyết hoặc vòng thì không cần xem xét đến vải nền;
+
+(c) Trường hợp hàng thêu thuộc nhóm 58.10 và sản phẩm của nó, chỉ cần phân loại theo vải nền. Tuy nhiên, đồ thêu không lộ nền, và cả sản phẩm của nó, được phân loại theo chỉ thêu.
+
+Chương 50
+
+TƠ TẰM
+
+Chương 51
+
+LÔNG CỪU, LÔNG ĐỘNG VẬT LOẠI MỊN HOẶC LOẠI THÔ; SỢI TỪ LÔNG ĐUÔI HOẶC BỜM NGỰA VÀ VẢI DỆT THOI TỪ CÁC NGUYÊN LIỆU TRÊN
+
+Chú giải.
+
+1. Trong toàn bộ Danh mục:
+
+(a) "Lông cừu" là lông xơ tự nhiên mọc từ con cừu non hoặc con cừu trưởng thành;
+
+(b) "Lông động vật loại mịn" là lông của dê alpaca, lông lạc đà không bướu llama, lông lạc đà không bướu vicuna, lông lạc đà (kể cả lông lạc đà một bướu), lông bò Tây Tạng, lông dê Angora, lông dê Tibetan, lông dê Ca-sơ-mia hoặc lông của các loại dê tương tự (trừ loại dê thông thường), lông thỏ (kể cả lông thỏ angora), lông thỏ rừng, lông hải ly, lông chuột hải ly hoặc lông chuột nước;
+
+(c) "Lông động vật loại thô" là lông của các loại động vật không kể ở trên, trừ lông cứng và lông bờm dùng làm bàn chải (nhóm 05.02) và lông đuôi hoặc bờm ngựa(nhóm 05.11).
+
+Chương 52
+
+BÔNG
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của các phân nhóm 5209.42 và 5211.42, từ "denim" là vải dệt từ các sợi có các màu khác nhau, kiểu dệt là vân chéo 3 sợi hoặc vân chéo 4 sợi, kể cả vân chéo gãy, mặt phải của vải có hiệu ứng dọc, các sợi dọc được nhuộm cùng một màu và sợi ngang là sợi không tẩy trắng, đã tẩy trắng, nhuộm màu xám hoặc nhuộm màu nhạt hơn so với màu sợi dọc.
+
+Chương 53
+
+XƠ D ỆT GỐC THỰC VẬT KHÁC; SỢI GIẤY VÀ VẢI DỆT THOI TỪ SỢI GIẤY
+
+Chương 54
+
+SỢI FILAMENT NHÂN TẠO; SỢI DẠNG DẢI VÀ CÁC DẠNG TƯƠNG TỰ TỪ NGUYÊN LIỆU D ỆT NHÂN TẠO
+
+Chú giải.
+
+1. Trong toàn bộ Danh mục, thuật ngữ “sợi nhân tạo” có nghĩa là những loại sợi staple và sợi filament bằng polyme hữu cơ được sản xuất từ một trong hai quá trình công nghiệp sau:
+
+(a) Bằng quá trình polyme hoá các monome hữu cơ để sản xuất polyme như polyamit, polyeste, polyolefin hay polyurethan, hoặc quá trình biến đổi hoá học để sản xuất polyme (ví dụ, poly(vinyl alcohol) được kết hợp bởi quá trình thuỷ phân poly(axetat vinyl)); hoặc
+
+(b) Bằng quá trình xử lý hoá học hay phân huỷ các polyme hữu cơ tự nhiên (như, xenlulo) để sản xuất polyme như cupram rayon (cupro) hoặc visco rayon, hoặc quá trình biến đổi hoá học các polyme hữu cơ tự nhiên (ví dụ, xenlulo, casein và các protein khác, hoặc axit alginic), để sản xuất polyme như axetat xelulo hoặc alginat.
+
+Các khái niệm “tổng hợp (synthetic) ” và “tái tạo (artificial)”, liên quan đến các loại sợi, có nghĩa: tổng hợp: các loại xơ, sợi như định nghĩa ở (a); tái tạo: các loại xơ, sợi như định nghĩa ở (b). Sợi dạng dải và các dạng tương tự thuộc nhóm 54.04 hoặc 54.05 không được coi là xơ nhân tạo.
+
+Các khái niệm “nhân tạo (man-made)”, "tổng hợp (synthetic)" và "tái tạo (artificial)” sẽ có cùng nghĩa như nhau khi sử dụng trong lĩnh vực “nguyên liệu dệt”.
+
+2. Các nhóm 54.02 và 54.03 không áp dụng cho sợi filament tổng hợp hoặc tái tạo của Chương 55.
+
+Chương 55
+
+XƠ SỢI STAPLE NHÂN TẠO
+
+Chú giải.
+
+1. Các nhóm 55.01 và 55.02 chỉ áp dụng với tô filament nhân tạo, bao gồm các filament song song có cùng chiều dài tương đương chiều dài của tô, thoả mãn các chỉ tiêu kỹ thuật dưới đây:
+
+(a) Chiều dài của tô trên 2m;
+
+(b) Xoắn dưới 5 vòng trên mét;
+
+(c) Độ mảnh mỗi filament dưới 67 decitex;
+
+(d) Nếu là tô filament tổng hợp: tô phải được kéo duỗi nhưng không thể kéo dài hơn 100% chiều dài của nó;
+
+(e) Tổng độ mảnh của tô trên 20.000 decitex.
+
+Tô có chiều dài không quá 2 m thì được xếp vào nhóm 55.03 hoặc 55.04.
+
+Chương 56
+
+MỀN XƠ, PHỚT VÀ CÁC SẢN PHẨM KHÔNG DỆT; CÁC LOẠI SỢI ĐẶC BIỆT; SỢI XE, CHÃO BỆN (CORDAGE), THỪNG VÀ CÁP VÀ CÁC SẢN PHẨM CỦA CHÚNG
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Mền xơ, phớt hoặc các sản phẩm không dệt, đã ngâm tẩm, tráng hoặc phủ bằng các chất hoặc các chế phẩm (ví dụ, nước hoa hoặc mỹ phẩm thuộc Chương 33, xà phòng hoặc các chất tẩy thuộc nhóm 34.01, các chất đánh bóng, kem hoặc các chế phẩm tương tự thuộc nhóm 34.05, các chất làm mềm vải thuộc nhóm 38.09) ở đó vật liệu dệt chỉ được xem như là vật liệu kèm theo;
+
+(b) Các sản phẩm dệt thuộc nhóm 58.11;
+
+(c) Bột hoặc hạt mài tự nhiên hoặc nhân tạo, bồi trên nền phớt hoặc trên nền sản phẩm không dệt (nhóm 68.05);
+
+(d) Mica đã liên kết khối hoặc tái chế, bồi trên nền phớt hoặc trên nền vật liệu không dệt (nhóm 68.14);
+
+(e) Lá kim loại bồi trên nền phớt hoặc bồi trên vật liệu không dệt (thường Phần XIV hoặc X V); hoặc
+
+(f) Băng (miếng) và nút bông vệ sinh, khăn và tã lót cho trẻ và các vật phẩm tương tự thuộc nhóm 96.19.
+
+2. Thuật ngữ “phớt” kể cả phớt xuyên kim (needleloom) và vải được cấu tạo từ một màng bằng xơ dệt được liên kết tốt hơn do khâu đính chính xơ của màng đó.
+
+3. Các nhóm 56.02 và 56.03 bao gồm phớt và các sản phẩm không dệt, đã ngâm tẩm, tráng, phủ hoặc ép với plastic hoặc cao su bất kể tính chất của các vật liệu này (đặc hoặc xốp).
+
+Nhóm 56.03 cũng kể cả các sản phẩm không dệt trong đó plastic hoặc cao su tạo thành chất kết dính.
+
+Tuy nhiên, các nhóm 56.02 và 56.03, không bao gồm:
+
+(a) Phớt đã ngâm tẩm, tráng, phủ hoặc ép với plastic hoặc cao su, có chứa vật liệu dệt từ 50% trở xuống tính theo trọng lượng hoặc phớt đã bọc hoàn toàn bằng plastic hoặc cao su (Chương 39 hoặc 40);
+
+(b) Sản phẩm không dệt, hoặc bọc hoàn toàn bằng plastic hoặc cao su, hoặc tráng hoặc phủ cả hai mặt bằng vật liệu trên, với điều kiện là việc tráng hoặc phủ như vậy có thể nhìn thấy được bằng mắt thường mà không cần quan tâm đến sự biến đổi về mầu sắc (Chương 39 hoặc 40); hoặc
+
+(c) Tấm, bản mỏng hoặc dải bằng plastic xốp hoặc cao su xốp kết hợp với phớt hoặc vật liệu không dệt, trong đó vật liệu dệt chỉ đơn thuần là vật liệu để gia cố (Chương 39 hoặc 40).
+
+4. Nhóm 56.04 không bao gồm sợi dệt, hoặc sợi dạng dải hoặc các dạng tương tự thuộc nhóm 54.04 hoặc 54.05, trong đó chất ngâm tẩm, tráng hoặc phủ không thể nhìn được bằng mắt thường (thường thuộc các Chương từ 50 đến 55); theo mục đích của phần này, không cần quan tâm đến bất cứ sự thay đổi nào về màu sắc.
+
+Chương 57
+
+THẢM VÀ CÁC LOẠI HÀNG DỆT TR ẢI SÀN KHÁC
+
+Chú giải.
+
+1. Theo mục đích của Chương này, cụm từ “thảm và các loại hàng dệt trải sàn khác” có nghĩa là các loại trải sàn trong đó vật liệu dệt được dùng làm bề mặt của sản phẩm khi sử dụng và gồm cả các sản phẩm có các đặc tính của hàng dệt trải sàn nhưng dự định dùng cho các mục đích khác.
+
+2. Chương này không bao gồm các loại lót của hàng dệt trải sàn.
+
+Chương 58
+
+CÁC LOẠI VẢI DỆT THOI ĐẶC BIỆT; CÁC LOẠI VẢI DỆT CHẦN SỢI VÒNG; HÀNG REN; THẢM TRANG TRÍ; HÀNG TRANG TRÍ; HÀNG THÊU
+
+Chú giải.
+
+1. Chương này không áp dụng cho các loại vải dệt nêu trong Chú giải 1 của Chương 59, đã ngâm tẩm, tráng, phủ hoặc ép lớp, hoặc những mặt hàng khác thuộc Chương 59.
+
+2. Nhóm 58.01 cũng bao gồm các loại vải dệt thoi có sợi ngang nổi vòng, chưa được cắt phần nổi, ở trạng thái này chúng không có lông đứng.
+
+3. Theo mục đích của nhóm 58.03, vải “dệt quấn ” (gauze) là loại vải có sợi dọc gồm toàn bộ hoặc một phần của sợi dựng hoặc sợi nền và sợi cuốn cả vòng hoặc nửa vòng đi bắt chéo qua sợi dựng hoặc sợi nền tạo thành nửa vòng, một vòng hoàn chỉnh hoặc nhiều hơn để tạo thành vòng sợi cho sợi ngang đi qua.
+
+4. Nhóm 58.04 không áp dụng cho vải lưới thắt nút từ dây xe, chão bện (cordage) hoặc thừng, thuộc nhóm 56.08.
+
+5. Theo mục đích của nhóm 58.06, cụm từ “vải dệt thoi khổ hẹp ” là:
+
+(a) Vải dệt thoi có khổ rộng không quá 30 cm, hoặc được dệt sẵn như thế hoặc được cắt từ những tấm rộng hơn, với điều kiện đã tạo biên ở hai mép (dệt thoi, gắn keo hoặc bằng cách khác);
+
+(b) Vải dệt thoi dạng ống có chiều rộng khi trải phẳng không quá 30 cm; và
+
+(c) Vải cắt xiên với các mép gấp, có chiều rộng khi chưa gấp mép không quá 30 cm.
+
+Vải dệt thoi khổ hẹp có tua viền được phân loại vào nhóm 58.08.
+
+6. Trong nhóm 58.10, không kể những cái khác, khái niệm “hàng thêu ” là hàng thêu bằng chỉ kim loại hoặc chỉ thuỷ tinh trên vải lộ nền, và hàng được khâu đính trang trí sequin, hạt hoặc các mẫu trang trí bằng vật liệu dệt hoặc vật liệu khác. Nhóm này không bao gồm loại thảm trang trí thêu tay (nhóm 58.05).
+
+7. Ngoài các sản phẩm của nhóm 58.09, Chương này cũng bao gồm các mặt hàng làm từ sợi kim loại và loại làm trang trí như các loại vải dùng cho nội thất hoặc dùng cho các mục đích tương tự.
+
+Chương 59
+
+CÁC LOẠI VẢI DỆT ĐÃ ĐƯỢC NGÂM TẨM, TRÁNG, PHỦ HOẶC ÉP LỚP; CÁC MẶT HÀNG DỆT THÍCH HỢP DÙNG TRONG CÔNG NGHIỆP
+
+Chú giải.
+
+1. Trừ khi có yêu cầu khác, theo mục đích của Chương này khái niệm "vải dệt" chỉ áp dụng đối với vải dệt thoi thuộc các Chương từ 50 đến 55 và các nhóm 58.03 và 58.06, dải viền và vải trang trí ở dạng cuộn, chiếc, tấm thuộc nhóm 58.08 và vải dệt kim hoặc móc thuộc nhóm 60.02 đến 60.06.
+
+2. Nhóm 59.03 áp dụng đối với:
+
+(a) Các loại vải dệt, đã ngâm tẩm, tráng, phủ hoặc ép với plastic, bất kể trọng lượng tính trên 1m2 và bất kể tính chất của vật liệu plastic (đặc hoặc xốp), trừ:
+
+(1) Vải trong đó chất ngâm tẩm, tráng hoặc phủ không thể nhìn được bằng mắt thường (thường ở các Chương từ 50 đến 55, 58 hoặc 60); theo mục đích của phần này, không cần quan tâm đến sự thay đổi về màu sắc;
+
+(2) Các sản phẩm không thể được quấn bằng tay quanh một trục tròn có đường kính 7mm, ở nhiệt độ từ 15oC đến 30oC mà không bị nứt vỡ (thường thuộc Chương 39);
+
+(3) Các sản phẩm trong đó vải dệt hoặc được bọc hoàn toàn bằng plastic hoặc được tráng hoặc phủ cả hai mặt bằng vật liệu đó, miễn là việc tráng hoặc phủ có thể nhìn được bằng mắt thường mà không cần quan tâm đến sự thay đổi về màu sắc (Chương 39);
+
+(4) Vải được tráng hoặc phủ từng phần bằng plastic và có hoạ tiết do việc xử lí đó tạo nên (thường gặp ở các Chương từ 50 đến 55, 58 hoặc 60);
+
+(5) Tấm, lá hoặc dải bằng plastic xốp, kết hợp với vải dệt, mà trong đó vải dệt chỉ đơn thu ần nhằm mục đích gia cố (Chương 39); hoặc
+
+(6) Các sản phẩm dệt thuộc nhóm 58.11.
+
+(b) Vải dệt từ sợi, dải và từ các dạng tương tự, đã ngâm tẩm, tráng, phủ hoặc bao ngoài bằng plastic, thuộc nhóm 56.04.
+
+3. Theo mục đích của nhóm 59.05, khái niệm "các loại hàng dệt phủ tường" áp dụng đối với các sản phẩm ở dạng cuộn, chiều rộng không dưới 45 cm, dùng để trang trí trần nhà hoặc tường, có bề mặt dệt được gắn chặt trên lớp bồi hoặc được xử lý mặt sau (ngâm tẩm hoặc tráng để có thể phết hồ ).
+
+Tuy nhiên, nhóm này không áp dụng cho các hàng phủ tường có phủ vụn dệt hoặc bụi xơ dệt gắn trực tiếp trên lớp bồi giấy (nhóm 48.14) hoặc trên lớp bồi vật liệu dệt (thường thuộc nhóm 59.07).
+
+4. Theo mục đích của nhóm 59.06, khái niệm "vải dệt đã được cao su hóa" có nghĩa là:
+
+(a) Vải dệt đã ngâm tẩm, tráng, phủ hoặc ép với cao su, 
+
+(i) Trọng lượng không quá 1.500 g/m2; hoặc
+
+(ii) Trọng lượng trên 1.500 g/m2 và chứa vật liệu dệt trên 50% tính theo trọng lượng;
+
+(b) Các loại vải làm từ sợi, dải hoặc các dạng tương tự, đã được ngâm tẩm, tráng, phủ hoặc bao ngoài bằng cao su, thuộc nhóm 56.04; và 
+
+(c) Các loại vải gồm sợi dệt đặt song song được liên kết với cao su, bất kể trọng lượng tính trên 1m2 của chúng.
+
+Tuy nhiên, nhóm này không áp dụng cho các tấm, tấm mỏng hoặc dải bằng cao su xốp, kết hợp với vải dệt, mà trong đó vải dệt chỉ đơn thu ần phục vụ cho mục đích gia cố (Chương 40), hoặc các sản phẩm dệt thuộc nhóm 58.11.
+
+5. Nhóm 59.07 không áp dụng cho:
+
+(a) Các loại vải trong đó việc ngâm tẩm, tráng hoặc phủ không thể nhìn thấy được bằng mắt thường (thông thường thuộc các Chương từ 50 đến 55, 58 hoặc 60); theo mục đích của phần này, không tính đến sự thay đổi về mầu sắc;
+
+(b) Vải được v ẽ các hoạ tiết (trừ vải b ạt đã sơn v ẽ để làm phông cảnh cho rạp hát, phông trường quay hoặc các loại tương tự);
+
+(c) Vải được phủ từng phần bằng xơ vụn, bụi xơ, bột cây b ần hoặc các loại tương tự và mang hoạ tiết do việc xử lý đó tạo nên; tuy nhiên, các loại vải giả tạo vòng cũng được phân loại trong nhóm này;
+
+(d) Vải được hoàn thiện bằng cách hồ thông thường có thành phần cơ bản là tinh bột hoặc các chất tương tự khác;
+
+(e) Gỗ được trang trí trên lớp bồi là vải dệt (nhóm 44.08);
+
+(f) Bột hoặc hạt mài tự nhiên hoặc nhân tạo, trên lớp bồi bằng vải dệt (nhóm 68.05);
+
+(g) M ica tự nhiên hoặc nhân tạo, trên lớp bồi bằng vải dệt (nhóm 68.14); hoặc 
+
+(h) Lá kim loại trên lớp bồ i bằng vải dệt (thường thuộc Phần XIV hoặc XV).
+
+6. Nhóm 59.10 không áp dụng đ ối với:
+
+(a) Băng truyền hoặc băng tải, bằng vật liệu dệt, có độ dày dưới 3 mm; hoặc
+
+(b) Băng truyền hoặc băng tải hoặc dây cuaroa bằng vải dệt đã ngâm tẩm, tráng, phủ hoặc ép với cao su hoặc làm từ sợi dệt hoặc sợi bện (cord) đã ngâm tẩm, tráng, phủ hoặc bao ngoài bằng cao su (nhóm 40.10).
+
+7. Nhóm 59.11 áp dụng đ ối với các loại hàng hoá dưới đây, những loại hàng hoá này không xếp vào bất kỳ nhóm nào khác của Phần XI:
+
+(a) Sản phẩm dệt dạng tấm, được cắt thành đoạn dài hoặc đơn giản là cắt thành hình chữ nhật (kể cả hình vuông) (trừ các loại sản phẩm có đặc tính của các sản phẩm thuộc các nhóm từ 59.08 đến 59.10), chỉ có các loại sau:
+
+(i) Vải dệt, phớt và vải dệt thoi lót phớt, đã được tráng, phủ, bọc hoặc ép với cao su, da thuộc hoặc vật liệu khác, dùng để làm vải nền kim chải, và các loại vải tương tự sử dụng cho các mục đích kỹ thuật khác, kể cả vải nhung khổ hẹp được ngâm tẩm bằng cao su, dùng để bọc các trục dệt (các thùng dệt);
+
+(ii) Vải dùng để rây sàng;
+
+(iii) Vải lọc dùng trong công nghệ ép dầu hoặc các mục đích tương tự, làm từ vật liệu dệt hoặc làm từ tóc;
+
+(iv) Vải dệt nhiều lớp với nhiều lớp sợi dọc hoặc sợi ngang, có hoặc không tạo phớt, đã được ngâm tẩm hoặc tráng, dùng cho máy móc hoặc cho các mục đích kỹ thuật khác;
+
+(v) Vải dệt được gia cố bằng kim loại, dùng cho các mục đích kỹ thuật;
+
+(vi) Sợi bện (cord), dây tết hoặc loại tương tự, có hoặc không ngâm tẩm, tráng hoặc gia cố bằng kim loại, dùng trong công nghiệp như vật liệu để đóng gói hoặc vật liệu bôi trơn;
+
+(b) Các mặt hàng dệt (trừ các sản phẩm thuộc các nhóm từ 59.08 đến 59.10) loại sử dụng cho các mục đích kỹ thuật (ví dụ, vải dệt và phớt, được dệt vòng liền hoặc kèm theo cơ cấu nối ráp, dùng trong máy sản xuất giấy hoặc các máy tương tự (ví dụ, để chế biến bột giấy hoặc xi măng am iăng), các miếng đệm, gioăng, đĩa đánh bóng hoặc các chi tiết máy khác).
+
+Chương 60
+
+CÁC LOẠI HÀNG DỆT KIM HOẶC MÓC
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Hàng ren, móc thuộc nhóm 58.04;
+
+(b) Các loại nhãn, phù hiệu hoặc các sản phẩm tương tự, dệt kim hoặc móc, thuộc nhóm 58.07; hoặc
+
+(c) Vải dệt kim hoặc móc, đã ngâm tẩm, tráng, phủ hoặc ép lớp, thuộc Chương 59. Tuy nhiên, các loại vải dệt kim hoặc móc có tạo vòng lông, được ngâm tẩm, tráng, phủ hoặc ép lớp, vẫn được phân loại vào nhóm 60.01.
+
+2. Chương này cũng kể cả các loại vải làm từ sợi kim loại và được sử dụng trong trang trí, như vải trang trí nội thất hoặc dùng cho các mục đích tương tự.
+
+3. Trong toàn bộ Danh mục bất kỳ sự liên quan nào đến hàng “dệt kim” kể cả hàng khâu đính trong đó các mũi khâu móc xích đều được tạo thành bằng sợi dệt.
+
+Chương 61
+
+QUẦN ÁO VÀ HÀNG MAY MẶC PHỤ TRỢ, DỆT KIM HOẶC MÓC
+
+Chú giải.
+
+1. Chương này chỉ áp dụng với mặt hàng may mặc sẵn được dệt kim hoặc móc.
+
+2. Chương này không bao gồm:
+
+(a) Những mặt hàng thuộc nhóm 62.12;
+
+(b) Quần áo hoặc các sản phẩm may mặc đã qua sử dụng khác thuộc nhóm 63.09; hoặc
+
+(c) Dụng cụ chỉnh hình, đai thắt phẫu thuật, băng giữ hoặc loại tương tự (nhóm 90.21).
+
+3. Theo mục đích của các nhóm 61.03 và 61.04:
+
+(a) Khái niệm "bộcom -lê" có nghĩa là một bộ quần áo có hai hoặc ba chiếc, có lớp ngoài may bằng cùng một loại vải và bao gồm:
+
+- một áo vét hoặc jacket có lớp ngoài, trừ tay áo, gồm từ 4 mảnh trở lên, được thiết kế để che phần trên của cơ thể, có thể kèm theo một áo gilê có hai t hân trước may bằng cùng một loại vải như lớp ngoài của những chiếc khác trong cùng bộ và thân sau may bằng loại vải giống như vải lót của áo vét hoặc jacket; và
+
+- một bộ trang phụ c được thiết kế để che phần dưới của cơ thể và bao gồm một quần dài, quần ống chẽn hoặc quần soóc (trừ quần bơi), váy hoặc chân váy, không có yếm cũng như dây đeo.
+
+Tất cả các bộ phận cấu thành của một "bộcom-lê" phải may bằng cùng một loại vải, cùng màu sắc và thành phần nguyên liệu; chúng phải giống về kiểu dáng và kích cỡ tương ứ ng hoặc phù hợp với nhau. Tuy nhiên, các bộ phận này có thể có các dải viền (dải bằng vải khâu vào đường nối) bằng các loại vải khác. 
+
+Nếu một vài thành phần riêng biệt để che phần dưới của cơ thể được trình bày cùng nhau (ví dụ, hai quần dài hoặc quần dài kèm quần soóc, hoặc váy hoặc chân váy kèm quần dài), thì bộ phận cấu thành của phần dưới là một quần dài hoặc, đối với trường hợp bộcom -lê của phụ nữ hoặc trẻ em gái, là váy hoặc chân váy, các hàng may mặc khác được xem xét một cách riêng rẽ.
+
+Khái niệm "bộcom-lê" kể cả những bộ quần áo dưới đây, dù có hoặc không có đủ các điều kiện nêu trên:
+
+- bộ lễ phục ban ngày, gồm một áo jacket trơn (áo khoác dài) có v ạt sau tròn trễ xuống và một quần sọc;
+
+- bộ lễ phụ c bu ổi tối (áo đuôi tôm) thường bằng vải màu đ en, áo jacket tương đối ngắn ở phía trước, không cài khuy, v ạt áo hẹp được cắt đến ngang hông và trễ xuống ở phía sau;
+
+- bộ jacket d ạ tiệc, trong đó có một jacket giống kiểu jacket thông thường (mặc dù loại áo này có thể để lộ mặt trước áo sơ mi nhiều hơn), nhưng có ve áo làm bằng lụ a bóng tơ tằm hoặc giả tơ tằm.
+
+(b) Khái niệm "bộ quần áo đồng bộ" có nghĩa là bộ quần áo (trừ bộcom-lê và quần áo thuộc nhóm 61.07, 61.08 hoặc 61.09), gồm một số chiếc được may sẵn bằng cùng một loại vải, được xếp bộ để bán lẻ, và bao gồm:
+
+- một áo được thiết kế để che phần trên của cơ thể, trừ áo chui đầu là chiếc áo thứ hai mặc trong của bộ áo kép, và một áo gilê cũng tạo thành một chiếc áo thứ hai, và
+
+- một hoặc hai loại trang phục khác nhau, được thiết kế để che phần dưới của cơ thể và gồm có quần dài, quần yếm có dây đeo, quần ống chẽn, quần soóc (trừ đồ bơi), váy hoặc chân váy. 
+
+Tất cả các bộ phận của một bộ quần áo đồng bộ phải được may bằng cùng một loại vải, cùng kiểu cách, màu sắc và thành phần nguyên liệu; chúng phải có kích cỡ tương ứng hoặc phù hợp với nhau. Khái niệm "bộ quần áo đồng bộ" không bao gồm bộ quần áo thể thao hoặc bộ quần áo trượt tuyết, thuộc nhóm 61.12.
+
+4. Các nhóm 61.05 và 61.06 không bao gồm các loại áo có túi ở phía dưới thắt lưng, có dây thắt lưng kẻ gân nổi hoặc có dây, đai khác thắt ở gấu áo, hoặc loại áo có bình quân dưới 10 mũi khâu/1 cm dài theo mỗi chiều tính trên một đơn vị diện tích ít nhất là 10 cm x 10 cm. Nhóm 61.05 không bao gồm áo không tay.
+
+5. Nhóm 61.09 không bao gồm áo có dây rút, dây thắt lưng kẻ gân nổi hoặc dây đai khác thắt ở gấu.
+
+6. Theo mục đích của nhóm 61.11:
+
+Khái niệm "quần áo và hàng may mặc phụ trợ dùng cho trẻ em" chỉ các sản phẩm dùng cho trẻ có chiều cao không quá 86 cm;
+
+(b) Những mặt hàng mà xét sơ bộcó thể vừ a xếp vào nhóm 61.11, vừa xếp được vào các nhóm khác của Chương này phải được xếp vào nhóm 61.11.
+
+7. Theo mục đích của nhóm 61.12, "bộ quần áo trượt tuyết" có nghĩa là quần, áo hoặc bộ quần áo mà, theo hình thức và chất vải, chúng được sử dụng chủ yếu để mặc cho trượt tuyết (việt dã hoặc leo núi). Gồm có:
+
+(a) một "bộ đồ trượt tuyết liền quần", là một bộ đồ liền được thiết kế để che phần trên và dưới của cơ thể; bộ đồ trượt tuyết liền quần có thể có túi hoặc dây đai chân ngoài tay áo và cổ áo; hoặc
+
+(b) một "bộ đồ trượt tuyết đồng bộ", là bộ quần áo gồm hai hoặc ba chiếc, được xếp bộ để bán lẻ và bao gồm:
+
+- một áo như kiểu áo khoác có mũ trùm, áo chắn gió, áo jacket chắn gió hoặc loại tương tự, được cài bằng khoá rút (khoá kéo), có thể kèm thêm một áo gilê, và 
+
+- một quần có cạp cao hơn hoặc không cao quá thắt lưng, một quần ống chẽn hoặc một quần yếm và quần có dây đeo.
+
+"Bộ quần áo đồng bộ trượt tuyết" có thể cũng bao gồm một áo liền quần tương tự như loại áo đã nêu ở mục (a) trên và một kiểu áo jacket có lót đệm, không có ống tay mặc ở ngoài bộ áo liền quần.
+
+Tất cả các bộ phận của một "bộ quần áo đồng bộ trượt tuyết" phải được may bằng cùng loại vải, kiểu dáng và thành phần nguyên liệu, đồng màu hoặc khác màu; chúng phải có kích cỡ tương ứng hoặc phù hợp với nhau.
+
+8. Loại quần áo mà, thoạt nhìn, có thể vừa xếp được vào nhóm 61.13 và vừa xếp được vào các nhóm khác của Chương này, trừ nhóm 61.11, thì được xếp vào nhóm 61.13.
+
+9. Quần áo thuộc Chương này được thiết kế để cài thân trước từ trái qua phải được coi là quần áo nam giới hoặc trẻ em trai, và quần áo được thiết kế để cài thân trước từ phải qua trái được coi là quần áo phụ nữ hoặc trẻ em gái. Quy định này không áp dụng cho những loại quần áo mà cách cắt may của chúng thể hiện rõ ràng là dùng cho nam hoặc nữ.
+
+Quần áo không thể nhận biết được là quần áo nam hoặc nữ thì được xếp vào nhóm quần áo phụ nữ hoặc trẻ em gái.
+
+10. Các mặt hàng của Chương này có thể được làm bằng sợi kim loại.
+
+Chương 62
+
+QUẦN ÁO VÀ CÁC HÀNG MAY MẶC PHỤ TRỢ, KHÔNG DỆT KIM HOẶC MÓC
+
+Chú giải.
+
+1. Chương này chỉ áp dụng đối với những mặt hàng may sẵn bằng vải dệt bất kỳ trừ mền xơ, không bao gồm các sản phẩm dệt kim hoặc móc (trừ các mặt hàng thuộc nhóm 62.12).
+
+2. Chương này không bao gồm:
+
+(a) Quần áo hoặc hàng may mặc đã qua sử dụng khác thuộc nhóm 63.09; hoặc
+
+(b) Dụng cụ chỉnh hình, đai thắt phẫu thuật, băng giữ hoặc loại tương tự (nhóm 90.21).
+
+3. Theo mục đích của các nhóm 62.03 và 62.04:
+
+(a) Khái niệm "bộcom -lê" có nghĩa là một bộ quần áo có hai hoặc ba chiếc, có lớp ngoài may bằng cùng một loại vải và bao gồm:
+
+- một áo vét hoặc jacket có lớp ngoài, trừ tay áo, gồm từ 4 mảnh trở lên, được thiết kế để che phần trên của cơ thể, có thể kèm theo một áo gilê có thân trước may bằng cùng một loại vải như mặt ngoài của những chiếc khác trong cùng bộ và thân sau may bằng loại vải giống như vải lót của áo vét hoặc jacket; và 
+
+- một bộ trang phụ c được thiết kế để che phần dưới của cơ thể và bao gồm quần dài, quần ống chẽn hoặc quần sooc (trừ quần bơi), một váy hoặc một chân váy, không có yếm cũng như dây đeo.
+
+Tất cả các bộ phận cấu thành của một "bộcom-lê" phải may bằng cùng một loại vải, cùng màu sắc và thành phần nguyên liệu; chúng phải giống nhau về kiểu dáng và kích cỡ tương ứng hoặc phù hợp với nhau. Tuy nhiên, các bộ phận này có thể có các dải viền (dải bằng vải khâu vào đường nối) bằng một loại vải khác.
+
+Nếu một vài thành phần riêng biệt để che phần dưới của cơ thể được trình bày cùng nhau (ví dụ, hai quần dài hoặc quần dài kèm quần soóc, hoặc váy hoặc chân váy kèm quần dài), thì bộ phận cấu thành của phần dưới là một quần dài hoặc, đối với trường hợp bộcom -lê của phụ nữ hoặc trẻ em gái, thì phải là váy hoặc chân váy, các hàng may mặc khác được xem xét một cách riêng rẽ.
+
+Khái niệm "bộcom-lê" kể cả những bộ quần áo dưới đây, dù có hoặc không đáp ứng đủ các điều kiện nêu trên:
+
+- bộ lễ phục ban ngày, gồm một áo jacket trơn (áo khoác dài) có vạt sau tròn trễ xuống và một quần sọc;
+
+- bộ lễ phục buổi tối (áo đuôi tôm), thường bằng vải màu đen, áo jacket tương đối ngắn ở phía trước, không cài khuy, v ạt áo hẹp được cắt đến ngang hông và trễ xuống ở phía sau;
+
+- bộ jacket d ạ tiệc, trong đó một jacket giống kiểu jacket thông thường (mặc dù có thể để lộ mặt trước của áo sơ mi nhiều hơn), nhưng có ve áo làm bằng lụa bóng tơ tằm hoặc giả tơ tằm.
+
+(b) Thuật ngữ "bộ quần áo đồng bộ " có nghĩa là bộ quần áo (trừ bộcom -lê và quần áo thuộc nhóm 62.07 hoặc 62.08) gồm một số chiếc được may sẵn bằng cùng một loại vải, được xếp bộ để bán lẻ, và bao gồm:
+
+- một áo được thiết kế để che phần trên của cơ thể, trừ áo gilê cũng có thể tạo thành chiếc áo thứ hai, và
+
+- một hoặc hai loại trang phục khác nhau, được thiết kế để che phần dưới của cơ thể và gồm quần dài, quần yếm có dây đeo, quần ống chẽn, quần soóc (trừ đồ bơi), váy hoặc chân váy.
+
+Tất cả các bộ phận của một bộ quần áo đồng bộ phải có cùng một loại vải, cùng kiểu dáng, màu sắc và thành phần nguyên liệu; chúng phải có kích cỡ tương ứng hoặc phù hợp với nhau. Khái niệm “bộ quần áo đồng bộ” không áp dụng cho bộ đồ thể thao hoặc bộ đồ trượt tuyết, thuộc nhóm 62.11.
+
+4. Theo mục đích của nhóm 62.09:
+
+(a) Khái niệm "quần áo và hàng phụ trợ may mặc dùng cho trẻ em" chỉ các sản phẩm dùng cho trẻ em có chiều cao không quá 86 cm;
+
+(b) Những hàng hoá mà, thoạt nhìn, có thể v ừa xếp được vào nhóm 62.09 và vừa có thể xếp được vào các nhóm khác của Chương này phải được xếp vào nhóm 62.09.
+
+5. Các mặt hàng mà, thoạt nhìn, có thể vừa xếp được vào nhóm 62.10 và vừa có thể xếp vào các nhóm khác của Chương này, trừ nhóm 62.09, phải được xếp vào nhóm 62.10.
+
+6. Theo mục đích của nhóm 62.11, "bộ quần áo trượt tuyết" có nghĩa là quần, áo hoặc bộ quần áo, mà xét theo hình t hức và chất vải, chúng được sử dụng chủ yếu để mặc cho trượt tuyết (việt dã hoặc leo núi). Gồm có:
+
+(a) một "bộ đồ trượt tuyết liền quần" là một bộ đồ liền được thiết kế để che các phần trên và dưới của cơ thể; bộ đồ trượt tuyết liền quần có thể có túi hoặc dây đai chân ngoài tay áo và một cổ áo; hoặc
+
+(b) một "bộ quần áo đồng bộ trượt tuyết", là bộ quần áo gồm hai hoặc ba chiếc, được xếp bộ để bán lẻ và bao gồm:
+
+- một áo như kiểu áo khoác có mũ trùm, áo khoác chắn gió, áo jacket ch ắn gió hoặc loại tương tự, được cài bằng khoá rút (khoá kéo), có thể kèm thêm một áo gilê, và 
+
+- một quần có cạp cao hơn hoặc không cao quá thắt lưng, một quần ống chẽn hoặc một quần yếm có dây đeo.
+
+"Bộ quần áo đồng bộ trượt t uy ết" cũng có thể gồm một bộ quần áo liền quần giống như bộ quần áo đã nêu ở mục (a) ở trên và một áo jacket có lót đ ệm, không có ống tay mặc ở ngoài bộ áo liền quần đó.
+
+Tất cả các bộ phận của một "bộ quần áo đồng bộ trượt tuyết" phải được may bằng cùng một loại vải, cùng kiểu dáng và thành phần nguyên liệu, đồng màu hoặc khác màu; chúng cũng phải có kích cỡ tương ứng hoặc phù hợp với nhau.
+
+7. Khăn choàng và các mặt hàng thuộc dạng khăn quàng, vuông hoặc gần như vuông, không có cạnh nào trên 60 cm, phải được phân loại như khăn tay (nhóm 62.13).
+
+Khăn tay có cạnh trên 60 cm phải được xếp vào nhóm 62.14.
+
+8. Quần áo của Chương này được thiết kế để cài thân trước từ trái qua phải sẽ được coi là cho nam giới hoặc trẻ em trai, và áo được thiết kế để cài thân trước từ phải qua trái được coi là quần áo dùng cho phụ nữ hoặc trẻ em gái. Quy định này không áp dụng cho những quần áo mà cách cắt may của chúng thể hiện rõ ràng là dùng cho nam hoặc nữ .
+
+Quần áo mà không thể phân biệt được là dùng cho nam hoặc nữ thì được xếp vào nhóm dùng cho phụ nữ hoặc trẻ em gái.
+
+9. Các mặt hàng của Chương này có thể được làm bằng sợi kim loại.
+
+Chương 63
+
+CÁC MẶT HÀNG DỆT ĐÃ HOÀN THIỆN KHÁC; BỘ VẢI; QUẦN ÁO DỆT VÀ CÁC LOẠI HÀNG DỆT ĐÃ QUA SỬ DỤNG KHÁC; VẢI VỤN
+
+Chú giải.
+
+1. Phân Chương I chỉ áp dụng đối với các sản phẩm dệt đã hoàn thiện, được làm từ bất cứ loại vải nào.
+
+2. Phân Chương I không bao gồm:
+
+(a) Hàng hóa thuộc các Chương từ 56 đến 62; hoặc
+
+(b) Quần áo cũ hoặc các mặt hàng cũ khác thuộc nhóm 63.09.
+
+3. Nhóm 63.09 chỉ bao gồm những mặt hàng dưới đây:
+
+(a) Các mặt hàng làm bằng vật liệu dệt:
+
+(i) Quần áo và các phụ kiện, và các chi tiết rời của chúng;
+
+(ii) Chăn và chăn du lịch;
+
+(iii) Vỏ ga, gối, đệm trải giường, khăn trải bàn, khăn vệ sinh và khăn nhà bếp;
+
+(iv) Các mặt hàng dùng cho nội thất, trừ thảm thuộc nhóm các nhóm từ 57.01 đến 57.05 và các thảm thêu trang trí thuộc nhóm 58.05;
+
+(b) Giày dép, mũ và các vật đội đầu khác làm bằng vật liệu bất kỳ trừ amiăng.
+
+Để được xếp vào nhóm này, các mặt hàng đã nêu ở trên phải thoả mãn cả hai điều kiện sau đây:
+
+(i) chúng phải có ký hiệu là hàng còn mặc được; và
+
+(ii) chúng phải được thể hiện ở dạng đóng gói cỡ lớn hoặc kiện, bao hoặc các kiểu đóng gói tương tự.
+
+Phần XII
+
+GIÀY, DÉP, MŨ VÀ CÁC VẬT ĐỘI ĐẦU KHÁC, Ô, DÙ, BA TOONG, GẬY TAY CẦM CÓ THỂ CHUYỂN THÀNH GHẾ, ROI GẬY ĐIỀU KHIỂN, ROI ĐIỀU KHIỂN SÚC VẬT THỒ KÉO VÀ CÁC BỘ PHẬN CỦA CÁC LOẠI HÀNG TRÊN; LÔNG VŨ CHẾ BIẾN VÀ CÁC SẢN PHẨM LÀM TỪ LÔNG VŨ CHẾ BIẾN; HOA NHÂN TẠO; CÁC SẢN PHẨM LÀM TỪ TÓC NGƯỜI
+
+Chương 64
+
+GIÀY, DÉP, GHỆT VÀ CÁC SẢN PHẨM TƯƠNG TỰ; CÁC BỘ PHẬN CỦA CÁC SẢN PHẨM TRÊN
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Giày hoặc dép đi một lần bằng vật liệu mỏng (như: giấy, tấm plastic) không gắn đế. Các sản phẩm này được phân loại theo vật liệu làm ra chúng;
+
+b) Giày dép bằng vật liệu dệt, không có đế ngoài, gắn với mũi giày, bằng cách khâu hoặc cách dán khác (Phần XI);
+
+(c) Giày dép cũ thuộc nhóm 63.09;
+
+(d) Các sản phẩm bằng amiăng (nhóm 68.12);
+
+(e) Giày dép chỉnh hình hoặc các thiết bị chỉnh hình khác, hoặc các bộ phận của chúng (nhóm 90.21); hoặc
+
+(f) Giày dép đồ chơi hoặc giày ống có gắn lưỡi trượt băng hoặc trượt patanh; giày thể thao bảo vệ ống chân hoặc giày bảo hộ tương tự (Chương 95).
+
+2. Theo mục đích của nhóm 64.06, khái niệm “ các bộ phận” không bao gồm các móc gài, bộ phận bảo vệ, khoen, móc cài, khoá cài, vật trang trí, đai viền, đăng ten, búp cài hoặc các vật trang trí khác (được xếp trong các nhóm thích hợp) hoặc các loại khuy hoặc các hàng hoá khác thuộc nhóm 96.06.
+
+3. Theo mục đích của Chương này:
+
+a) Khái niệm “cao su” và “plastic” kể cả vải dệt thoi hoặc các sản phẩm dệt khác có lớp ngoài bằng cao su hoặc plastic có thể nhìn thấy được bằng mắt thường; theo mục đích của phần này, không tính đến sự thay đổi về màu sắc; và
+
+(b) Khái niệm “da thuộc” liên quan đến các mặt hàng thuộc các nhóm 41.07 và từ 41.12 đến 41.14.
+
+4. Theo Chú giải 3 của Chương này:
+
+a) Vật liệu làm mũ giày được xếp theo loại vật liệu cấu thành có diện tích mặt ngoài lớn nhất, không tính đến các phụ kiện hoặc đồ phụ trợ như những mảng ở mắt cá chân, mép viền, vật trang trí, khoá cài, mác nhãn, dây giày hoặc các vật gắn lắp tương tự;
+
+(b) Vật liệu cấu thành của đế ngoài được tính là vật liệu có bề mặt rộng nhất trong việc tiếp xúc với đất, không tính đến phụ tùng hoặc các vật phụ trợ như đinh đóng đế giày, đinh, que, các vật bảo hiểm hoặc các vật gắn lắp tương tự.
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của các phân nhóm 6402.12, 6402.19, 6403.12, 6403.19 và 6404.11, khái niệm “giày dép thể thao” chỉ áp dụng với:
+
+(a) Giày dép được thiết kế cho hoạt động thể thao và đã có, hoặc chuẩn bị sẵn để gắn, đóng đinh, bịt đầu, ghim kẹp, chốt hoặc tương tự;
+
+(b) Giày ống trượt băng, giày ống trượt tuyết và trượt tuyết việt dã, giày ống gắn ván trượt, giày ống đấu vật, giày ống đấu quyền Anh và giày đua xe đạp.
+
+Chương 65
+
+MŨ VÀ CÁC VẬT ĐỘI ĐẦU KHÁC VÀ CÁC BỘ PHẬN CỦA CHÚNG
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Mũ và các vật đội đầu khác, cũ thuộc nhóm 63.09;
+
+(b) Mũ và các vật đội đầu khác, bằng amiăng (nhóm 68.12); hoặc
+
+(c) Mũ búp bê, mũ đồ chơi khác, hoặc các mặt hàng dùng trong lễ hội hoá trang của Chương 95.
+
+2. Nhóm 65.02 không bao gồm khung mũ được làm bằng cách khâu, trừ các khung mũ được làm một cách đơn giản bằng cách khâu các dải theo hình xoáy ốc.
+
+Chương 66
+
+Ô, DÙ CHE, BA TOONG, GẬY TAY CẦM CÓ THỂ CHUYỂN THÀNH GHẾ, ROI, GẬY ĐIỀU KHIỂN, ROI ĐIỀU KHIỂN SÚC VẬT THỒ KÉO VÀ CÁC BỘ PHẬN CỦA CÁC SẢN PHẨM TRÊN
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Gậy chống dùng để đo hoặc loại tương tự (nhóm 90.17);
+
+(b) Báng súng, chuôi kiếm, gậy chống chịu lực hoặc loại tương tự (Chương 93); hoặc
+
+(c) Hàng hoá thuộc Chương 95 (ví dụ, ô, dù che, loại dùng làm đồ chơi).
+
+2. Nhóm 66.03 không bao gồm các bộ phận, đồ trang trí hoặc đồ phụ trợ bằng vật liệu dệt, hoặc bao bì, tuarua, dây da, hộp đựng ô hoặc các loại tương tự, bằng vật liệu bất kỳ . Những hàng hoá này đi kèm, nhưng không gắn vào, các sản phẩm của nhóm 66.01 hoặc 66.02 được phân loại riêng và không được xem như là bộ phận tạo thành của các sản phẩm đó.
+
+Chương 67
+
+LÔNG VŨ VÀ LÔNG TƠ CHẾ BIẾN, CÁC SẢN PHẨM BẰNG LÔNG VŨ HOẶC LÔNG TƠ; HOA NHÂN TẠO; CÁC SẢN PHẨM LÀM TỪ TÓC NGƯỜI
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Vải lọc loại làm bằng tóc (nhóm 59.11);
+
+(b) Các motif trang trí bằng ren, đồ thêu hoặc vải d ệt khác (Phần XI);
+
+(c) Giày, dép (Chương 64);
+
+(d) Mũ và các vật đội đầu khác hoặc lưới bao tóc (Chương 65);
+
+(e) Đồ chơi, dụng cụ thể thao hoặc các mặt hàng dùng trong lễ hội hoá trang (Chương 95); hoặc
+
+(f) Chổi phất trần, nùi bông thoa phấn bằng lông vũ hoặc mạng lọc bằng lông (Chương 96).
+
+2. Nhóm 67.01 không bao gồm:
+
+(a) Các sản phẩm mà trong đó lông vũ hoặc lông tơ chỉ dùng làm đệm, lót, nhồi (ví dụ, đệm giường thuộc nhóm 94.04);
+
+(b) Các sản phẩm may mặc hoặc đồ phụ trợ của quần áo mà trong đó lông vũ hoặc lông tơ chỉ dùng như vật trang trí hoặc lót đệm; hoặc
+
+(c) Hoa hoặc cành lá nhân tạo hoặc các phần của chúng hoặc các sản phẩm làm sẵn thuộc nhóm 67.02.
+
+3. Nhóm 67.02 không bao gồm:
+
+(a) Các sản phẩm bằng thuỷ tinh (Chương 70); hoặc
+
+(b) Hoa, cành, lá, quả nhân tạo bằng gốm, đá, kim loại, gỗ hoặc vật liệu khác, được làm trên một tấm bằng cách đúc, luyện, khắc, ép hoặc cách khác, hoặc gồm các bộ phận được lắp ráp lại với nhau trừ việc ghép, gắn bằng keo, lắp với một vật khác hoặc các phương pháp tương tự.
+
+Phần XIII
+
+SẢN PHẨM BẰNG ĐÁ, THẠCH CAO, XI MĂ NG, AMIĂNG, MICA HOẶC CÁC VẬT LIỆU TƯƠNG TỰ; ĐỒ GỐM; THUỶ TINH VÀ CÁC SẢN PHẨM BẰNG THUỶ TINH
+
+Chương 68
+
+SẢN PHẨM LÀM BẰNG ĐÁ, THẠCH CAO, XI MĂNG, AMIĂNG, MICA HOẶC CÁC VẬT LIỆU TƯƠNG TỰ
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Hàng hoá thuộc Chương 25;
+
+(b) Giấy và bìa đã được tráng, ngâm tẩm hoặc phủ thuộc nhóm 48.10 hoặc 48.11 (ví dụ, giấy và bìa đã được tráng bột mica hoặc than chì, bitum hoặc giấy và bìa được thấm, tẩm asphalt);
+
+(c) Vải dệt đã được tráng, ngâm tẩm hoặc phủ thuộc Chương 56 hoặc 59 (ví dụ, vải được tráng hoặc phủ bột mica, bitum hoặc vải được thấm, tẩm asphalt);
+
+(d) Các sản phẩm của Chương 71;
+
+(e) Dụng cụ hoặc các bộ phận của dụng cụ, thuộc Chương 82;
+
+(f) Đá in litô thuộc nhóm 84.42;
+
+(g) Vật liệu cách điện (nhóm 85.46) hoặc các khớp gioăng làm bằng vật liệu cách điện thuộc nhóm 85.47;
+
+(h) Đầu mũi khoan, mài răng (nhóm 90.18);
+
+(ij) Các sản phẩm thuộc Chương 91 (ví dụ, đồng hồ và vỏ đồng hồ);
+
+(k) Các sản phẩm thuộc Chương 94 (ví dụ, đồ nội thất (giường, tủ, bàn ghế...), đèn và bộ đèn, nhà lắp ghép);
+
+(l) Các sản phẩm của Chương 95 (ví dụ, đồ chơi, thiết bị trò chơi hoặc dụng cụ thể thao);
+
+(m) Các sản phẩm của nhóm 96.02, nếu làm bằng các vật liệu đã được ghi trong Chú giải 2(b) của Chương 96, hoặc của nhóm 96.06 (ví dụ, khuy), nhóm 96.09 (ví dụ, bút chì bằng đá phiến) hoặc nhóm 96.10 (ví dụ, bảng đá phiến dùng để vẽ); hoặc
+
+(n) Các sản phẩm thuộc Chương 97 (ví dụ, các tác phẩm nghệ thuật).
+
+2. Trong nhóm 68.02, khái niệm "đá xây dựng hoặc đá làm tượng đài đã được gia công" được áp dụng không chỉ đối với nhiều loại đá đã được nêu ra trong nhóm 25.15 hoặc 25.16 mà còn đối với tất cả các loại đá thiên nhiên khác (ví dụ, đá thạch anh, đá lửa, khoáng đolomit và steatit) đã được gia công tương tự; tuy nhiên, không áp dụng đối với đá phiến.
+
+Chương 69
+
+ĐỒ GỐM, SỨ
+
+Chú giải.
+
+1. Chương này chỉ áp dụng đối với những sản phẩm gốm, sứ đã được nung sau khi tạo hình. Các nhóm từ 69.04 đến 69.14 chỉ áp dụng đối với những sản phẩm như vậy trừ những sản phẩm được phân loại trong các nhóm từ 69.01 đến 69.03.
+
+2. Chương này không bao gồm:
+
+(a) Các sản phẩm thuộc nhóm 28.44;
+
+(b) Các sản phẩm thuộc nhóm 68.04;
+
+(c) Các sản phẩm thuộc Chương 71 (ví dụ, đồ trang sức làm bằng chất liệu khác);
+
+(d) Gốm kim loại thuộc nhóm 81.13;
+
+(e) Các sản phẩm thuộc Chương 82; 
+
+(f) Vật cách điện (nhóm 85.46) hoặc các khớp gioăng làm bằng vật liệu cách điện thuộc nhóm 85.47;
+
+(g) Răng giả (nhóm 90.21);
+
+(h) Các sản phẩm thuộc Chương 91 (ví dụ, đồng hồ và vỏ đồng hồ);
+
+(ij) Các sản phẩm thuộc Chương 94 (ví dụ, đồ nội thất (giường, tủ, bàn ghế...), đèn và bộ đèn, nhà lắp ghép);
+
+(k) Các sản phẩm của Chương 95 (ví dụ, đồ chơi, thiết bị trò chơi và dụng cụ thể thao);
+
+(l) Các sản phẩm thuộc nhóm 96.06 (ví dụ, khuy) hoặc thuộc nhóm 96.14 (ví dụ, tẩu hút thuốc); hoặc
+
+(m) Các sản phẩm thuộc Chương 97 (ví dụ, các tác phẩm nghệ thuật).
+
+Chương 70
+
+THUỶ TINH VÀ CÁC SẢN PHẨM BẰNG THUỶ TINH
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Hàng hoá thuộc nhóm 32.07 (ví dụ, các chất men nước và men sứ, nguyên liệu để nấu thuỷ tinh, thuỷ tinh khác ở dạng bột, hạt hoặc vẩy);
+
+(b) Các sản phẩm thuộc Chương 71 (ví dụ, đồ trang sức làm bằng chất liệu khác);
+
+(c) Cáp sợi quang thuộc nhóm 85.44, vật cách điện (nhóm 85.46) hoặc các khớp gioăng bằng vật liệu cách điện thuộc nhóm 85.47;
+
+(d) Sợi quang học, các bộ phận quang học đã được gia công quang học, ống tiêm dưới da, mắt giả, nhiệt kế, dụng cụ đo khí áp, máy đo tỷ trọng chất lỏng hoặc các sản phẩm khác của Chương 90;
+
+(e) Đèn hoặc bộ đèn, các biển hộp được chiếu sáng, các biển đề tên được chiếu sáng hoặc các loại tương tự, có nguồn sáng cố định thường xuyên, hoặc các bộ phận của chúng thuộc nhóm 94.05;
+
+(f) Đồ chơi, thiết bị trò chơi, dụng cụ thể thao, các đồ trang trí cây thông Nôen hoặc các sản phẩm khác thuộc Chương 95 (trừ mắt thuỷ tinh không có bộ phận điều khiển, dùng cho búp bê hoặc cho các sản phẩm khác thuộc Chương 95); hoặc
+
+(g) Khuy, bình chân không, bình xịt dầu thơm hoặc các bình xịt tương tự hoặc các sản phẩm khác thuộc Chương 96.
+
+2. Theo mục đích của các nhóm 70.03, 70.04 và 70.05:
+
+(a) Thuỷ tinh không được coi là "đã gia công" bởi bất cứ một quá trình nào trước khi tôi luyện;
+
+(b) Việc cắt thành hình không ảnh hưởng đến phân loại thuỷ tinh dạng tấm, lá;
+
+(c) Khái niệm "lớp hấp thụ, lớp phản chiếu hoặc không phản chiếu" có nghĩa là lớp phủ cực mỏng bằng kim loại hoặc bằng hợp chất hoá học (ví dụ oxit kim loại) mà lớp đó có tác dụng hấp thụ, ví dụ, hấp thụ tia hồng ngoại hoặc để tăng tính phản chiếu của kính trong khi vẫn giữ được độ trong suốt hoặc mờ; hoặc không cho ánh sáng phản chiếu từ bề mặt của kính.
+
+3. Những sản phẩm được kể đến trong nhóm 70.06 vẫn được phân loại trong nhóm đó cho dù có hoặc không có đặc trưng của hàng hoá.
+
+4. Theo nhóm 70.19, khái niệm "len thuỷ tinh" có nghĩa là:
+
+(a) Len khoáng vật với hàm lượng đioxit silic (SiO2) không dưới 60% tính theo trọng lượng;
+
+(b) Len khoáng vật với hàm lượng đioxit silic (SiO2) dưới 60% tính theo trọng lượng nhưng với một hàm lượng oxit kiềm (K2O hoặc Na2O) trên 5% tính theo trọng lượng hoặc hàm lượng oxit boric (B2O3) trên 2% tính theo trọng lượng.
+
+Len khoáng vật không có những đặc diểm kỹ thuật ở trên được phân loại trong nhóm 68.06.
+
+5. Trong bảng Danh mục này, khái niệm "thuỷ tinh" kể cả thạch anh nấu chảy và đioxit silic nấu chảy khác.
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của các phân nhóm 7013.22, 7013.33, 7013.41 và 7013.91, khái niệm "pha lê chì" có nghĩa là chỉ loại thuỷ tinh có hàm lượng chì monoxit (PbO) tối thiểu là 24% theo trọng lượng.
+
+Phần XIV
+
+NGỌC TRAI TỰ NHIÊN HOẶC NUÔI CẤY, ĐÁ QUÝ HOẶC ĐÁ BÁN QUÝ, KIM LOẠI QUÝ, KIM LOẠI ĐƯỢ C DÁT PHỦ KIM LOẠI QUÝ, VÀ CÁC SẢN PHẨM CỦA CHÚNG; ĐỒ TRANG SỨC LÀM BẰNG CHẤT LIỆU KHÁC; TIỀN KIM LOẠI
+
+Chương 71
+
+NGỌC TRAI TỰ NHIÊN HOẶC NUÔI CẤY, ĐÁ QUÝ HOẶC ĐÁ BÁN QUÝ, KIM LOẠI QUÝ, KIM LOẠI ĐƯỢC DÁT PHỦ KIM LOẠI QUÝ, VÀ CÁC SẢN PHẨM CỦA CHÚNG; ĐỒ TRANG SỨC LÀM BẰNG CHẤT LIỆU KHÁC; TIỀN KIM LOẠI
+
+Chú giải.
+
+1. Theo Chú giải 1 (A) của Phần VI và loại trừ những sản phẩm được đưa ra ở dưới đây, thì tất cả các sản phẩm gồm toàn bộ hoặc từng phần bằng:
+
+(a) Ngọc trai tự nhiên hoặc nuôi cấy hoặc bằng đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo), hoặc
+
+(b) Kim loại quý hoặc kim loại dát phủ kim loại quý, được phân loại trong Chương này.
+
+2. (A) Nhóm 71.13, 71.14 và 71.15 không bao gồm các sản phẩm mà trong đó kim loại quý hoặc kim loại được dát phủ kim loại quý được biểu hiện chỉ như là thành phần phụ, chẳng hạn như các đồ đính kèm hoặc đồ trang trí phụ (ví dụ, chữ lồng, đai và viền), và mục (b) của Chú giải trên không áp dụng cho các sản phẩm này.
+
+(B) Nhóm 71.16 không bao gồm các sản phẩm có chứa kim loại quý hoặc kim loại dát phủ kim loại quý (trừ khi chúng được coi như là thành phần phụ).
+
+3. Chương này không bao gồm:
+
+(a) Hỗn hợp của kim loại quý, hoặc kim loại quý dạng keo (nhóm 28.43);
+
+(b) Vật liệu khâu vô trùng trong phẫu thuật, các chất hàn răng hoặc các hàng hoá khác thuộc Chương 30;
+
+(c) Các sản phẩm thuộc Chương 32 (ví dụ, các chất bóng);
+
+(d) Các chất xúc tác hỗ trợ (nhóm 38.15);
+
+(e) Các sản phẩm thuộc nhóm 42.02 hoặc 42.03 ghi trong Chú giải 3 (B) của Chương 42;
+
+(f) Các sản phẩm thuộc nhóm 43.03 hoặc 43.04;
+
+(g) Hàng hoá thuộc Phần XI (nguyên liệu dệt và các sản phẩm dệt);
+
+(h) Giày dép, mũ và các vật đội đầu khác hoặc các sản phẩm khác thuộc Chương 64 hoặc 65;
+
+(ij) Ô dù, batoong, gậy chống hoặc các sản phẩm khác thuộc Chương 66;
+
+(k) Những sản phẩm dùng để mài mòn thuộc nhóm 68.04 hoặc 68.05 hoặc Chương 82, có chứa bụi hoặc bột đá quý hoặc đá bán quý (tự nhiên hoặc tổng hợp); các sản phẩm thuộc Chương 82 có bộ phận làm việc bằng đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo); máy móc, các thiết bị cơ khí hoặc hàng điện tử, hoặc các bộ phận của chúng, thuộc Phần XVI. Tuy nhiên, các sản phẩm và các bộ phận của chúng, toàn bộ bằng đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo) vẫn được phân loại trong Chương này, trừ đá saphia và kim cương đã được gia công nhưng chưa được gắn dùng cho đầu kim máy hát (nhóm 85.22);
+
+(l) Các sản phẩm thuộc Chương 90, 91 hoặc 92 (dụng cụ khoa học, đồng hồ và đồng hồ đeo tay, nhạc cụ);
+
+(m) Vũ khí hoặc các bộ phận của chúng (thuộc Chương 93);
+
+(n) Các sản phẩm ghi trong Chú giải 2 của Chương 95;
+
+(o) Các sản phẩm được phân loại trong Chương 96 theo Chú giải 4 của Chương đó; hoặc
+
+(p) Các tác phẩm điêu khắc hoặc tượng tạc nguyên bản (nhóm 97.03), đồ sưu tập (nhóm 97.05) hoặc đồ cổ trên 100 năm tuổi (nhóm 97.06), trừ ngọc trai tự nhiên hoặc nuôi cấy hoặc đá quý hoặc đá bán quý.
+
+4. (A) Khái niệm "kim loại quý" nghĩa là bạc, vàng và bạch kim.
+
+(B) Khái niệm "bạch kim" nghĩa là platin, iridi, osmi, palladi, rodi và rutheni.
+
+(C) Khái niệm "đá quý hoặc đá bán quý" không bao gồm b ất cứ một loại nào đã được ghi trong Chú giải 2(b) của Chương 96.
+
+5. Theo mục đích của Chương này, hợp kim bất kỳ (kể cả hỗn hợp thiêu kết và hợp chất liên kết kim loại) có chứa kim loại quý được xem như là một hợp kim của kim loại quý nếu kim loại quý đó cấu thành bằng 2 % tính theo trọng lượng của hợp kim. Các hợp kim của kim loại quý được phân loại theo các quy tắc sau:
+
+(a) Một hợp kim có chứa 2 % trở lên, tính theo trọng lượng, là bạch kim thì được coi là một hợp kim của bạch kim;
+
+(b) Một hợp kim có chứa 2 % trở lên, tính theo trọng lượng, là vàng, nhưng không có bạch kim, hoặc có dưới 2 % tính theo trọng lượng, là bạch kim, thì được coi là hợp kim vàng;
+
+(c) Các hợp kim khác chứa 2 % trở lên, tính theo trọng lượng, là bạc thì được coi là hợp kim bạc.
+
+6. Trong Danh mục này, trừ khi có yêu cầu khác, khi đề cập đến một kim loại quý hoặc một kim loại quý đặc biệt cần đề cập đến cả các hợp kim đã được coi như hợp kim của kim loại quý hoặc của kim loại quý đặc biệt theo quy định đã nêu trong Chú giải 5 trên đây, nhưng không áp dụng với kim loại được dát phủ kim loại quý hoặc kim loại cơ bản hoặc phi kim loại dát phủ kim loại quý.
+
+7. Trong toàn bộ Danh mục này khái niệm "kim loại được dát phủ kim loại quý" có nghĩa là vật liệu có nền là kim loại mà trên một mặt hoặc nhiều mặt của kim loại đó được phủ kim loại quý bằng cách hàn thiếc, hàn hơi, hàn điện, cán nóng hoặc các phương pháp bọc phủ cơ khí tương tự. Trừ khi có yêu cầu khác, thuật ngữ này cũng kể cả kim loại cơ bản được khảm dát kim loại quý.
+
+8. Theo Chú giải 1(A) Phần VI, các hàng hoá giống như mô tả của nhóm 71.12 được phân loại vào nhóm đó và không được xếp vào nhóm nào khác của Danh mục.
+
+9. Theo mục đích của nhóm 71.13, khái niệm " đồ trang sức" có nghĩa là: 
+
+(a) Các đồ vật nhỏ để trang sức cá nhân (được nạm dát ngọc hoặc không) (ví dụ, nhẫn, vòng đeo tay, dây chuyền, trâm cài, hoa tai, dây đồng hồ, dây đeo đồng hồ bỏ túi, mặt dây chuyền, ghim cài cà vạt, khuy cài cổ tay áo, khuy cúc khác, huy chương và phù hiệu tôn giáo hoặc huy chương và phù hiệu khác); và
+
+(b) Các sản phẩm sử dụng cá nhân thuộc loại bỏ túi thông thường, loại để trong túi xách tay hoặc mang theo người (ví dụ, hộp đựng thuốc lá điếu hoặc hộp đựng xì-gà, hộp đựng kẹo cao su hoặc hộp đựng thuốc viên, hộp phấn, ví tay có dây hoặc chuỗi tràng hạt).
+
+Các sản phẩm này có thể được kết hợp hoặc là một bộ, ví dụ, với ngọc trai tự nhiên hoặc ngọc trai nuôi cấy, đá quý hoặc đá bán quý, đá quý hoặc đá bán quý tổng hợp hoặc tái tạo, mai rùa, xà cừ, ngà voi, hổ phách, tự nhiên hoặc tái tạo, hạt huyền hoặc san hô.
+
+10. Theo mục đích của nhóm 71.14, khái niệm “mặt hàng vàng bạc” hoặc "đồ kỹ nghệ vàng bạc" kể cả các sản phẩm như các đồ vật trang trí, bộ đồ ăn, đồ vệ sinh, đồ dùng của người hút thuốc và các sản phẩm khác sử dụng trong gia đình, văn phòng hoặc tôn giáo.
+
+11. Theo mục đích của nhóm 71.17, khái niệm "đồ trang sức làm bằng chất liệu khác" có nghĩa là các sản phẩm trang sức như đã mô tả trong nội dung của mục (a) Chú giải 9 ở trên (nhưng không kể các loại khuy cài hoặc các sản phẩm khác thuộc nhóm 96.06, hoặc lược chải, trâm cài tóc hoặc các loại tương tự, hoặc ghim cài tóc, thuộc nhóm 96.15), không gắn ngọc trai tự nhiên hoặc nuôi cấy, đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo) cũng không gắn kim loại quý hoặc kim loại dát phủ kim loại quý (trừ trường hợp tráng mạ hoặc chỉ là thành phần phụ ).
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của các phân nhóm 7106.10, 7108.11, 7110.11, 7110.21, 7110.31 và 7110.41, khái niệm "bột" và "dạng bột" có nghĩa là các sản phẩm có 90% tính theo trọng lượng trở lên lọt qua rây (sàng) có đường kính mắt rây (sàng) 0,5 mm.
+
+2. Mặc dù đã quy định trong Chú giải 4 (B) của Chương này, nhưng theo các phân nhóm 7110.11 và 7110.19, khái niệm "bạch kim" không bao gồm iridi, osmi, palladi, rodi hoặc rutheni.
+
+3. Theo phân loại các hợp kim trong các phân nhóm của nhóm 71.10, mỗi hợp kim được phân loại theo kim loại, bạch kim, paladi, rodi, iridi, osmi hoặc rutheni có hàm lượng trội hơn so với mỗi kim loại khác.
+
+Phần XV
+
+KIM LOẠI CƠ BẢN VÀ CÁC SẢN PHẨM BẰNG KIM LOẠI CƠ BẢN
+
+Chú giải.
+
+1. Phần này không bao gồm:
+
+(a) Sơn, mực hoặc các sản phẩm khác đã được pha chế với chất cơ bản là vảy hoặc bột kim loại (các nhóm từ 32.07 đến 32.10, 32.12, 32.13 hoặc 32.15);
+
+(b) Hợp kim ferro-xeri hoặc các hợp kim tự cháy khác (nhóm 36.06);
+
+(c) Mũ và các vật đội đầu khác hoặc các bộ phận của chúng thuộc nhóm 65.06 hoặc 65.07;
+
+(d) Khung ô hoặc các sản phẩm khác thuộc nhóm 66.03;
+
+(e) Hàng hoá thuộc Chương 71 (ví dụ, hợp kim kim loại quý, kim loại cơ bản dát phủ kim loại quý, đồ trang sức làm bằng chất liệu khác);
+
+(f) Các sản phẩm t huộc Phần XVI (máy móc, các thiết bị cơ khí và đồ điện);
+
+(g) Đường ray xe lửa hoặc xe điện đã được lắp ráp (nhóm 86.08) hoặc các sản phẩm khác thuộc Phần XVII (xe, tầu và thuyền, phương tiện bay);
+
+(h) Dụng cụ hoặc thiết bị phụ tùng thuộc Phần XVIII, kể cả dây cót của đồng hồ cá nhân hoặc đồng hồ thời gian khác;
+
+(ij) Các viên chì nhỏ được chế tạo để sản xuất đạn dược (nhóm 93.06) hoặc các sản phẩm khác thuộc Phần XIX (vũ khí và đạn dược);
+
+(k) Các sản phẩm thuộc Chương 94 (ví dụ, đồ nội thất, lót đệm giư ờng, đèn và bộ đèn, biển hộp được chiếu sáng, nhà lắp ghép);
+
+(l) Các sản phẩm thuộc Chương 95 (ví dụ, đồ chơi, thiết bị trò chơi, dụng cụ thể thao;
+
+(m) Giần, sàng bằng tay, khuy, bút máy, quản bút chì, ngòi bút hoặc các sản phẩm khác thuộc Chương 96 (các mặt hàng khác); hoặc
+
+(n) Các sản phẩm thuộc Chương 97 (ví dụ, tác phẩm nghệ thuật).
+
+2. Trong Danh mục này, khái niệm “các bộ phận có công dụng chung” có nghĩa:
+
+(a) Các sản phẩm thuộc nhóm 73.07, 73.12, 73.15, 73.17 hoặc 73.18 và các sản phẩm tương tự bằng kim loại cơ bản khác;
+
+(b) Lò xo và lá lò xo, bằng kim loại cơ bản, trừ dây cót dùng cho đồng hồ cá nhân hoặc đồng hồ thời gian khác (nhóm 91.14); và
+
+(c) Sản phẩm thuộc các nhóm 83.01, 83.02, 83.08, 83.10 và khung và gương bằng kim loại cơ bản, thuộc nhóm 83.06.
+
+Từ Chương 73 đến Chương 76 và từ Chương 78 đến Chương 82 (nhưng trừ nhóm 73.15) các bộ phận của hàng hoá thuộc các chương này không bao gồm các bộ phận có công dụng chung như đã nêu ở trên.
+
+Theo nội dung trên và theo Chú giải 1 của Chương 83, các sản phẩm thuộc Chương 82 hoặc 83 được loại trừ khỏi các Chương từ Chương 72 đến Chương 76 và từ Chương 78 đến Chương 81.
+
+3. Trong Danh mục này, khái niệm “kim loại cơ bản” có nghĩa là: sắt và thép, đồng, niken, nhôm, chì, kẽm, thiếc, vonfram, molypđen, tantali, magie, coban, bismut, cađimi, titan, zircon, antimon, mangan, berili, crom, gemani, vanadi, gali, hafini, indi, niobi (columbi), rheni và tali.
+
+4. Trong Danh mục này, khái niệm “gốm kim loại” chỉ các sản phẩm có sự kết hợp dị thể của một thành phần kim loại và một thành phần gốm trong cấu trúc tế vi. Khái niệm “gốm kim loại” cũng kể cả cacbua kim loại thiêu kết (cacbua kim loại thiêu kết với một kim loại).
+
+5. Việc phân loại các hợp kim (trừ hợp kim fero và các hợp kim chủ như đã được xác định trong Chương 72 và 74):
+
+(a) Một hợp kim cấu thành từ các kim loại cơ bản được phân loại vào nhóm hợp kim của kim loại có hàm lượng trội hơn so với từng kim loại khác có trong hợp kim;
+
+(b) Một hợp kim mà thành phần gồm các kim loại cơ bản thuộc Phần này và các nguyên tố không thuộc Phần này thì hợp kim đó sẽ được coi như hợp kim của các kim loại thuộc phần này nếu tổng trọng lượng của các kim loại cơ bản đó bằng hoặc lớn hơn tổng trọng lượng của các thành phần khác có mặt trong hợp kim;
+
+(c) Trong Phần này khái niệm "hợp kim " kể cả hỗn hợp bột kim loại thiêu kết, hỗn hợp dị thể trộn kỹ thu được bằng cách nung chảy (trừ gốm kim loại), và hợp chất liên kết kim loại (thường gọi là hợp chất liên kim).
+
+6. Trừ khi có những yêu cầu khác, khi việc xem xét có liên quan đến bất cứ một kim loại cơ bản nào trong Danh mục này, cũng cần phải xem xét những hợp kim mà chúng được phân loại như những hợp kim của kim loại đó theo Chú giải 5 ở trên.
+
+7. Việc phân loại các sản phẩm hỗn hợp:
+
+Trừ khi có yêu cầu khác, các sản phẩm bằng kim loại cơ bản (kể cả các sản phẩm bằng nguyên vật liệu pha trộn được coi như sản phẩm bằng kim loại cơ bản theo các nguyên tắc giải thích) gồm hai hoặc nhiều kim loại cơ bản thì được coi như sản phẩm của kim loại cơ bản nào có hàm lượng trội hơn so với từng kim loại khác. Theo mục đích này:
+
+(a) Sắt và thép, hoặc các dạng khác của sắt hoặc thép, được coi như là một và là cùng một kim loại;
+
+(b) Một hợp kim được coi như chứa toàn bộ một loại kim loại khi mà hợp kim của kim loại đó được phân loại theo Chú giải 5; và
+
+(c) Gốm kim loại của nhóm 81.13 được coi như một loại kim loại cơ bản.
+
+8. Trong Phần này, các khái niệm sau đây có nghĩa:
+
+(a) Phế liệu và mảnh vụn
+
+Phế liệu và mảnh vụn kim loại từ quá trình sản xuất hoặc gia công kim loại bằng phương pháp cơ khí và các sản phẩm bằng kim loại chắc chắn không thể sử dụng được vì nguyên nhân bị gãy, cắt ra, bị mài mòn hoặc các nguyên nhân khác.
+
+(b) Bột
+
+Là sản phẩm có hàm lượng từ 90% trở lên tính theo trọng lượng lọt qua được rây (sàng) có đường kính mắt rây bằng 1 mm.
+
+Chương 72
+
+SẮT VÀ THÉP
+
+Chú giải.
+
+1. Trong Chương này và, trong các Chú giải (d), (e) và (f) của Danh mục, các khái niệm sau có nghĩa:
+
+(a) Gang thỏi
+
+Là loại hợp kim sắt-carbon không có tính rèn, có hàm lượng carbon trên 2% tính theo trọng lượng và có thể chứa một hoặc nhiều nguyên tố khác trong giới hạn dưới đây:
+
+- Crôm không quá 10%
+
+- Mangan không quá 6%
+
+- Phospho không quá 3%
+
+- Silic không quá 8%
+
+- Tổng các nguyên tố khác không quá 10%.
+
+(b) Gang kính (gang thỏi giàu mangan)
+
+Là loại hợp kim sắt-carbon chứa trên 6% nhưng không quá 30% mangan tính theo trọng lượng và các thành phần khác theo giới hạn đã nêu ở điểm (a) nêu trên.
+
+(c) Hợp kim fero
+
+Là các hợp kim có dạng thỏi, khối, cục hoặc dạng thô tương tự và các dạng thu được bằng phương pháp đúc liên tục, cũng như dạng hạt hoặc dạng bột, đã hoặc chưa nung kết, thường được sử dụng như một chất phụ gia cho quá trình sản xuất các hợp kim khác hoặc như chất khử ôxy, khử lưu huỳnh hoặc cho mục đích tương tự trong ngành luyện kim đen và thông thường hợp kim này không có tính rèn, có hàm lượng sắt từ 4% trở lên tính theo trọng lượng và một hoặc nhiều nguyên tố khác dưới đây:
+
+- Crôm trên 10%
+
+- Mangan trên 30%
+
+- Phospho trên 3%
+
+- Silic trên 8%
+
+- Tổng các nguyên tố khác trên 10%, trừ carbon, riêng hàm lượng của đồng tối đa là 10 %.
+
+(d) Thép
+
+Là các vật liệu dễ uốn có chứa sắt trừ các vật liệu thuộc nhóm 72.03 (không kể loại được sản xuất bằng phương pháp đúc) và có hàm lượng cacbon không quá 2% tính theo trọng lượng. Tuy nhiên, riêng thép crom có thể có hàm lượng cacbon cao hơn.
+
+(e) Thép không gỉ
+
+Là loại thép hợp kim có hàm lượng carbon không quá 1,2% tính theo trọng lượng và crôm từ 10,5% tính theo trọng lượng trở lên, có thể chứa hoặc không chứa các nguyên tố khác.
+
+(f) Thép hợp kim khác
+
+Là những loại thép có thành phần không tuân theo định nghĩa của "thép không gỉ" và chứa ít nhất một trong các nguyên tố với hàm lượng sau:
+
+- Nhôm từ 0,3% trở lên
+
+- Bo từ 0,0008% trở lên
+
+- Crôm từ 0,3% trở lên
+
+- Coban từ 0,3% trở lên
+
+- Đồng từ 0,4% trở lên
+
+- Chì từ 0,4% trở lên
+
+- Mangan từ 1,65% trở lên
+
+- Molybđen từ 0,08% trở lên
+
+- Nikel từ 0,3% trở lên
+
+- Niobi từ 0,06% trở lên
+
+- Silic từ 0,6% trở lên
+
+- Titan từ 0,05% trở lên
+
+- Vonfram từ 0,3% trở lên
+
+- Vanadi từ 0,1% trở lên
+
+- Zircon từ 0,05% trở lên
+
+- Các nguyên tố khác tính cho mỗi nguyên tố từ 0,1% trở lên (trừ lưu huỳnh, phospho, carbon và nitơ).
+
+(g) Các thỏi sắt hoặc thép từ phế liệu nấu lại
+
+Các sản phẩm đúc thô dạng thỏi không có đậu rót hoặc đậu ngót, có những khuyết tật bề mặt rõ ràng, thành phần hoá học của chúng không giống với gang thỏi, gang kính hoặc hợp kim fero.
+
+(h) Hạt
+
+Là những sản phẩm có dưới 90% tính theo trọng lượng lọt qua mắt sàng 1 mm và 90% trở lên tính theo trọng lượng lọt qua mắt sàng 5 mm.
+
+(ij) Bán thành phẩm
+
+Các sản phẩm đúc liên tục có mặt cắt đông đặc, đã hoặc chưa qua cán nóng thô; và
+
+Các sản phẩm khác có mặt cắt đông đặc, chưa được gia công quá mức cán nóng thô hoặc được tạo hình bằng phương pháp rèn, kể cả phôi để tạo các sản phẩm dạng góc, khuôn hoặc hình.
+
+Các sản phẩm này không ở dạng cuộn.
+
+(k) Các sản phẩm được cán phẳng
+
+Các sản phẩm cán có mặt cắt ngang đông đặc hình chữ nhật (trừ hình vuông), không thích hợp như định nghĩa tại mục (ij) nêu trên ở dạng sau:
+
+- Cuộn từ các lớp được chồng lên nhau liên tiếp, hoặc
+
+- Đoạn thẳng, nếu chiều dày của nó dưới 4,75 mm thì chiều rộng tối thiểu phải gấp 10 lần chiều dày hoặc nếu chiều dày từ 4,75 mm trở lên thì chiều rộng phải trên 150 mm và tối thiểu phải gấp 2 lần chiều dày.
+
+Các sản phẩm cán phẳng kể cả các sản phẩm đó với các hình nổi được tạo ra trực tiếp từ quá trình cán (ví dụ, rãnh, gân, kẻ carô, hình giọt nước, hình núm, hình thoi) và các sản phẩm được khoan, gấp nếp hoặc đánh bóng, với điều kiện là bằng cách đó chúng không mang đặc tính của các mặt hàng hoặc sản phẩm của các nhóm khác.
+
+Các sản phẩm cán phẳng có hình dạng khác hình chữ nhật hoặc hình vuông, với mọi kích thước, được phân loại như các sản phẩm có chiều rộng 600 mm trở lên, nếu chúng không mang đặc tính của các mặt hàng hoặc các sản phẩm thuộc nhóm khác.
+
+(l) Thanh và que, cán nóng, ở dạng cuộn cuốn không đều
+
+Các sản phẩm cán nóng dạng cuộn cuốn không đều, có mặt cắt ngang đông đặc hình tròn, hình dẻ quạt, bầu dục, chữ nhật (kể cả hình vuông), tam giác hoặc đa giác lồi (kể cả "hình tròn phẳng" và "hình chữ nhật biến dạng", có 2 cạnh đối diện là vòng cung lồi, 2 cạnh kia thẳng, chiều dài bằng nhau và song song). Các sản phẩm này có thể được khía răng cưa, gân, rãnh hoặc các dạng khác được tạo ra trong quá trình cán (thanh và que gia cố).
+
+(m) Thanh và que khác
+
+Các sản phẩm không phù hợp với các định nghĩa tại mục (ij), (k) hoặc (l) ở trên hoặc định nghĩa về dây, có mặt cắt ngang đông đặc đều nhau dọc theo chiều dài hình dạng mặt cắt là hình tròn, hình dẻ quạt, bầu dục, chữ nhật (kể cả hình vuông), tam giác hoặc đa giác lồi (kể cả "hình tròn phẳng" và "hình chữ nhật biến dạng", có 2 cạnh đối diện là vòng cung lồi, 2 cạnh kia thẳng, chiều dài bằng nhau và song song). Các sản phẩm này có thể:
+
+- Có khía răng cưa, rãnh, gân hoặc các dạng khác được tạo ra trong quá trình cán (thanh và que gia cố);
+
+- Được xoắn sau khi cán.
+
+(n) Góc, khuôn và hình 
+
+Các sản phẩm có mặt cắt ngang đông đặc đều nhau dọc chiều dài và không thích hợp với mọi định nghĩa về sản phẩm tại mục (ij), (k), (l) hoặc (m) ở trên hoặc định nghĩa về dây.
+
+Chương 72 không kể đến các sản phẩm của nhóm 73.01 hoặc 73.02.
+
+(o) Dây
+
+Các sản phẩm được tạo hình nguội, ở dạng cuộn, có mặt cắt ngang đông đặc đều nhau dọc chiều dài, khác với định nghĩa về sản phẩm được cán phẳng.
+
+(p) Thanh và que rỗng
+
+Thanh và que rỗng với mặt cắt ngang bất kỳ, thích hợp cho các mũi khoan, kích thước bên ngoài lớn nhất của mặt cắt trên 15 mm nhưng không quá 52 mm, và kích thước bên trong lớn nhất của mặt cắt không quá 1/2 kích thước bên ngoài lớn nhất. Thanh và que rỗng bằng sắt hoặc thép không đúng như định nghĩa này được phân loại vào nhóm 73.04.
+
+2. Kim loại đen được phủ bằng kim loại đen khác được phân loại như những sản phẩm từ kim loại đen có trọng lượng trội hơn.
+
+3. Các sản phẩm sắt hoặc thép thu được bằng phương pháp điện phân, bằng đúc áp lực hoặc thiêu kết được phân loại vào các nhóm của Chương này như các sản phẩm được cán nóng tương tự, theo hình dạng, thành phần và mô tả bề ngoài của chúng.
+
+Chú giải phân nhóm.
+
+1. Trong Chương này các khái niệm sau có nghĩa:
+
+(a) Gang thỏi hợp kim
+
+Gang thỏi chứa 1 hoặc nhiều nguyên tố có phần trăm tính theo trọng lượng như sau:
+
+- Crôm trên 0,2%
+
+- Đồng trên 0,3%
+
+- Niken trên 0,3%
+
+- Trên 0,1% của một trong các nguyên tố bất kỳ sau: nhôm, molypden, titan, vonfram, vanadi.
+
+(b) Thép không hợp kim dễ cắt gọt
+
+Thép không hợp kim chứa 1 hoặc nhiều nguyên tố sau có phần trăm tính theo trọng lượng như sau:
+
+- Lưu huỳnh từ 0,08% trở lên
+
+- Chì từ 0,1% trở lên
+
+- Selen trên 0,05%
+
+- Telu trên 0,01%
+
+- Bismut trên 0,05%
+
+(c) Thép silic kỹ thuật điện
+
+Thép hợp kim có hàm lượng silic tối thiểu là 0,6% nhưng không quá 6% và chứa hàm lượng carbon không quá 0,08% tính theo trọng lượng. Trong thành phần của chúng có thể chứa nhôm theo hàm lượng không quá 1% tính theo trọng lượng và chứa các nguyên tố khác theo một tỷ lệ hợp lý khiến cho chúng không mang đặc tính của thép hợp kim khác.
+
+(d) Thép gió
+
+Thép hợp kim chứa ít nhất 2 trong 3 nguyên tố molybden, vonfram và vanadi với hàm lượng tổng cộng từ 7% trở lên tính theo trọng lượng, carbon từ 0,6% trở lên tính theo trọng lượng và crôm từ 3% đến 6% tính theo trọng lượng; có hoặc không có các nguyên tố khác.
+
+(e) Thép silic-mangan
+
+Thép hợp kim chứa các nguyên tố sau theo hàm lượng:
+
+- Carbon không quá 0,7%,
+
+- Mangan từ 0,5% đến 1,9%, và
+
+- Silic từ 0,6% đến 2,3%, và các nguyên tố khác theo tỷ lệ hợp lý khiến cho thép này không mang đặc tính của thép hợp kim khác.
+
+2. Khi phân loại các hợp kim fero trong các phân nhóm của nhóm 72.02 cần lưu ý các nguyên tắc sau:
+
+Một hợp kim fero được coi như 2 nguyên tố và được phân loại vào phân nhóm thích hợp (nếu có) nếu chỉ 1 trong các nguyên tố của hợp kim vượt quá tỷ lệ phần trăm tối thiểu được nêu ở Chú giải 1 (c) của Chương này; tương tự, nó sẽ được coi như 3 hoặc 4 nguyên tố nếu 2 hoặc 3 nguyên tố của hợp kim vượt quá phần trăm tối thiểu trên.
+
+Để áp dụng nguyên tắc này hàm lượng "mỗi nguyên tố khác" không được nói rõ trong Chú giải 1 (c) của Chương này phải trên 10% tính theo trọng lượng.
+
+Chú giải mặt hàng.
+
+1. Mặt hàng “Tấm thép đen (tôn đen) để tráng thiếc” được phân loại vào phân nhóm 7209.18.10.00, là thép lá cán nguội, thường có độ dày từ ≥ 0.15 mm đến ≤ 0,5 mm. Có bề mặt bóng, độ phẳng cao, mép phẳng hơn thép cán nóng.
+
+Mặt hàng “Tấm thép đen (tôn đen) để tráng thiếc” đáp ứng theo một trong các tiêu chuẩn sau đây:
+
+- G3303 (Tiêu chuẩn công nghiệp Nhật bản – Japanese Industrial Standard – JIS);
+
+- A0625, A0650, A0657 (Hiệp hội kiểm tra nguyên liệu Mỹ – American Scociety for Testing and Materials- ASTM)
+
+- 11951 (Tổ chức tiêu chuẩn quốc tế - International Organization for Standardization – ISO)
+
+- 10203, 10205 (Tiêu chuẩn Anh - British Standard – European Norm – BS - EN).
+
+Cơ quan Hải quan yêu cầu người khai hải quan xuất trình các tài liệu như giấy chứng nhận giám định (Inspection Certificate) hoặc giấy chứng nhận sản xuất (Manufacturer’s Certificate) chứng minh mặt hàng này được sử dụng để sản xuất mặt hàng thép tráng thiếc tại thời điểm làm thủ tục hải quan và sau đó nếu cần thiết sẽ tiến hành kiểm tra thực tế tại nơi sản xuất về việc sử dụng mặt hàng này theo mục đích đã khai báo.
+
+2. Mặt hàng “Thép cán nóng chiều dày dưới 3 mm” phân loại vào nhóm 72.08, là loại thép cán nóng được sản xuất từ phôi thép có hình phiến bằng phương pháp cán qua nhiệt, thường ở dạng cuộn, tấm, lá có bề mặt bị ôxi hoá nhiều, có nhiều màu khác nhau trên một diện tích bề mặt (ghi, xám hoặc màu gỉ sắt), dung sai kích thước thường lớn.
+
+Cơ quan Hải quan yêu cầu người khai hải quan xuất trình các tài liệu như giấy chứng nhận giám định (Inspection Certificate) hoặc giấy chứng nhận sản xuất (Manufacturer’s Certificate) chứng minh mặt hàng này là thép cán nóng được sản xuất theo tiêu chuẩn nào tại thời điểm làm thủ tục hải quan và căn cứ vào qui định trong chú giải phần và chú giải Chương 72 (chú giải HS).
+
+3. Mặt hàng “Thép cán nguội chiều dày từ 0,5mm đến 3 mm ” phân loại vào nhóm 72.09 là loại được sản xuất từ thép cuộn cán nóng bằng phương pháp cán không qua nhiệt, thường ở dạng cuộn và dạng lá. Có bề mặt bóng, độ phẳng cao, bề mặt màu sáng (nếu chưa bị ô xy hoá).
+
+Cơ quan Hải quan yêu cầu người khai hải quan xuất trình các tài liệu như giấy chứng nhận giám định (Inspection Certificate) hoặc giấy chứng nhận sản xuất (Manufacturer’s Certificate) chứng minh mặt hàng này là thép cán nguội được sản xuất theo tiêu chuẩn nào tại thời điểm làm thủ tục hải quan và căn cứ vào qui định trong chú giải phần và chú giải chương 72 (chú giải HS).
+
+4. Mặt hàng “Thép mạ hoặc tráng thiếc” thuộc phân nhóm 7210.11 và 7210.12, mặt hàng “Thép mạ hoặc tráng oxit crôm hoặc bằng crôm và oxit crôm” thuộc phân nhóm 7210.50.
+
+a) Nhận dạng cảm quan thông thường: Mạ thiếc, crôm hoặc oxit crôm thường sáng đục còn mặt hàng mạ kẽm có màu sáng trắng hơn (đôi khi có vân hoa);
+
+b) Đáp ứng theo một trong các tiêu chuẩn sau đây:
+
+- G3303 (Tiêu chuẩn công nghiệp Nhật bản – Japanese Industrial Standard – JISG XXX);
+
+- A0599 - XX, A0624- XX, A0626 - XX (Hiệp hội kiểm tra nguyên liệu Mỹ – American Scociety for Testing and Materials- ASTM)
+
+- 11949 (Tổ chức tiêu chuẩn quốc tế - International Organization for Standardization – ISO XXXX)
+
+- 10203 (Tiêu chuẩn Anh (British Standard – European Norm – BS-EN XXXX:XXXX)
+
+c) Cơ quan Hải quan yêu cầu người khai hải quan xuất trình các tài liệu như giấy chứng nhận giám định (Inspection Certificate) hoặc giấy chứng nhận sản xuất (Manufacturer’s Certificate) chứng minh mặt hàng này là thép mạ hoặc tráng các chất nêu trên tại thời điểm làm thủ tục hải quan.
+
+5. Mặt hàng “Thép cốt bê tông” thuộc nhóm 72.13, 72.14, 72.15 là loại thép dùng trong cấu kiện bê tông cốt thép, sử dụng trong xây dựng và theo một trong các tiêu chuẩn sau đây:
+
+- TCVN 1651-1:2008; TCVN 1651-2:2008
+
+- JIS G 3109
+
+- JIS G 3112
+
+- JIS G 3117
+
+- GB 1499:1998
+
+- Các tiêu chuẩn thép cốt bê tông quốc tế hoặc quốc gia khác.
+
+Trong trường hợp doanh nghiệp nhập khẩu khai báo vào thép “loại khác” thì phải xuất trình được giấy chứng nhận của nhà sản xuất hoặc giám định của cơ quan, đơn vị có chức năng thực hiện giám định xác nhận mặt hàng thép nhập khẩu không thuộc một trong các tiêu chuẩn nêu trên.
+
+Chương 73
+
+CÁC SẢN PHẨM BẰNG SẮT HOẶC THÉP
+
+Chú giải.
+
+1. Trong Chương này khái niệm “ gang đúc” áp dụng cho các sản phẩm thu được từ quá trình đúc trong đó hàm lượng sắt tính theo trọng lượng lớn hơn hàm lượng của từng nguyên tố khác và thành phần hoá học của nó khác với thành phần hóa học của thép theo định nghĩa của Chú giải 1(d) Chương 72.
+
+2. Chương này từ "dây" là các loại sản phẩm được tạo hình nóng hoặc nguội, có hình dạng mặt cắt ngang bất kỳ với kích thước không vượt quá 16 mm.
+
+Chương 74
+
+ĐỒNG VÀ CÁC SẢN PHẨM BẰNG ĐỒNG
+
+Chú giải.
+
+1. Trong Chương này các khái niệm sau có nghĩa:
+
+(a) Đồng nguyên chất
+
+Kim loại có ít nhất 99,85% tính theo trọng lượng là đồng; hoặc
+
+Kim loại có ít nhất 97,5% tính theo trọng lượng là đồng, với điều kiện hàm lượng các tạp chất không vượt quá giới hạn ghi trong bảng sau:
+
+Bảng – Các nguyên tố khác
+
+(b) Hợp kim đồng
+
+Vật liệu kim loại khác với đồng chưa tinh luyện trong đó hàm lượng đồng tính theo trọng lượng lớn hơn so với từng nguyên tố khác, với điều kiện:
+
+(i) Hàm lượng của ít nhất một trong các nguyên tố khác phải lớn hơn giới hạn đã nêu trong bảng trên; hoặc
+
+(ii) Tổng hàm lượng của các nguyên tố khác lớn hơn 2,5%.
+
+(c) Các hợp kim đồng chủ
+
+Hợp kim chứa các nguyên tố khác với hàm lượng lớn hơn 10% tính theo trọng lượng của đồng, thường không có tính rèn và sử dụng như chất phụ gia trong sản xuất các hợp kim khác hoặc như chất khử ô-xi, khử lưu huỳnh hoặc tác dụng tương tự trong ngành luyện kim màu. Riêng đồng phospho có hàm lượng phospho trên 15% tính theo trọng lượng phải xếp vào nhóm 28.48.
+
+(d) Thanh và que
+
+Các sản phẩm được cán, ép đùn, kéo hoặc rèn, không ở dạng cuộn, có mặt cắt ngang đông đặc đều nhau dọc theo chiều dài, hình dạng mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi (kể cả "hình tròn phẳng" và "hình chữ nhật biến dạng ", có hai cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau và song song). Các sản phẩm có mặt cắt ngang là hình chữ nhật (kể cả hình vuông), tam giác hoặc đa giác có thể có góc được làm tròn dọc theo chiều dài. Chiều dày của các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả "hình chữ nhật biến dạng ") phải trên 1/10 chiều rộng. Khái niệm này cũng áp dụng cho các sản phẩm được đúc hay thiêu kết có cùng hình dạng hoặc kích thước đã được gia công thêm sau khi sản xuất (trừ cách cắt gọt đơn giản hoặc cạo gỉ), với điều kiện bằng cách đó chúng không mang đặc tính của các mặt hàng hoặc sản phẩm của các nhóm khác.
+
+Các loại que và thanh dây có đầu nhọn hay được xử lý đơn giản khác để dễ đưa vào máy cho quá trình gia công tiếp theo, ví dụ, thành thanh kéo (thanh dây) hoặc ống, được đưa vào nhóm 74.03 đồng chưa gia công.
+
+(e) Dạng hình
+
+Các sản phẩm được cán, ép đùn, kéo, rèn hoặc tạo hình, ở dạng cuộn hoặc không, mặt cắt ngang đều nhau dọc theo chiều dài, và khác với định nghĩa về thanh, que, dây, tấm, phiến, dải, lá mỏng, ống hoặc ống dẫn. Khái niệm này cũng kể cả các sản phẩm được đúc hoặc thiêu kết, có cùng hình dạng, đã được gia công thêm sau khi sản xuất (trừ cách cắt gọt đơn giản hoặc cạo gỉ), với điều kiện là bằng cách đó chúng không mang đặc tính của các mặt hàng hoặc sản phẩm của nhóm khác.
+
+(f) Dây
+
+Các sản phẩm được cán, ép đùn, kéo, ở dạng cuộn, có mặt cắt ngang đặc đều nhau dọc theo chiều dài, hình dạng mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi (kể cả "hình tròn phẳng" và "hình chữ nhật biến dạng", có hai cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau song song). Các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả hình vuông), tam giác hoặc đa giác có thể có góc được làm tròn dọc theo chiều dài. Chiều dày của các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả "hình chữ nhật biến dạng") phải trên 1/10 chiều rộng.
+
+(g) Tấm, lá, dải và lá mỏng
+
+Các sản phẩm có bề mặt được làm phẳng (trừ các sản phẩm chưa gia công nhóm 74.03), ở dạng cuộn hoặc không, có mặt cắt ngang đặc hình chữ nhật (trừ hình vuông) có hoặc không có các góc được làm tròn (kể cả "hình chữ nhật biến dạng ", có 2 cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau và song song) chiều dày bằng nhau, cụ thể:
+
+- với dạng hình chữ nhật (kể cả hình vuông) chiều dày không quá 1/10 chiều rộng,
+
+- với các hình dạng khác trừ hình chữ nhật và hình vuông, với mọi loại kích thước, với điều kiện chúng không mang đặc tính của mặt hàng hay sản phẩm của nhóm khác.
+
+Các nhóm 74.09 và 74.10 áp dụng cho các tấm, lá, dải và lá mỏng đã được gia công theo hình mẫu (ví dụ, rãnh, gân, kẻ carô, hình giọt nước, hình núm, hình thoi) và các sản phẩm đó được khoan, làm lượn sóng, đánh bóng hoặc tráng với điều kiện là bằng cách đó chúng không mang đặc tính của các mặt hàng hay sản phẩm của nhóm khác.
+
+(h) Ống và ống dẫn
+
+Các sản phẩm rỗng, cuộn hoặc không, có mặt cắt ngang rỗng đều nhau dọc theo chiều dài, mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi, độ dày thành ống bằng nhau. Các sản phẩm có mặt cắt ngang là hình chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi có thể có góc được làm tròn dọc theo chiều dài, cũng được coi là ống hay ống dẫn với điều kiện là mặt cắt ngang bên trong và bên ngoài đồng tâm, đồng dạng và đồng hướng. ống và ống dẫn có mặt cắt như vậy có thể được đánh bóng, tráng, uốn cong, ren, khoan, thắt lại, nở ra, xếp được, hình côn hoặc nối với các mặt bích, mép, đai hoặc vòng.
+
+Chú giải phân nhóm.
+
+1. Trong Chương này, các khái niệm sau có nghĩa:
+
+(a) Hợp kim trên cơ sở đồng-kẽm (đồng thau)
+
+Hợp kim đồng và kẽm, có hoặc không có các nguyên tố khác. Khi có các nguyên tố khác:
+
+- Hàm lượng kẽm trội hơn so với hàm lượng của mỗi nguyên tố khác;
+
+- Hàm lượng niken dưới 5% tính theo trọng lượng (xem phần hợp kim đồng-niken-kẽm (bạc niken)); và
+
+- Hàm lượng thiếc dưới 3% tính theo trọng lượng (xem phần hợp kim đồng-thiếc (đồng thanh)).
+
+(b) Hợp kim trên cơ s ở đồng-thiếc (đồng thanh)
+
+Hợp kim đồng và thiếc, có hoặc không có các nguyên tố khác. Trường hợp có nguyên tố khác, hàm lượng thiếc phải trội hơn so với hàm lượng của từng nguyên tố khác, trừ trường hợp khi thành phần thiếc từ 3% trở lên thì hàm lượng kẽm có thể cao hơn thiếc nhưng phải dưới 10% tính theo trọng lượng.
+
+(c) Hợp kim trên cơ sở đồng-niken-kẽm (bạc niken)
+
+Hợp kim đồng, niken và kẽm, có hoặc không có các nguyên tố khác. Hàm lượng niken từ 5% tính theo trọng lượng trở lên (xem phần hợp kim đồng kẽm (đồng thau)).
+
+(d) Hợp kim trên cơ sở đồng và niken
+
+Hợp kim đồng và niken, có hoặc không có các nguyên tố khác nhưng trong mọi trường hợp, hàm lượng kẽm chứa trong đó không quá 1% tính theo trọng lượng. Trong trường hợp có nguyên tố khác, trọng lượng của niken phải trội hơn so với trọng lượng của từng nguyên tố khác.
+
+Chương 75
+
+NIKEN VÀ CÁC SẢN PHẨM BẰNG NIKEN
+
+Chú giải.
+
+1. Trong Chương này các khái niệm sau có nghĩa:
+
+(a) Thanh và que
+
+Các sản phẩm được cán, ép đùn, kéo hoặc rèn, không ở dạng cuộn, có mặt cắt gang đông đặc đều nhau dọc theo chiều dài, hình dạng mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi (kể cả "hình tròn phẳng" và "hình chữ nhật biến dạng" có hai cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau và song song). Các sản phẩm có mặt cắt ngang là hình chữ nhật (kể cả hình vuông), tam giác hoặc đa giác có thể có góc được làm tròn dọc theo chiều dài. Chiều dày của các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả "hình chữ nhật biến dạng ") phải trên 1/10 chiều rộng. Khái niệm này cũng áp dụng cho các sản phẩm được đúc hay thiêu kết có cùng hình dạng hoặc kích thước đã được gia công thêm sau khi sản xuất (trừ cách cắt gọt đơn giản hoặc cạo gỉ), với điều kiện bằng cách đó chúng không mang đặc tính của các mặt hàng hoặc sản phẩm của các nhóm khác.
+
+(b) Dạng hình
+
+Các sản phẩm được cán, ép đùn, kéo, rèn hoặc tạo hình, ở dạng cuộn hoặc không, mặt cắt ngang đều nhau dọc theo chiều dài, và khác với định nghĩa về thanh, que, dây, tấm, lá, dải, lá mỏng, ống hoặc ống dẫn. Khái niệm này cũng kể cả các sản phẩm được đúc hoặc thiêu kết, có cùng hình dạng, đã được gia công thêm sau khi sản xuất (trừ cách cắt gọt đơn giản hoặc cạo gỉ), với điều kiện là bằng cách đó chúng không mang đặc tính của các mặt hàng hoặc sản phẩm của nhóm khác.
+
+(c) Dây
+
+Các sản phẩm được cán, ép đùn, kéo, dạng cuộn, có mặt cắt ngang đặc đều nhau dọc theo chiều dài, hình dạng mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi (kể cả "hình tròn phẳng" và "hình chữ nhật biến dạng", có hai cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau song song). Các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả hình vuông), tam giác hoặc đa giác có thể có góc được làm tròn dọc theo chiều dài. Chiều dày của các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả "hình chữ nhật biến dạng") phải trên 1/10 chiều rộng.
+
+(d) Tấm, lá, dải và lá mỏng
+
+Các sản phẩm có bề mặt được làm phẳng (trừ các sản phẩm chưa gia công thuộc nhóm 75.02), ở dạng cuộn hoặc không, có mặt cắt ngang đặc hình chữ nhật (trừ hình vuông) có hoặc không có các góc được làm tròn (kể cả "hình chữ nhật biến dạng", có 2 cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau và song song) chiều dày bằng nhau, cụ thể:
+
+- với dạng hình chữ nhật (kể cả hình vuông), chiều dày không quá 1/10 chiều rộng,
+
+- với các hình dạng khác trừ hình chữ nhật và hình vuông, với mọi loại kích thước, với điều kiện chúng không mang đặc tính của mặt hàng hay sản phẩm của nhóm khác.
+
+Ngoài các mặt hàng khác, nhóm 75.06 áp dụng cho các tấm, lá, dải và lá mỏng đã gia công theo hình mẫu (ví dụ, rãnh, gân, kẻ carô, hình giọt nước, hình núm, hình thoi) và các sản phẩm đó được khoan, làm lượn sóng, đánh bóng hoặc mạ, với điều kiện là bằng cách đó chúng không mang đặc tính của các mặt hàng hay sản phẩm của nhóm khác.
+
+(e) Ống và ống dẫn
+
+Các sản phẩm rỗng, cuộn hoặc không, có mặt cắt ngang rỗng đều nhau dọc theo chiều dài, mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi, độ dày thành ống bằng nhau. Các sản phẩm có mặt cắt ngang là hình chữ nhật (kể cả hình vuông), tam giác đều, hoặc đa giác đều lồi có thể có góc được làm tròn dọc theo chiều dài, cũng được coi là ống hay ống dẫn với điều kiện là mặt cắt ngang bên trong và bên ngoài đồng tâm, đồng dạng và đồng hướng. Ống và ống dẫn có mặt cắt như vậy có thể được đánh bóng, tráng, uốn cong, ren, khoan, thắt lại, nở ra, hình côn hoặc nối với các mép bích, đai hoặc vòng.
+
+Chú giải phân nhóm.
+
+1. Trong Chương này, các khái niệm sau có nghĩa:
+
+(a) Niken không hợp kim
+
+Là kim loại có hàm lượng ít nhất 99% tính theo trọng lượng là niken và có thêm coban, với điều kiện:
+
+(i) hàm lượng coban không quá 1,5% tính theo trọng lượng, và
+
+(ii) hàm lượng của bất kỳ nguyên tố nào khác không vượt quá giới hạn nêu trong bảng sau:
+
+Bảng – Các nguyên tố khác
+
+(b) Hợp kim niken
+
+Vật liệu kim loại mà trong đó hàm lượng của niken trội hơn so với hàm lượng của mỗi nguyên tố nào khác với điều kiện:
+
+(i) hàm lượng của coban trên 1,5% tính theo trọng lượng, 
+
+(ii) hàm lượng tính theo trọng lượng của ít nhất 1 trong các nguyên tố khác trong thành phần vượt quá giới hạn nêu ở bảng trên, hoặc
+
+(iii) tổng hàm lượng của các nguyên tố khác trừ niken và coban lớn hơn 1% tính theo trọng lượng.
+
+2. Theo Chú giải 1(c) và mục đích của phân nhóm 7508.10 khái niệm “dây" chỉ áp dụng cho các sản phẩm, dù ở dạng cuộn hoặc không ở dạng cuộn, có hình dạng mặt cắt ngang bất kỳ, nhưng kích thước mặt cắt ngang không vượt quá 6 mm. 
+
+Chương 76
+
+NHÔM VÀ CÁC SẢN PHẨM BẰNG NHÔM
+
+Chú giải.
+
+1. Trong Chương này các khái niệm sau có nghĩa:
+
+(a) Thanh và que
+
+Các sản phẩm được cán, ép đùn, kéo hoặc rèn, không ở dạng cuộn, có mặt cắt ngang đông đặc đều nhau dọc theo chiều dài, hình dạng mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi (kể cả "hình tròn phẳng" và "hình chữ nhật biến dạng ", có hai cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau và song song). Các sản phẩm có mặt cắt ngang là hình chữ nhật (kể cả hình vuông), tam giác hoặc đa giác có thể có góc được làm tròn dọc theo chiều dài. Chiều dày của các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả "hình chữ nhật biến dạng ") phải trên 1/10 chiều rộng. Khái niệm này cũng áp dụng cho các sản phẩm được đúc hay thiêu kết có cùng hình dạng hoặc kích thước đã được gia công thêm sau khi sản xuất (trừ cách cắt gọt đơn giản hoặc cạo gỉ), với điều kiện bằng cách đó chúng không mang đặc tính của các mặt hàng hoặc sản phẩm của các nhóm khác.
+
+(b) Dạng hình
+
+Các sản phẩm được cán, ép đùn, kéo, rèn hoặc tạo hình, ở dạng cuộn hoặc không, mặt cắt ngang đều nhau dọc theo chiều dài, và khác với định nghĩa về thanh, que, dây, tấm, lá, dải, lá mỏng, ống hoặc ống dẫn. Khái niệm này cũng kể cả các sản phẩm được đúc hoặc thiêu kết, có cùng hình dạng, đã được gia công thêm sau khi sản xuất (trừ cách cắt gọt đơn giản hoặc cạo gỉ), với điều kiện là bằng cách đó chúng không mang đặc tính của các mặt hàng hoặc sản phẩm của nhóm khác.
+
+(c) Dây
+
+Các sản phẩm được cán, ép đùn, kéo, ở dạng cuộn, có mặt cắt ngang đặc đều nhau dọc theo chiều dài, hình dạng mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi (kể cả "hình tròn phẳng" và "hình chữ nhật biến dạng", có hai cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau song song). Các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả hình vuông), tam giác hoặc đa giác có thể có góc được làm tròn dọc theo chiều dài. Chiều dày của các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả "hình chữ nhật biến dạng") phải trên 1/10 chiều rộng.
+
+(d) Tấm, lá, dải và lá mỏng
+
+Các sản phẩm có bề mặt được làm phẳng (trừ các sản phẩm chưa gia công thuộc nhóm 76.01), ở dạng cuộn hoặc không, có mặt cắt ngang đặc hình chữ nhật (trừ hình vuông) có hoặc không có các góc được làm tròn (kể cả "hình chữ nhật biến dạng", có 2 cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau và song song) chiều dày bằng nhau, cụ thể:
+
+- với dạng hình chữ nhật (kể cả hình vuông) chiều dày không quá 1/10 chiều rộng,
+
+- với các hình dạng khác trừ hình chữ nhật và hình vuông, với mọi kích thước, với điều kiện chúng không mang đặc tính của mặt hàng hay sản phẩm của nhóm khác.
+
+Ngoài những mặt hàng khác, các nhóm 76.06 và 76.07 áp dụng cho các tấm, lá, dải và lá mỏng đã gia công theo hình mẫu (ví dụ, rãnh, gân, carô, hình giọt nước, hình núm, hình thoi) và các sản phẩm đó được khoan, gấp nếp, đánh bóng hoặc mạ với điều kiện là bằng cách đó chúng không mang các đặc tính của mặt hàng hay sản phẩm của nhóm khác.
+
+(e) Ống và ống dẫn
+
+Các sản phẩm rỗng, cuộn hoặc không, có mặt cắt ngang rỗng đều nhau dọc theo chiều dài, mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi, độ dày thành ống bằng nhau. Các sản phẩm có mặt cắt ngang là hình chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi có thể có góc được làm tròn dọc theo chiều dài, cũng được coi là ống hay ống dẫn với điều kiện là mặt cắt ngang bên trong và bên ngoài đồng tâm, đồng dạng và đồng hướng. Ống và ống dẫn có mặt cắt như vậy có thể được đánh bóng, tráng, uốn cong, ren, khoan, thắt lại, nở ra, hình côn hoặc nối với các mép bích, đai hoặc vòng.
+
+Chú giải phân nhóm.
+
+1. Trong Chương này các khái niệm sau có nghĩa:
+
+(a) Nhôm, không hợp kim
+
+Là kim loại có hàm lượng nhôm chiếm ít nhất 99% tính theo trọng lượng, với điều kiện hàm lượng của bất kỳ nguyên tố nào khác không vượt quá giới hạn nêu trong bảng sau:
+
+Bảng – Các nguyên tố khác
+
+(1) Các nguy ên tố khác, ví dụcr, Cu, Mg, Mn, Ni, Zn.
+
+(2) Tỷ lệ đồng cho phép lớn hơn 0,1%, nhưng không quá 0,2%, nếu như tỷ lệ crôm hoặc măngan không quá 0,05%.
+
+(b) Hợp kim nhôm
+
+Vật liệu kim loại mà trong đó hàm lượng nhôm lớn hơn so với hàm lượng của mỗi nguyên tố khác tính theo trọng lượng, với điều kiện:
+
+(i) hàm lượng của ít nhất 1 trong các nguyên tố khác hoặc của sắt với silic phải lớn hơn giới hạn nêu ở bảng trên; hoặc 
+
+(ii) tổng hàm lượng của các nguyên tố khác trong thành phần vượt quá 1% tính theo trọng lượng.
+
+2. Theo Chú giải 1(c) của Chương này, theo mục đích của phân nhóm 7616.91, khái niệm “dây" chỉ áp dụng cho các sản phẩm ở dạng cuộn hoặc không ở dạng cuộn, mặt cắt ngang ở hình dạng bất kỳ, kích thước mặt cắt ngang không quá 6 mm.
+
+Chương 78
+
+CHÌ VÀ CÁC SẢN PHẨM BẰNG CHÌ
+
+Chú giải.
+
+1. Trong Chương này các khái niệm sau có nghĩa:
+
+(a) Thanh và que
+
+Các sản phẩm được cán, ép đùn, kéo hoặc rèn, không ở dạng cuộn, có mặt cắt ngang đông đặc đều nhau dọc theo chiều dài, hình dạng mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi (kể cả "hình tròn phẳng" và "hình chữ nhật biến dạng" có hai cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau và song song). Các sản phẩm có mặt cắt ngang là hình chữ nhật (kể cả hình vuông), tam giác hoặc đa giác có thể có góc được làm tròn dọc theo chiều dài. Chiều dày của các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả "hình chữ nhật biến dạng ") phải trên 1/10 chiều rộng. Khái niệm này cũng áp dụng cho các sản phẩm được đúc hay thiêu kết, có cùng hình dạng hoặc kích thước, đã được gia công thêm sau khi sản xuất (trừ cách cắt gọt đơn giản hoặc cạo gỉ), với điều kiện bằng cách đó chúng không mang đặc tính của các mặt hàng hoặc sản phẩm của các nhóm khác.
+
+(b) Dạng hình
+
+Các sản phẩm được cán, ép đùn, kéo, rèn hoặc tạo hình, ở dạng cuộn hoặc không, mặt cắt ngang đều nhau dọc theo chiều dài, khác với định nghĩa về thanh, que, dây, tấm, lá, dải, lá mỏng, ống hoặc ống dẫn. Khái niệm này cũng kể cả các sản phẩm được đúc hoặc thiêu kết, có cùng hình dạng, đã được gia công thêm sau khi sản xuất (trừ cách cắt gọt đơn giản hoặc cạo gỉ), với điều kiện là bằng cách đó chúng không mang đặc tính của các mặt hàng hoặc sản phẩm của nhóm khác.
+
+(c) Dây
+
+Các sản phẩm được cán, ép đùn, kéo, ở dạng cuộn, có mặt cắt ngang đặc đều nhau dọc theo chiều dài, hình dạng mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi (kể cả "hình tròn phẳng" và "hình chữ nhật biến dạng", có hai cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau song song). Các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả hình vuông), tam giác hoặc đa giác có thể có góc được làm tròn dọc theo chiều dài. Chiều dày của các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả "hình chữ nhật biến dạng") phải trên 1/10 chiều rộng.
+
+(d) Tấm, lá, dải và lá mỏng
+
+Các sản phẩm có bề mặt được làm phẳng (trừ các sản phẩm chưa gia công nhóm 78.01), ở dạng cuộn hoặc không, có mặt cắt ngang đặc hình chữ nhật (trừ hình vuông) có hoặc không có các góc được làm tròn (kể cả "hình chữ nhật biến dạng ", có 2 cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau và song song) chiều dày bằng nhau, cụ thể:
+
+- với dạng hình chữ nhật (kể cả hình vuông) chiều dày không quá 1/10 chiều rộng,
+
+- với các hình dạng khác trừ hình chữ nhật và hình vuông, với mọi loại kích thước, với điều kiện chúng không mang đặc tính của mặt hàng hay sản phẩm của nhóm khác.
+
+Ngoài các mặt hàng khác, nhóm 78.04 áp dụng cho các tấm, lá, dải và lá mỏng đã gia công theo hình mẫu (ví dụ, rãnh, gân, kẻ carô, hình giọt nước, hình núm, hình thoi) và các sản phẩm đó được khoan, gấp nếp, đánh bóng hoặc tráng, với điều kiện là bằng cách đó chúng không mang các đặc tính của mặt hàng hay sản phẩm của nhóm khác.
+
+(e) Ống và ống dẫn
+
+Các sản phẩm rỗng, cuộn hoặc không, có mặt cắt ngang rỗng đều nhau dọc theo chiều dài, mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi, độ dày thành ống bằng nhau. Các sản phẩm có mặt cắt ngang là hình chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi có thể có góc được làm tròn dọc theo chiều dài, cũng được coi là ống hay ống dẫn với điều kiện là mặt cắt ngang bên trong và bên ngoài đồng tâm, đồng dạng và đồng hướng. Ống và ống dẫn có mặt cắt như vậy có thể được đánh bóng, tráng, uốn cong, ren, khoan, thắt lại, nở ra, hình côn hoặc nối với các mép bích, đai hoặc vòng.
+
+Chú giải phân nhóm.
+
+1. Trong Chương này khái niệm “chì tinh luyện" có nghĩa:
+
+Là kim loại chứa ít nhất 99,9% tính theo trọng lượng là chì, với điều kiện hàm lượng của mỗi nguyên tố khác trong thành phần không vượt quá giới hạn nêu trong bảng sau:
+
+Bảng – Các nguyên tố khác
+
+Chương 79
+
+KẼM VÀ CÁC SẢN PHẨM BẰNG KẼM
+
+Chú giải.
+
+1. Trong Chương này các khái niệm sau có nghĩa:
+
+(a) Thanh và que
+
+Các sản phẩm được cán, ép đùn, kéo hoặc rèn, không ở dạng cuộn, có mặt cắt ngang đông đặc đều nhau dọc theo chiều dài, hình dạng mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi (kể cả "hình tròn phẳng" và "hình chữ nhật biến dạng" có hai cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau và song song). Các sản phẩm có mặt cắt ngang là hình chữ nhật (kể cả hình vuông), tam giác hoặc đa giác có thể có góc được làm tròn dọc theo chiều dài. Chiều dày của các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả "hình chữ nhật biến dạng ") phải trên 1/10 chiều rộng. Khái niệm này cũng áp dụng cho các sản phẩm được đúc hay thiêu kết có cùng hình dạng hoặc kích thước đã được gia công thêm sau khi sản xuất (trừ cách cắt gọt đơn giản hoặc cạo gỉ) với điều kiện bằng cách đó chúng không mang đặc tính của các mặt hàng hoặc sản phẩm của các nhóm khác.
+
+(b) Dạng hình
+
+Các sản phẩm được cán, ép đùn, kéo, rèn hoặc tạo hình, ở dạng cuộn hoặc không, mặt cắt ngang đều nhau dọc theo chiều dài, khác với định nghĩa về thanh, que, dây, tấm, lá, dải, lá mỏng, ống hoặc ống dẫn. Khái niệm này cũng kể cả các sản phẩm được đúc hoặc thiêu kết, có cùng hình dạng, đã được gia công thêm sau khi sản xuất (trừ cách cắt gọt đơn giản hoặc cạo gỉ), với điều kiện là bằng cách đó chúng không mang đặc tính của các mặt hàng hoặc sản phẩm của nhóm khác.
+
+(c) Dây
+
+Các sản phẩm được cán, ép đùn, kéo, ở dạng cuộn, có mặt cắt ngang đặc đều nhau dọc theo chiều dài, hình dạng mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi (kể cả "hình tròn phẳng" và "hình chữ nhật biến dạng", có hai cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau song song). Các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả hình vuông), tam giác hoặc đa giác có thể có góc được làm tròn dọc theo chiều dài. Chiều dày của các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả "hình chữ nhật biến dạng") phải trên 1/10 chiều rộng.
+
+(d) Tấm, lá, dải và lá mỏng
+
+Các sản phẩm có bề mặt được làm phẳng (trừ các sản phẩm chưa gia công nhóm 79.01), ở dạng cuộn hoặc không, có mặt cắt ngang đặc hình chữ nhật (trừ hình vuông) có hoặc không có các góc được làm tròn (kể cả "hình chữ nhật biến dạng ", có 2 cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau và song song) chiều dày bằng nhau, cụ thể:
+
+- với dạng hình chữ nhật (kể cả hình vuông) chiều dày không quá 1/10 chiều rộng,
+
+- với các hình dạng khác trừ hình chữ nhật và hình vuông, với mọi loại kích thước, với điều kiện chúng không mang đặc tính của mặt hàng hay sản phẩm của nhóm khác.
+
+Không kể những mặt hàng khác, nhóm 79.05 áp dụng cho cả các tấm, lá, dải và lá mỏng đã gia công theo hình mẫu (ví dụ, rãnh, gân, kẻ carô, hình giọt nước, hình núm, hình thoi) và các sản phẩm được khoan, gấp nếp, đánh bóng hoặc mạ, với điều kiện bằng cách đó chúng không mang đặc tính của các mặt hàng hay sản phẩm của nhóm khác.
+
+(e) Ống và ống dẫn Các sản phẩm rỗng, cuộn hoặc không, có mặt cắt ngang rỗng đều nhau dọc theo chiều dài, mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi, độ dày thành ống bằng nhau. Các sản phẩm có mặt cắt ngang là hình chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi có thể có góc được làm tròn dọc theo chiều dài, cũng được coi là ống hay ống dẫn với điều kiện là mặt cắt ngang bên trong và bên ngoài đồng tâm, đồng dạng và đồng hướng. Ống và ống dẫn có mặt cắt như vậy có thể được đánh bóng, tráng, uốn cong, ren, khoan, thắt lại, nở ra, hình côn hoặc nối với các mép bích, đai hoặc vòng.
+
+Chú giải phân nhóm.
+
+1. Trong Chương này các khái niệm sau có nghĩa:
+
+(a) Kẽm, không hợp kim
+
+Là kim loại có hàm lượng kẽm ít nhất 97,5% tính theo trọng lượng.
+
+(b) Hợp kim kẽm
+
+Vật liệu kim loại mà trong đó hàm lượng của kẽm lớn hơn so với hàm lượng lượng của mỗi nguyên tố khác, với điều kiện tổng hàm lượng tính theo trọng lượng của các nguyên tố khác trên 2,5%.
+
+(c) Bụi kẽm
+
+Bụi thu được từ quá trình ngưng tụ hơi kẽm, bao gồm những hạt hình cầu nhỏ hơn bột kẽm. Có tối thiểu 80% tính theo trọng lượng các hạt lọt qua mắt sàng 63 micromét. Hàm lượng của kẽm ít nhất là 85% tính theo trọng lượng.
+
+Chương 80
+
+THIẾC VÀ CÁC SẢN PHẨM BẰNG THIẾC
+
+Chú giải.
+
+1. Trong Chương này các khái niệm sau có nghĩa:
+
+(a) Thanh và que
+
+Các sản phẩm được cán, ép đùn, kéo hoặc rèn, không ở dạng cuộn, có mặt cắt ngang đông đặc đều nhau dọc theo chiều dài, hình dạng mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi (kể cả "hình tròn phẳng" và "hình chữ nhật biến dạng" có hai cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau và song song). Các sản phẩm có mặt cắt ngang là hình chữ nhật (kể cả hình vuông), tam giác hoặc đa giác có thể có góc được làm tròn dọc theo chiều dài. Chiều dày của các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả "hình chữ nhật biến dạng ") phải trên 1/10 chiều rộng. Khái niệm này cũng áp dụng cho các sản phẩm được đúc hay thiêu kết có cùng hình dạng hoặc kích thước đã được gia công thêm sau khi sản xuất (trừ cách cắt gọt đơn giản hoặc cạo gỉ), với điều kiện bằng cách đó chúng không mang đặc tính của các mặt hàng hoặc sản phẩm của các nhóm khác.
+
+(b) Dạng hình
+
+Các sản phẩm được cán, ép đùn, kéo, rèn hoặc tạo hình, ở dạng cuộn hoặc không, mặt cắt ngang đều nhau dọc theo chiều dài, và khác với định nghĩa về thanh, que, dây, tấm, lá, dải, lá mỏng, ống hoặc ống dẫn. Khái niệm này cũng kể cả các sản phẩm được đúc hoặc thiêu kết, có cùng hình dạng, đã được gia công thêm sau khi sản xuất (trừ cách cắt gọt đơn giản hoặc cạo gỉ), với điều kiện là bằng cách đó chúng không mang đặc tính của các mặt hàng hoặc sản phẩm của nhóm khác.
+
+(c) Dây
+
+Các sản phẩm được cán, ép đùn, kéo, ở dạng cuộn, có mặt cắt ngang đặc đều nhau dọc theo chiều dài, hình dạng mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi (kể cả "hình tròn phẳng" và "hình chữ nhật biến dạng", có hai cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau song song). Các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả hình vuông), tam giác hoặc đa giác có thể có góc được làm tròn dọc theo chiều dài. Chiều dày của các sản phẩm có mặt cắt ngang hình chữ nhật (kể cả "hình chữ nhật biến dạng") phải trên 1/10 chiều rộng.
+
+(d) Tấm, lá, dải và lá mỏng
+
+Các sản phẩm có bề mặt được làm phẳng (trừ các sản phẩm chưa gia công nhóm 80.01), ở dạng cuộn hoặc không, có mặt cắt ngang đặc hình chữ nhật (trừ hình vuông) có hoặc không có các góc được làm tròn (kể cả "hình chữ nhật biến dạng ", có 2 cạnh đối diện là vòng cung lồi, hai cạnh kia thẳng, chiều dài bằng nhau và song song) chiều dày bằng nhau, cụ thể:
+
+- với dạng hình chữ nhật (kể cả hình vuông), chiều dày không quá 1/10 chiều rộng,
+
+- với các hình dạng khác trừ hình chữ nhật và hình vuông, với mọi loại kích thước, với điều kiện chúng không mang đặc tính của mặt hàng hay sản phẩm của nhóm khác.
+
+(e) Ống và ống dẫn
+
+Các sản phẩm rỗng, cuộn hoặc không, có mặt cắt ngang rỗng đều nhau dọc theo chiều dài, mặt cắt là hình tròn, bầu dục, chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi, độ dày thành ống bằng nhau. Các sản phẩm có mặt cắt ngang là hình chữ nhật (kể cả hình vuông), tam giác đều hoặc đa giác đều lồi có thể có góc được làm tròn dọc theo chiều dài, cũng được coi là ống hay ống dẫn với điều kiện là mặt cắt ngang bên trong và bên ngoài đồng tâm, đồng dạng và đồng hướng. Ố ng và ống dẫn có mặt cắt như vậy có thể được đánh bóng, tráng, uốn cong, ren, khoan, thắt lại, nở ra, hình côn hoặc nối với các mép bích, đai hoặc vòng.
+
+Chú giải phân nhóm.
+
+1. Trong Chương này các khái niệm sau có nghĩa:
+
+(a) Thiếc, không hợp kim
+
+Là kim loại có hàm lượng thiếc chiếm ít nhất 99% tính theo trọng lượng, với điều kiện hàm lượng của bism ut hoặc đồng phải thấp hơn giới hạn ở bảng sau:
+
+Bảng các nguyên tố khác
+
+(b) Hợp kim thiếc 
+
+Vật liệu kim loại mà trong đó hàm lượng thiếc lớn hơn so với trọng lượng của mỗi nguyên tố khác, với điều kiện:
+
+(i) tổng hàm lượng các nguyên tố khác trên 1% tính theo trọng lượng; hoặc
+
+(ii) hàm lượng của bismut hoặc đồng phải bằng hoặc lớn hơn giới hạn nêu ở bảng trên.
+
+Chương 81
+
+KIM LOẠI CƠ BẢN KHÁC; GỐM KIM LOẠI; CÁC SẢN PHẨM CỦA CHÚNG
+
+Chú giải phân nhóm.
+
+1. Khái niệm “thanh và que”, “hình”, “dây ”, và “tấm, lá, dải và lá mỏng" đã định nghĩa trong Chú giải 1 của Chương 74 với những sửa đổi phù hợp cũng được áp dụng cho Chương này.
+
+Chương 82
+
+DỤNG CỤ, ĐỒ NGHỀ, DAO, KÉO VÀ BỘ ĐỒ ĂN LÀM TỪ KIM LOẠI CƠ BẢN; CÁC BỘ PH ẬN CỦA CHÚNG LÀM TỪ KIM LOẠI CƠ BẢN
+
+Chú giải.
+
+1. Ngoài các mặt hàng như đèn hàn, bộ bệ rèn xách tay, các loại đá mài có lắp gá đỡ, bộ sửa móng tay hoặc móng chân, và các mặt hàng thuộc nhóm 82.09, Chương này chỉ bao gồm các sản phẩm có lưỡi, cạnh sắc, bề mặt làm việc hoặc bộ phận làm việc khác bằng:
+
+(a) Kim loại cơ bản;
+
+(b) Cacbua kim loại hoặc gốm kim loại;
+
+(c) Đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo) gắn với nền kim loại cơ bản, cacbua kim loại hoặc gốm kim loại; hoặc
+
+(d) Vật liệu mài gắn với nền kim loại cơ bản, với điều kiện các sản phẩm đó có răng cắt, đường máng, đường rãnh soi hoặc tương tự, bằng kim loại cơ bản, các sản phẩm đó vẫn giữ được đặc tính và chức năng sau khi được gắn với vật liệu mài.
+
+2. Các bộ phận bằng kim loại cơ bản của các sản phẩm thuộc Chương này được phân loại theo các sản phẩm đó, trừ các bộ phận chuyên dụng đặc biệt và tay cầm cho các loại dụng cụ cầm tay (nhóm 84.66). Tuy nhiên, các bộ phận có chức năng chung nêu trong Chú giải 2 Phần XV được loại trừ khỏi Chương này trong mọi trường hợp.
+
+Đầu, lưỡi dao và lưỡi cắt của máy cạo râu dùng điện hoặc tông đơ cắt tóc dùng điện được xếp vào nhóm 85.10.
+
+3. Bộ gồm 1 hoặc nhiều dao thuộc nhóm 82.11 và ít nhất là một số lượng tương đương các sản phẩm thuộc nhóm 82.15 được phân loại trong nhóm 82.15.
+
+Chương 83
+
+HÀNG TẠP HOÁ LÀM TỪ KIM LOẠI CƠ BẢN
+
+Chú giải.
+
+1. Theo mục đích của Chương này, các bộ phận của sản phẩm bằng kim loại cơ bản được phân loại theo sản phẩm gốc. Tuy nhiên, các sản phẩm bằng sắt hoặc thép thuộc nhóm 73.12, 73.15, 73.17, 73.18 hoặc 73.20, hoặc các sản phẩm tương tự bằng kim loại cơ bản khác (Chương 74 đến 76 và 78 đến 81) sẽ không được xem như các bộ phận của các sản phẩm thuộc Chương này.
+
+2. Theo mục đích của nhóm 83.02, thuật ngữ "bánh xe đẩy loại nhỏ" có nghĩa là loại bánh xe đẩy có đường kính không quá 75 mm (kể cả bánh lốp, tại các phân nhóm tương ứng) hoặc bánh xe đẩy có đường kính trên 75 mm (kể cả bánh lốp, tại các phân nhóm tương ứng) với điều kiện là bánh xe hoặc bánh lốp lắp vào đó có chiều rộng dưới 30 mm.
+
+Phần XVI
+
+MÁY VÀ CÁC TRANG THIẾT BỊ CƠ KHÍ; THIẾT B Ị Đ IỆN; CÁC BỘ PHẬN CỦA CHÚNG; THIẾT BỊ GHI VÀ TÁI TẠO ÂM THANH, THIẾT BỊ GHI VÀ TÁI TẠO HÌNH ẢNH, ÂM THANH TRUYỀN HÌNH VÀ CÁC BỘ PHẬN VÀ PHỤ KIỆN CỦA CÁC THIẾT BỊ TRÊN
+
+Chú giải.
+
+1. Phần này không bao gồm:
+
+(a) Băng truyền hoặc băng tải hoặc dây đai, bằng plastic thuộc Chương 39, hoặc bằng cao su lưu hóa (nhóm 40.10), hoặc các sản phẩm khác sử dụng cho máy móc hoặc thiết bị cơ khí hay thiết bị điện hay sản phẩm sử dụng cho mục đích kỹ thuật khác, bằng cao su lưu hóa, trừ loại cao su cứng (nhóm 40.16);
+
+(b) Các sản phẩm bằng da thuộc hoặc bằng da tổng hợp (nhóm 42.05) hoặc bằng da lông (nhóm 43.03), sử dụng trong các máy móc hoặc thiết bị cơ khí hoặc các mục đích kỹ thuật khác;
+
+(c) Ống chỉ, trục cuốn, ống lõi sợi con, lõi ống sợi, lõi ống côn, lõi guồng hoặc các loại lõi tương tự, bằng vật liệu bất kỳ (ví dụ, Chương 39, 40, 44 hoặc 48 hoặc Phần XV);
+
+(d) Thẻ đục lỗ răng cưa dùng cho máy Jacquard hoặc các máy tương tự (ví dụ, Chương 39 hoặc 48 hoặc Phần XV);
+
+(e) Băng truyền hoặc băng tải hoặc dây coroa bằng vật liệu dệt (nhóm 59.10) hoặc các sản phẩm khác bằng vật liệu dệt dùng cho các mục đích kỹ thuật (nhóm 59.11);
+
+(f) Đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo) thuộc các nhóm 71.02 đến 71.04, hoặc các sản phẩm làm toàn bộ bằng loại đá này thuộc nhóm 71.16, trừ đá saphia và kim cương đã được gia công nhưng chưa gắn để làm đầu kim đĩa hát (nhóm 85.22);
+
+(g) Các bộ phận có công dụng chung, như đã xác định trong Chú giải 2 Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các loại hàng hóa tương tự bằng plastic (Chương 39);
+
+(h) Ống khoan (nhóm 73.04);
+
+(ij) Đai liên tục bằng dây hoặc dải kim loại (Phần XV);
+
+(k) Các sản phẩm thuộc Chương 82 hoặc 83;
+
+(l) Các sản phẩm thuộc Phần XVII;
+
+(m) Các sản phẩm thuộc Chương 90;
+
+(n) Đồng hồ thời gian, đồng hồ cá nhân hoặc các sản phẩm khác thuộc Chương 91;
+
+(o) Các dụng cụ có thể thay đổi thuộc nhóm 82.07 hoặc bàn chải sử dụng như các bộ phận của máy (nhóm 96.03); những dụng cụ có thể thay đổi tương tự được phân loại theo vật liệu cấu thành bộ phận làm việc của chúng (ví dụ, trong Chương 40, 42, 43, 45 hoặc Chương 59 hoặc nhóm 68.04 hoặc 69.09);
+
+(p) Các sản phẩm thuộc Chương 95; hoặc 
+
+(q) Ruy băng máy chữ hoặc ruy băng tương tự, đã hoặc chưa cuộn vào lõi hoặc nằm trong vỏ (được phân loại theo chất liệu tạo thành, hoặc trong nhóm 96.12 nếu chúng đã nạp mực hoặc được gia công công đoạn thêm để dùng cho in ấn).
+
+2. Theo Chú giải 1 của Phần này, Chú giải 1 Chương 84 và Chú giải 1 Chương 85, các bộ phận của máy (ngoài các bộ phận của hàng hóa thuộc nhóm 84.84, 85.44, 85.45, 85.46 hoặc 85.47) được phân loại theo các qui tắc sau:
+
+(a) Các bộ phận đã được định danh tại nhóm nào đó của Chương 84 hoặc 85 (trừ các nhóm 84.09, 84.31, 84.48, 84.66, 84.73, 84.87, 85.03, 85.22, 85.29, 85.38 và 85.48) được phân loại vào nhóm đó trong mọi trường hợp;
+
+(b) Các bộ phận khác, nếu phù hợp để chỉ sử dụng hoặc chủ yếu sử dụng cho các loại máy cụ thể, hoặc cho một số loại máy cùng nhóm (kể cả máy thuộc nhóm 84.79 hoặc 85.43) được phân loại theo nhóm của các máy cụ thể đó hoặc vào nhóm thích hợp như 84.09, 84.31, 84.48, 84.66, 84.73, 85.03, 85.22, 85.29 hoặc 85.38. Tuy nhiên, bộ phận phù hợp để chỉ sử dụng cho các hàng hóa thuộc các nhóm 85.17 và 85.25 đến 85.28 được phân loại vào nhóm 85.17;
+
+(c) Tất cả các b ộ phận khác được phân loại trong nhóm thích hợp như 84.09, 84.31, 84.48, 84.66, 84.73, 85.03, 85.22, 85.29 hoặc 85.38 hoặc, nếu không thì, phân loại vào nhóm 84.87 hoặc 85.48.
+
+3. Trừ khi có yêu cầu cụ thể khác, các loại máy liên hợp gồm hai hoặc nhiều máy lắp ghép với nhau thành một thiết bị đồng bộ và các loại máy khác được thiết kế để thực hiện hai hay nhiều chức năng khác nhau hay bổ trợ lẫn nhau được phân loại theo b ộ phận chính hoặc máy thực hiện chức năng chính.
+
+4. Khi một máy (kể cả một tổ hợp máy) gồm các bộ phận cấu thành riêng lẻ (dù tách biệt hoặc được liên kết với nhau bằng ống, bằng bộ phận truyền, bằng cáp điện hoặc bằng bộ phận khác) để thực hiện một chức năng được xác định rõ đã quy định chi tiết tại một trong các nhóm của Chương 84 hoặc Chương 85, thì toàn bộ máy đó phải được phân loại vào nhóm phù hợp với chức năng xác định của máy.
+
+5. Theo mục đích của Chú giải này, khái niệm “máy ” có nghĩa là bất kỳ máy, máy móc, thiết bị, bộ dụng cụ hoặc dụng cụ đã nêu trong các nhóm của Chương 84 hoặc 85.
+
+Chương 84
+
+LÒ PHẢN ỨNG HẠT NHÂN, NỒI HƠI, MÁY VÀ THIẾT BỊ CƠ KHÍ; CÁC BỘ PH ẬN CỦA CHÚNG
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Đá nghiền, đá mài hoặc các sản phẩm khác của Chương 68;
+
+(b) Máy móc hoặc thiết bị (ví dụ, bơm ) bằng vật liệu gốm sứ và các bộ phận bằng gốm sứcủa máy hoặc thiết bị bằng vật liệu bất kỳ (Chương 69);
+
+(c) Đồ thủy tinh dùng cho phòng thí nghiệm (nhóm 70.17); máy, thiết bị hoặc các sản phẩm khác dùng cho các mục đích kỹ thuật hoặc các bộ phận của chúng, bằng thủy tinh (nhóm 70.19 hoặc 70.20);
+
+(d) Các sản phẩm thuộc nhóm 73.21 hoặc 73.22 hoặc các sản phẩm tương tự bằng kim loại cơ bản khác (từ Chương 74 đến Chương 76 hoặc từ 78 đến 81);
+
+(e) Máy hút bụi thuộc nhóm 85.08;
+
+(f) Thiết bị cơ điện gia dụng của nhóm 85.09; camera kỹ thuật số của nhóm 85.25; hoặc
+
+(g) Máy quét sàn cơ khí thao tác bằng tay, không lắp mô tơ (nhóm 96.03).
+
+2. Theo nội dung của Chú giải 3 Phần XVI và Chú giải 9 của Chương này, máy móc hoặc thiết bị thỏa mãn mô tả của một hay nhiều nhóm từ 84.01 đến 84.24, hoặc nhóm 84.86 và đồng thời thỏa mãn mô tả của một hay nhiều nhóm từ 84.25 đến 84.80 thì được phân loại vào một nhóm thích hợp trong số các nhóm từ 84.01 đến 84.24 hoặc 84.86, mà không được phân loại vào một trong các nhóm 84.25 đến 84.80.
+
+Tuy nhiên, nhóm 84.19 không bao gồm:
+
+(a) Máy ươm cây giống, máy hoặc lò ấp trứng gia cầm (nhóm 84.36);
+
+(b) Máy làm sạch hạt (nhóm 84.37);
+
+(c) Máy khuếch tán dùng để chiết xuất đường quả (nhóm 84.38);
+
+(d) Máy để xử lý nhiệt đối với sợi dệt, vải hoặc các sản phẩm dệt (nhóm 84.51); hoặc
+
+(e) Máy hoặc thiết bị, được thiết kế để hoạt động bằng cơ, trong đó sự thay đổi nhiệt cho dù cần thiết chỉ là phần bổ sung.
+
+Nhóm 84.22 không bao gồm:
+
+(a) Máy khâu dùng để đóng túi hoặc các loại bao bì tương tự (nhóm 84.52); hoặc
+
+(b) Máy móc văn phòng thuộc nhóm 84.72.
+
+Nhóm 84.24 không bao gồm:
+
+(a) Máy in phun mực (nhóm 84.43); hoặc
+
+(b) Máy cắt bằng t ia nước (nhóm 84.56)
+
+3. Máy công cụ để gia công loại vật liệu nào đó mà nó đáp ứng mô tả trong nhóm 84.56 và đồng thời đáp ứng mô tả trong nhóm 84.57, 84.58, 84.59, 84.60, 84.61, 84.64 hoặc 84.65 được phân loại trong nhóm 84.56.
+
+4. Nhóm 84.57 chỉ áp dụng cho máy công cụ để gia công kim loại, trừ máy tiện (kể cả trung tâm gia công tiện hay còn gọi là thiết bị gia công trung tâm), loại này có thể thực hiện được các kiểu thao tác gia công khác nhau:
+
+(a) bằng cách thay đổi công cụ công tác tự động từ hộp đựng hoặc theo đúng Chương trình gia công (trung tâm gia công cơ khí),
+
+(b) bằng việc sử dụng tự động, đồng thời hoặc tuần tự các đầu gia công tổ hợp khác nhau để tác động lên một vật gia công ở vị trí cố định (máy kết cấu dạng khối, một ổ dao), hoặc
+
+(c) bằng cách di chuyển tự động vật gia công đến các đầu gia công tổ hợp khác nhau (máy có nhiều ổ dao chuyển đổi dụng cụ tự động).
+
+5. (A) Theo mục đích của nhóm 84.71, khái niệm "máy xử lý dữ liệu tự động" là máy có khả năng:
+
+(i) Lưu trữ chương trình xử lý hoặc các chương trình và ít nhất lưu trữ các dữ liệu cần ngay cho việc lập trình;
+
+(ii) Lập chương trình tùy theo yêu cầu của người sử dụng;
+
+(iii) Thực hiện các phép tính số học tùy theo yêu cầu của người sử dụng; và
+
+(iv) Thực hiện một chương trình xử lý đòi hỏi máy phải biến đổi quy trình thực hiện, bằng các quyết định lôgíc trong quá trình chạy chương trình, mà không có sự can thiệp của con người.
+
+(B) Máy xử lý dữ liệu tự động có thể ở dạng hệ thống bao gồm nhiều bộ phận riêng biệt, biến thiên.
+
+(C) Theo đoạn (D) và (E) dưới đây, bộ phận được xem như là bộ phận của một hệ thống xử lý dữ liệu tự động nếu thoả mãn các điều kiện sau:
+
+(i) Là loại chỉ sử dụng hoặc chủ yếu sử dụng trong hệ thống xử lý dữ liệu tự động;
+
+(ii) Có khả năng kết nối với bộ xử lý trung tâm hoặc trực tiếp hoặc thông qua một hay nhiều bộ phận khác; và
+
+(iii) Có khả năng tiếp nhận hoặc cung cấp dữ liệu định dạng ( đã mã hóa hoặc tín hiệu thông thường) để hệ thống có thể sử dụng được.
+
+Những bộ phận riêng biệt của máy xử lý dữ liệu tự động được phân loại vào nhóm 84.71.
+
+Tuy nhiên, bàn phím, thiết bị nhập tọa độ và bộ (ổ) ghi đĩa đáp ứng các điều kiện của đoạn (C) (ii) và (C) (iii) ở trên, trong mọi trường hợp đều được phân loại như bộ phận của nhóm 84.71.
+
+(D) Nhóm 84.71 không bao gồm các hàng hóa sau đây khi nó được trình bày riêng rẽ, ngay cả khi nó đáp ứng tất cả các điều kiện trong Chú giải 5 (C) nêu trên:
+
+(i) Máy in, máy photocopy, máy sao chụp, có hoặc không liên hợp;
+
+(ii) Thiết bị truyền dẫn hay nhận âm thanh, hình ảnh hoặc dữ liệu, bao gồm thiết bị viễn thông kết nối có dây hoặc không dây (như mạng nội bộ hoặc diện rộng);
+
+(iii) Loa phóng thanh và microphone;
+
+(iv) Camera truyền hình, cam era kỹ thuật số và máy quay video;
+
+(v) Màn hình máy tính và máy chiếu, không được kết nối với thiết bị thu truyền hình.
+
+(E) Các máy kết hợp hoặc làm việc kết hợp với một máy xử lý dữ liệu tự động và thực hiện một chức năng riêng biệt không phải là chức năng xử lý dữ liệu được phân loại vào nhóm thích hợp với chức năng tương ứng của chúng hoặc, nếu không, sẽ được phân loại vào các nhóm còn lại.
+
+6. Không kể những mặt hàng khác, nhóm 84.82 áp dụng cho các bi thép đã đánh bóng, có dung sai lớn nhất và nhỏ nhất so với đường kính danh nghĩa không quá 1% hoặc không quá 0,05 mm, theo mức dung sai nhỏ hơn.
+
+Các loại bi thép khác được xếp vào nhóm 73.26.
+
+7. Theo yêu cầu của phân loại, máy móc sử dụng cho hai mục đích trở lên được phân loại theo mục đích sử dụng chính và mục đích này được coi như mục đích sử dụng duy nhất.
+
+Theo Chú giải 2 của Chương này và Chú giải 3 của Phần XVI, loại máy mà công dụng chính của nó không được mô tả trong bất kỳ nhóm nào hoặc không có công dụng nào là chủ yếu, nếu nội dung nhóm không có yêu cầu khác, thì được phân loại vào nhóm 84.79.
+
+Nhóm 84.79 cũng bao gồm các máy để làm thừng hoặc cáp (ví dụ, máy bện, xoắn hoặc đánh cáp) bằng dây kim loại, sợi dệt hoặc bất kỳ vật liệu nào khác hoặc bằng các vật liệu kết hợp.
+
+8. Theo nội dung của nhóm 84.70, khái niệm “loại bỏ túi” chỉ áp dụng cho máy móc có kích thước không quá 170 mm x 100 mm x 45 mm.
+
+9. (A) Chú giải 8 (a) và 8 (b) Chương 85 cũng áp dụng đối với khái niệm “thiết bị bán dẫn” và “mạch điện tử tích hợp ” (vi mạch điện tử), như đã được sử dụng trong Chú giải và nhóm 84.86. Tuy nhiên, theo mục đích của Chú giải này và của nhóm 84.86, khái niệm “thiết bị bán dẫn” cũng bao gồm các thiết bị bán dẫn nhạy sáng (cảm quang) và diot phát sáng.
+
+(B) Theo mục đích của Chú giải này và của nhóm 84.86, khái niệm “sản xuất màn hình dẹt” bao gồm chế tạo các lớp nền (các lớp cơ bản cấu thành) của tấm phẳng màn hình. Nó không bao gồm công đoạn gia công, sản xuất kính hoặc lắp ráp các tấm mạch in hoặc các bộ phận điện tử khác vào tấm phẳng màn hình. Khái niệm “màn hình dẹt” không áp dụng cho loại sử dụng công nghệ ống đèn hình ca-tốt.
+
+(C) Nhóm 84.86 cũng bao gồm những máy móc và thiết bị chỉ sử dụng hoặc chủ yếu sử dụng để:
+
+(i) sản xuất hoặc sửa chữa màn (khuôn in) và lưới quang;
+
+(ii) lắp ghép thiết bị bán dẫn hoặc các mạch điện tử tích hợp;
+
+(iii) bộ phận nâng, giữ, xếp vào hoặc tháo dỡ khối bán dẫn, tấm bán dẫn mỏng, thiết bị bán dẫn, mạch điện tử tích hợp và tấm màn hình dẹt.
+
+(D) Theo Chú giải 1 Phần XVI và Chú giải 1 Chương 84, máy móc và thiết bị đáp ứng mô tả của nhóm 84.86 được phân loại trong nhóm này và không phân loại vào nhóm khác của Danh mục.
+
+Chú giải phân nhóm.
+
+1. Theo mục đích của phân nhóm 8471.49, khái niệm “ hệ thống” nghĩa là các máy xử lý dữ liệu tự động mà các bộ phận của nó đáp ứng các điều kiện nêu tại Chú giải 5 (C) Chương 84 và nó gồm ít nhất một bộ xử lý trung tâm, một bộ nhập (ví dụ, bàn phím hoặc bộ quét), và một bộ xuất (ví dụ, một bộ hiển thị hoặc máy in).
+
+2. Phân nhóm 8482.40 chỉ áp dụng cho ổ bi đũa có đường kính của bi đũa không quá 5 mm và có chiều dài ít nhất gấp 3 lần đường kính. Hai đầu bi đũa có thể được tiện tròn.
+
+Chương 85
+
+MÁY ĐIỆN VÀ THIẾT BỊ ĐIỆN VÀ CÁC BỘ PHẬN CỦA CHÚNG; MÁY GHI VÀ TÁI TẠO ÂM THANH, MÁY GHI VÀ TÁI TẠO HÌNH ẢNH VÀ ÂM THANH TRUYỀN HÌNH, BỘ PHẬN VÀ PHỤ KIỆN CỦA CÁC LOẠI MÁY TRÊN
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Chăn, đệm giường, bao ủ chân hoặc các sản phẩm tương tự sưởi ấm bằng điện; quần áo, giày dép hoặc đệm lót tai hoặc các mặt hàng khác được sưởi ấm bằng điện để mặc hoặc sử dụng cho người;
+
+(b) Các sản phẩm thủy tinh thuộc nhóm 70.11;
+
+(c) Máy và thiết bị của nhóm 84.86;
+
+(d) Thiết bị hút dựa trên nguyên lý chân không sử dụng trong lĩnh vực y tế, phẫu thuật, nha khoa hoặc thú y (nhóm 90.18); hoặc
+
+(e) Đ ồ nội thất được làm nóng bằng điện thuộc Chương 94.
+
+2. Các nhóm từ 85.01 đến 85.04 không áp dụng cho các loại hàng hóa đã mô tả trong các nhóm 85.11, 85.12, 85.40, 85.41 hoặc 85.42.
+
+Tuy nhiên, thiết bị chỉnh lưu hồ quang thuỷ ngân vỏ kim loại vẫn được xếp vào nhóm 85.04.
+
+3. Nhóm 85.09 chỉ gồm những máy cơ điện loại thông thường được sử dụng cho mục đích gia dụng:
+
+(a) Máy đánh bóng sàn, máy nghiền và trộn thực phẩm, và máy ép rau hoặc quả, với trọng lượng bất kỳ;
+
+(b) Các loại máy khác có trọng lượng của các loại máy đó không quá 20 kg.
+
+Tuy nhiên, nhóm này không bao gồm quạt, chụp hút để thông gió hoặc hoàn lưu gió có kèm theo quạt, có hoặc không lắp các bộ lọc (nhóm 84.14), máy làm khô quần áo bằng ly tâm (nhóm 84.21), máy rửa bát đĩa (nhóm 84.22), máy giặt dùng cho gia đình (nhóm 84.50), các loại máy cán hay máy là khác (nhóm 84.20 hoặc 84.51), máy khâu (nhóm 84.52), kéo điện (nhóm 84.67) hoặc các dụng cụ nhiệt điện (nhóm 85.16).
+
+4. Theo mục đích của nhóm 85.23:
+
+(a) "Các thiết bị lưu trữ bền vững, thể rắn (sản phẩm lưu trữ bán dẫn không bị xoá dữ liệu khi không còn nguồn điện cung cấp)" (ví dụ, "thẻ nh ớ flash (flash memory cards) " hoặc "thẻ lưu trữ điện tử flash (flash electronic storage cards)") là chi tiết lưu trữ gắn với đầu kết nối ( đầu cắm nối), có chứa trong cùng một vỏ một hoặc nhiều linh kiện nhớ flash (ví dụ, "FLASH E2 PROM ") dưới dạng mạch tích hợp lắp ghép trên tấm mạch in. Chúng có thể gồm phần điều khiển dưới dạng mạch tích hợp và phần tử thụ động riêng rẽ, như tụ điện hoặc điện trở;
+
+(b) Khái niệm "thẻ thông minh " nghĩa là thẻ được gắn bên trong một hoặc nhiều mạch điện tử tích hợp (chip vi xử lý, bộ nhớ truy cập ngẫu nhiên (RAM ) hoặc bộ nhớ chỉ đọc (ROM ) ở dạng chip. Các thẻ này có thể bao gồm bộ phận tiếp điện, dải từ tính hoặc ăng ten gắn bên trong nhưng không chứa bất cứ phần tử chủ động hoặc thụ động nào khác.
+
+5. Theo mục đích của nhóm 85.34 "mạch in" là mạch được tạo ra trên một tấm cách điện bằng một quy trình in mạch nào đó (ví dụ, rập nổi, mạ, khắc axit) hoặc bằng kỹ thuật tạo "mạch điện trên màng mỏng", các phần tử dẫn điện, các tiếp điểm hoặc các thành phần dùng cho mạch in khác (ví dụ, cuộn cảm, điện trở, tụ điện) đơn lẻ hoặc được liên kết theo sơ đồ mẫu đã thiết kế trước, trừ các phần tử có thể phát (tạo ra), chỉnh lưu, điều biến hoặc khuếch đại tín hiệu điện (ví dụ, các phần tử bán dẫn).
+
+Thuật ngữ "mạch in" không bao gồm mạch đã tổ hợp với các phần tử trừ các phần tử đã được hình thành trong quá trình in mạch, và cũng không bao gồm điện trở, tụ điện hoặc cuộn cảm đơn lẻ hoặc bố trí ghép nối rời rạc. Tuy nhiên, những mạch in này có thể gắn với phần tử kết nố i không qua quá trình in mạch.
+
+Mạch màng mỏng hoặc dầy bao gồm phần tử chủ động và thụ động hợp thành trong cùng một qui trình công nghệ được phân loại trong nhóm 85.42.
+
+6. Theo mục đích của nhóm 85.36, "đầu nối dùng cho sợi quang, bó sợi quang hoặc cáp quang" nghĩa là đầu nối chỉ dùng để ghép nối đối đầu một cách cơ học các sợi quang trong hệ thống đường truyền kỹ thuật số. Chúng không có chức năng khác, như khuếch đại, tái tạo hoặc biến đổi tín hiệu.
+
+7. Nhóm 85.37 không gồm các thiết bị sóng hồng ngoại (không dây) dùng cho điều khiển từ xa của vô tuyến hoặc các thiết bị điện tử khác (nhóm 85.43).
+
+8. Theo mục đích của nhóm 85.41 và 85.42:
+
+(a) "Điốt, tranzito và các chi tiết bán dẫn tương tự" là các chi tiết bán dẫn hoạt động dựa trên sự biến đổi của điện trở dưới tác động của điện trường;
+
+(b) "Mạch điện tử tích hợp " là:
+
+(i) Mạch tích hợp đơn khối trong đó các phần tử của mạch điện ( điốt, tranzito, điện trở, tụ điện, cảm kháng, v.v) được tạo (chủ yếu) trong khối đó và trên bề mặt của một vật bán dẫn hoặc vật liệu bán dẫn kết hợp (ví dụ, silic đã kích tạp, gali asenua, silic-germani, indi photphua) và ở dạng liên kết chặt chẽ (không tách biệt);
+
+(ii) Mạch tích hợp lai trong đó các phần tử thụ động (điện trở, tụ điện, các bộ phận nối v.v), được tạo thành từ công nghệ màng mỏng hoặc màng dày và các phần tử chủ động (điốt, tranz ito, mạch tích hợp đơn khối v.v), được tạo thành nhờ công nghệ bán dẫn, các phần tử này được kết nối không tách rời, bằng việc gắn kết với nhau hoặc bằng dây liên kết, trên một tấm cách điện đơn (thủy tinh, gốm sứ...). Những mạch này cũng có thể kể cả các linh kiện bố trí rời rạc;
+
+(iii) Mạch tích hợp đa chíp bao gồm hai hoặc nhiều mạch tích hợp đơn khối gắn với nhau không tách rời, có hoặc không gắn một hay nhiều tấm đế cách điện, có hoặc không có khung dây, nhưng không gắn phần tử mạch chủ động hoặc thụ động khác.
+
+Để phân loại những mặt hàng được định nghĩa trong Chú giải này, các nhóm 85.41 và 85.42 được ưu tiên xem xét trước h ết so với bất kỳ nhóm nào khác trong Danh mục hàng hóa, trừ các mặt hàng thuộc nhóm 85.23.
+
+9. Theo mục đích của nhóm 85.48, " các loại pin và ắc qui điện đã sử dụng h ết" là các loại pin và ắc qui không sử dụng được nữa do bị hỏng, bị vỡ, cắt phá, mòn hoặc do các nguyên nhân khác, cũng không có khả năng nạp lại.
+
+Chú giải phân nhóm.
+
+1. Phân nhóm 8527.12 chỉ gồm các loại máy cát xét lắp sẵn với bộ khuếch đại, không có loa, có khả năng hoạt động không cần nguồn điện ngoài và kích thước không quá 170 mm x 100 mm x 45 mm .
+
+Phần XVII
+
+XE CỘ, PHƯƠNG TIỆN BAY, TÀU THUYỀN VÀ CÁC THIẾT BỊ VẬN TẢI LIÊN HỢP
+
+Chú giải.
+
+1. Phần này không bao gồm các mặt hàng thuộc các nhóm 95.03 hoặc 95.08 hoặc xe trượt băng, xe trượt tuyết hoặc loại tương tự thuộc nhóm 95.06.
+
+2. Khái niệm "bộ phận" và "bộ phận và phụ kiện" không áp dụng cho các sản phẩm sau đây, dù chúng có hoặc không được nhận biết như những bộ phận dùng cho hàng hoá thuộc Phần này:
+
+(a) Tấm đệm, vòng đệm hoặc loại tương tự bằng vật liệu bất kỳ (được phân loại theo vật liệu cấu thành hoặc được xếp vào nhóm 84.84) hoặc các sản phẩm khác bằng cao su lưu hoá trừ cao su cứng (nhóm 40.16);
+
+(b) Các bộ phận có công dụng chung, như đã định nghĩa tại Chú giải 2 của Phần XV, làm bằng kim loại cơ bản (Phần XV), hoặc các mặt hàng tương tự làm bằng plastic (Chương 39);
+
+(c) Các mặt hàng thuộc Chương 82 (dụng cụ các loại);
+
+(d) Các mặt hàng thuộc nhóm 83.06;
+
+(e) Máy móc hoặc thiết bị thuộc nhóm 84.01 đến 84.79, hoặc các bộ phận của chúng; các mặt hàng thuộc nhóm 84.81 hoặc 84.82 hoặc, nếu chúng cấu thành các bộ phận bên trong của động cơ hay mô tơ, các mặt hàng thuộc nhóm 84.83;
+
+(f) Máy điện hoặc thiết bị điện (Chương 85);
+
+(g) Các mặt hàng thuộc Chương 90;
+
+(h) Các mặt hàng thuộc Chương 91;
+
+(ij) Vũ khí (Chương 93);
+
+(k) Đèn hoặc bộ đèn thuộc nhóm 94.05; hoặc
+
+(l) Bàn chải các loại được sử dụng như là bộ phận của các phương tiện (nhóm 96.03).
+
+3. Khi đề cập đến các Chương từ 86 đến Chương 88 khái niệm "bộ phận" hoặc "phụ kiện" không áp dụng cho loại bộ phận hoặc phụ tùng không phù hợp để chỉ dùng hoặc chủ yếu dùng với các mặt hàng thuộc các Chương này. Một loại bộ phận hoặc phụ tùng đáp ứng mô tả trong hai hay nhiều nhóm thuộc các Chương này phải phân loại vào nhóm tương ứng với công dụng chủ yếu của loại bộ phận hay phụ tùng ấy.
+
+4. Theo mục đích của Phần này:
+
+(a) Các phương tiện được thiết kế đặc biệt để chạy cả trên đường bộ và đường ray được phân loại vào nhóm thích hợp của Chương 87;
+
+(b) Xe lội nước có động cơ được phân loại vào nhóm thích hợp của Chương 87;
+
+(c) Phương tiện bay được thiết kế đặc biệt để cũng có thể sử dụng như loại phương tiện đường bộ được phân loại vào nhóm thích hợp của Chương 88.
+
+5. Các phương tiện chạy trên đệm không khí được phân loại trong Phần này cùng với các phương tiện giống chúng nhất cụ thể như sau:
+
+(a) Xếp vào Chương 86 nếu chúng được thiết kế để chạy trên đường ray dẫn (tàu hoả chạy trên đệm không khí);
+
+(b) Xếp vào Chương 87 nếu chúng được thiết kế để chạy không tiếp đất hoặc cả không tiếp đất và không tiếp nước;
+
+(c) Xếp vào Chương 89 nếu chúng được thiết kế để chạy không tiếp nước, có hoặc không có khả năng đỗ xuống bờ hoặc bến tàu hoặc cũng có thể chạy không tiếp mặt băng.
+
+Bộ phận và phụ kiện của các phương tiện chạy trên đệm không khí được phân loại theo cách phân loại các phương tiện chạy trên đệm không khí đã quy định trên đây.
+
+Các bộ phận cố định và khớp nối của đường ray tàu chạy đệm không khí được phân loại như các bộ phận cố định và ghép nối của đường ray tàu hoả và thiết bị tín hiệu, an toàn hoặc điều khiển giao thông dùng cho hệ thống vận tải trên đệm không khí, được phân loại như thiết bị tín hiệu, an toàn hoặc điều khiển giao thông của đường sắt.
+
+Chương 86
+
+ĐẦU MÁY XE LỬA HOẶC XE ĐIỆN, TOA XE LỬA VÀ CÁC BỘ PHẬN CỦA CHÚNG; VẬT CỐ ĐỊNH VÀ GHÉP NỐI ĐƯỜNG RAY XE LỬA HOẶC XE ĐIỆN VÀ BỘ PHẬN CỦA CHÚNG; THIẾT BỊ TÍN HIỆU GIAO THÔNG BẰNG CƠ KHÍ (KỂ CẢ CƠ ĐIỆN) CÁC LOẠI
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Tà vẹt đường xe lửa hoặc xe điện bằng gỗ hoặc bằng bê tông, hoặc đường ray dẫn bằng bê tông của tàu chạy trên đệm không khí (nhóm 44.06 hoặc 68.10);
+
+(b) Vật liệu xây dựng đường xe điện hoặc xe lửa bằng sắt hoặc thép thuộc nhóm 73.02; hoặc
+
+(c) Thiết bị tín hiệu, an toàn hoặc điều khiển giao thông bằng điện thuộc nhóm 85.30.
+
+2. Nhóm 86.07, không kể những mặt hàng khác, áp dụng cho:
+
+(a) Trục, bánh xe, bánh răng, lốp kim loại, vành và may ơ và các bộ phận khác của bánh xe;
+
+(b) Khung, gầm, giá chuyển hướng và trục bit xen;
+
+(c) Hộp ổ trục; cơ cấu phanh;
+
+(d) Bộ đệm giảm chấn cho đầu máy-toa xe, móc và các bộ phận ghép nối khác và các phần nối ở hành lang toa xe;
+
+(e) Toa xe.
+
+3. Theo các quy định của Chú giải 1 trên đây, không kể những mặt hàng khác, nhóm 86.08 áp dụng cho:
+
+(a) Đường ray đã lắp ghép, bàn quay, thanh đệm chắn va ở bậc thềm đường sắt, giới hạn chất hàng;
+
+(b) Cột tín hiệu, đĩa tín hiệu cơ, thiết bị điều khiển chỗ chắn tàu, dụng cụ chỉ đường và đánh tín hiệu, và các thiết bị điều khiển giao thông, tín hiệu hoặc an toàn bằng cơ học (kể cả cơ điện) khác, đã hoặc chưa lắp đặt cho hệ thống điện chiếu sáng, cho đường xe lửa, đường xe điện, đường bộ, đường sông nội địa, bến đỗ, cảng hoặc sân bay.
+
+Chương 87
+
+XE CỘ TRỪ PHƯƠNG TIỆN CHẠY TRÊN ĐƯỜNG XE LỬA HOẶC XE ĐIỆN, VÀ CÁC BỘ PHẬN VÀ PHỤ KIỆN CỦA CHÚNG
+
+Chú giải.
+
+1. Chương này không bao gồm phương tiện chạy trên đường xe lửa hoặc xe điện được thiết kế chỉ để chạy trên đường ray.
+
+2. Theo mục đích của Chương này, "máy kéo" có nghĩa là phương tiện được thiết kế chủ yếu để kéo hoặc đẩy một phương tiện, một thiết bị hoặc một vật nặng khác, chúng có hoặc không bao gồm bộ phận phụ trợ, được gắn vào để chuyên chở, công cụ, các loại hạt (giống), phân bón hoặc hàng hoá khác.
+
+Máy móc và công cụ làm việc được thiết kế để gắn vào máy kéo của nhóm 87.01 mà các trang thiết bị làm việc này có thể thay đổi (tháo lắp) thì vẫn được phân loại vào các nhóm tương ứng của chúng ngay cả khi chúng đi kèm với máy kéo, và có hoặc không được gắn vào nó.
+
+3. Khung gầm gắn với cabin xếp ở các nhóm từ 87.02 đến 87.04, và không thuộc nhóm 87.06.
+
+4. Nhóm 87.12 bao gồm tất cả xe đạp trẻ em các loại. Các loại xe trẻ em khác được xếp trong nhóm 95.03.
+
+Chú giải mặt hàng.
+
+1. Mặt hàng "xe bọc thép chở hàng hóa có giá trị" thuộc phân nhóm 8704.21.24, 8704.22.24, 8704.22.44, 8704.23.24, 8704.23.64, 8704.23.84, 8704.31.24, 8704.32.24; 8704.32.44, 8704.32.64, 8704.32.84, 8704.32.96 tùy theo tổng trọng lượng có tải của xe.
+
+Mặt hàng xe ô tô được phân loại là xe bọc thép chở hàng hóa có giá trị thuộc các phân nhóm nêu trên nếu đáp ứng các tiêu chí thông tin kỹ thuật cơ bản sau:
+
+- Cabin: Bọc thép tấm, kính có khả năng chống đạn, vật liệu chống đạn. Cabin có đủ chỗngồi cho 03 người. Cửa cabin có khoá an toàn, trên nóc cabin có cửa thoát hiểm.
+
+- Khoang chở đồ có giá trị: Được đóng thùng kín, liền khối và được thiết kế không tách rời đối với xe; khoang chở đồ có 3 lớp, lớp ngoài và lớp trong bằng thép chống gỉ, ở giữa là lớp cách nhiệt và chống cháy bằng vật liệu tổng hợp; trong cùng là bọc thép tấm có khả năng chống đạn.
+
+- Cửa khoang chở đồ có giá trị: Ở phía sau xe, có 2 lớp cửa, có bản lề, then và khoá chắc chắn (khoá nhíp và khoá số). Cửa và sàn khoang chở tiền phải thuận tiện trong bốc, xếp hàng đặc biệt. Khoang chở đồ có giá trị có đèn chiếu sáng, thiết bị báo động chống đột nhập, thiết bị báo cháy và chữa cháy có ô cửa nhìn sang cabin
+
+- Bánh xe: Có khả năng chạy tiếp khoảng 50 km, vận tốc 40-50km/h khi bị thủng lốp (có thể sử dụng bánh xe có lõi phẳng).
+
+- Hệ thống đảm bảo an toàn, an ninh: Trung tâm điều khiển gồm có báo động đột nhập, khoá cửa, mở nắp bình xăng, đèn, còi... đặt ở cabin;
+
+- Có hệ thống phát tín hiệu báo động nếu khoang chở tiền chưa khoá;
+
+- Trang bị đủ phương tiện chữa cháy, phương tiện thông tin liên lạc.
+
+2. Xe tải tự đổ: Mặt hàng xe ô tô tải tự đổ có tổng trọng lượng có tải tối đa trên 24 tấn đến không quá 45 tấn được phân loại vào phân nhóm 8704.10 phải đáp ứng đầy đủ các tiêu chí:
+
+a) Phần trước của thùng được kéo dài lên trên cabin của lái xe để bảo vệ buồng lái, toàn bộ hoặc một phần sau xe dốc lên phía sau;
+
+b) Thiếu bộ phận hãm trục;
+
+c) Tỉ lệ giữa tự trọng của xe và trọng tải tối đa của hàng hóa không vượt quá 1:1,6;
+
+d) Có đủ 3 hệ thống phanh: Hệ thống phanh chính (dạng khí nén); hệ thống phanh khẩn cấp (tác động lên cầu sau, dạng khí nén); hệ thống phanh phụ (phanh động cơ).
+
+3. Mặt hàng xe chở bùn thùng kín có thiết bị nâng hạ xe gom đẩy bùn tùy theo tổng trọng lượng có tải của xe được phân loại và áp dụng mức thuế suất thuế nhập khẩu ưu đãi của dòng thuế của mặt hàng "Xe chở bùn có thùng rời nâng hạ được" thuộc các mã số 8704.21.25, 8704.22.25, 8704.22.45, 8704.23.25, 8704.23.65, 8704.23.85, 8704.31.25, 8704.32.25, 8704.32.45, 8704.32.65, 8704.32.85, 8704.32.97.
+
+Việc xác định thực tế hàng hóa nhập khẩu căn cứ vào kết quả kiểm tra thực tế hàng hóa của cơ quan hải quan.
+
+Chương 88
+
+PHƯƠNG TIỆN BAY, TẦU VŨ TRỤ, VÀ CÁC BỘ PHẬN CỦA CHÚNG
+
+Chú giải phân nhóm.
+
+1.Theo mục đích của các phân nhóm từ 8802.11 đến 8802.40, khái niệm "trọng lượng không tải" nghĩa là trọng lượng của máy móc ở chế độ bay bình thường, không bao gồm trọng lượng của tổ bay và trọng lượng của nhiên liệu và thiết bị trừ các thiết bị được gắn cố định.
+
+Chương 89
+
+TÀU THUỶ, THUYỀN VÀ CÁC KẾT CẤU NỔI
+
+Chú giải.
+
+1. Thân tàu, tàu chưa hoàn chỉnh hoặc chưa hoàn thiện, đã lắp ráp, hoặc chưa lắp ráp hoặc tháo rời, hoặc tàu hoàn chỉnh chưa lắp ráp hoặc tháo rời, được phân loại vào nhóm 89.06 nếu không có đặc trưng cơ bản của một loại tàu cụ thể.
+
+Phần XVIII
+
+DỤNG CỤ, THIẾT BỊ VÀ MÁY QUANG HỌC, NHIẾP ẢNH, ĐIỆN ẢNH, ĐO LƯỜNG, KIỂM TRA ĐỘ CHÍNH XÁC, Y TẾ HOẶC PHẪU THUẬT; ĐỒNG HỒ CÁ NHÂN VÀ ĐỒNG HỒ THỜI GIAN KHÁC; NHẠC CỤ; CÁC BỘ PH ẬN VÀ PHỤ KIỆN CỦA CHÚNG
+
+Chương 90
+
+DỤNG CỤ, THIẾT BỊ QUANG HỌC, NHIẾP ẢNH, ĐIỆN ẢNH, ĐO LƯỜNG, KIỂM TRA ĐỘ CHÍNH XÁC, Y TẾ HOẶC PHẪU THUẬT; CÁC BỘ PHẬN VÀ PHỤ KIỆN CỦA CHÚNG
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Các mặt hàng sử dụng trong máy, thiết bị hoặc cho các mục đích kỹ thuật khác, bằng cao su lưu hoá trừ cao su cứng (nhóm 40.16), bằng da thuộc hoặc da tổng hợp (nhóm 42.05) hoặc bằng vật liệu dệt (nhóm 59.11);
+
+(b) Băng, đai hoặc các sản phẩm trợ giúp khác bằng vật liệu dệt, có tính đàn hồi được dùng làm dụng cụ để nâng hoặc giữ bộ phận cơ thể (ví dụ, đai nâng dùng cho phụ nữ có thai, băng nâng ngực, băng giữ bụng, băng nẹp khớp hoặc cơ) (Phần XI);
+
+(c) Hàng hóa chịu lửa của nhóm 69.03; đồ gốm sứ dùng trong phòng thí nghiệm, cho ngành hoá chất hoặc các mục đích kỹ thuật khác, thuộc nhóm 69.09;
+
+(d) Gương thủy tinh, chưa gia công quang học, thuộc nhóm 70.09, hoặc gương bằng kim loại cơ bản hoặc gương bằng kim loại quý, không phải là bộ phận quang học (nhóm 83.06 hoặc Chương 71);
+
+(e) Hàng hoá thuộc nhóm 70.07, 70.08, 70.11, 70.14, 70.15 hoặc 70.17;
+
+(f) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 của Phần XV, bằng kim loại cơ bản (Phần XV) hoặc các loại hàng hoá tương tự bằng plastic (Chương 39);
+
+(g) Bơm có gắn các thiết bị đo lường, thuộc nhóm 84.13; máy đếm hoặc máy kiểm tra hoạt động bằng nguyên lý cân, hoặc cân thăng bằng (nhóm 84.23); máy nâng hoặc hạ (từ nhóm 84.25 đến 84.28); các loại máy cắt xén giấy hoặc bìa (nhóm 84.41); bộ phận điều chỉnh hoặc dụng cụ lắp trên máy công cụ, thuộc nhóm 84.66, bao gồm các bộ phận có lắp các dụng cụ quang học để đọc thang đo (ví dụ, đầu chia độ "quang học") nhưng thực tế chúng không phải là dụng cụ quang học (ví dụ, kính thiên văn thẳng); máy tính (nhóm 84.70); van hoặc các thiết bị khác thuộc nhóm 84.81; máy và các thiết bị (kể cả các thiết bị dùng để chiếu hoặc vẽ mạch điện lên vật liệu bán dẫn có độ nhạy) thuộc nhóm 84.86;
+
+(h) Đèn pha hoặc đèn rọi loại dùng cho xe đạp hoặc xe có động cơ (nhóm 85.12); đèn điện xách tay thuộc nhóm 85.13; máy ghi âm, máy tái tạo âm thanh hoặc máy ghi lại âm thanh dùng trong điện ảnh (nhóm 85.19); đầu từ ghi âm (nhóm 85.22); camera ghi hình, camera kỹ thuật số và camera ghi hình video (nhóm 85.25); thiết bị ra đa, các thiết bị trợ giúp dẫn đường bằng sóng vô tuyến hoặc các thiết bị điều khiển từ xa bằng sóng vô tuyến (nhóm 85.26); đầu nối sợi quang, bó hoặc cáp sợi quang (nhóm 85.36); các thiết bị điều khiển số thuộc nhóm 85.37; đèn pha gắn kín của nhóm 85.39; cáp sợi quang thuộc nhóm 85.44;
+
+(ij) Đèn pha hoặc đèn rọi thuộc nhóm 94.05;
+
+(k) Các mặt hàng thuộc Chương 95;
+
+(l) Dụng cụ đo dung tích, được phân loại theo vật liệu cấu thành chúng; hoặc
+
+(m) Suốt chỉ, ống hoặc các loại lõi tương tự (được phân loại theo vật liệu cấu thành của chúng, ví dụ, nhóm 39.23 hoặc Phần XV).
+
+2. Theo Chú giải 1 ở trên, các bộ phận và phụ kiện cho các máy, thiết bị, dụng cụ hoặc các mặt hàng của Chương này được phân loại theo các nguyên tắc sau:
+
+a) Các bộ phận và phụ kiện là hàng hoá thuộc nhóm bất kỳ trong Chương này hoặc Chương 84, 85 hoặc 91 (trừ các nhóm 84.87, 85.48 hoặc 90.33) trong mọi trường hợp được phân loại vào các nhóm riêng của chúng;
+
+b) Các bộ phận và phụ kiện khác, nếu chỉ dùng hoặc chủ yếu dùng cho một loại máy, thiết bị hoặc dụng cụ riêng biệt, hoặc với một số loại máy, thiết bị hoặc dụng cụ trong cùng một nhóm (kể cả máy, thiết bị hoặc dụng cụ của nhóm 90.10, 90.13 hoặc 90.31) được phân loại theo máy, thiết bị hoặc dụng cụ cùng loại đó;
+
+c) Tất cả các bộ phận và phụ kiện khác được phân loại trong nhóm 90.33.
+
+3. Các quy định trong Chú giải 3 và 4 của Phần XVI cũng áp dụng đối với Chương này.
+
+4. Nhóm 90.05 không áp dụng cho kính ngắm dùng để lắp vào vũ khí, kính ngắm tiềm vọng để lắp vào tầu ngầm hoặc xe tăng, hoặc kính viễn vọng dùng cho máy, thiết bị, dụng cụ hoặc đồ dùng của Chương này hoặc của Phần XVI; kính ngắm và kính viễn vọng như vậy được phân loại vào nhóm 90.13.
+
+5. Tuy nhiên, theo Chú giải này, những dụng cụ, thiết bị hoặc máy quang học dùng để đo hoặc kiểm tra, có thể phân loại ở cả 2 nhóm 90.13 và 90.31 thì phải xếp vào nhóm 90.31.
+
+6. Theo mục đích của nhóm 90.21, thuật ngữ "các dụng cụ chỉnh hình" được hiểu là các dụng cụ dùng để:
+
+- Ngăn ngừa hoặc điều chỉnh một số biến dạng của cơ thể; hoặc
+
+- Trợ giúp hoặc nẹp giữ các bộ phận cơ thể sau khi bị bệnh, phẫu thuật hoặc bị thương.
+
+Các dụng cụ chỉnh hình bao gồm cả giầy, dép và các đế đặc biệt bên trong của giày, dép được thiết kế để cố định tình trạng sau khi chỉnh hình, với điều kiện là chúng hoặc (1) được làm theo số đo hoặc (2) được sản xuất hàng loạt, dưới hình thức độc dạng và không theo đôi và được thiết kế để dùng cho cả hai chân.
+
+7. Nhóm 90.32 chỉ áp dụng với:
+
+(a) Các thiết bị và dụng cụ dùng để điều khiển tự động dòng chảy, mức, áp suất hoặc các biến số khác của chất lỏng hoặc chất khí, hoặc dùng để điều khiển tự động nhiệt độ, cho dù các hoạt động của chúng có hoặc không phụ thuộc vào sự biến đổi của một hiện tượng điện mà hiện tượng điện đó biến đổi theo yếu tố được điều khiển tự động, chúng được thiết kế để điều chỉnh, và duy trì yếu tố này ở một giá trị mong muốn, được thiết lập để chống lại các yếu tố bất thường, thông qua việc định kỳ hoặc thường xuyên đo lường giá trị thực của nó; và
+
+(b) Các thiết bị điều chỉnh tự động các đại lượng điện, và các thiết bị hoặc dụng cụ điều khiển tự động các đại lượng phi điện, mà hoạt động của chúng phụ thuộc vào một hiện tượng điện biến đổi theo yếu tố được điều khiển, chúng được thiết kế để điều chỉnh và duy trì yếu tố này ở một giá trị mong muốn, được thiết lập để chống lại các yếu tố bất thường thông qua việc định kỳ hoặc thường xuyên đo lường giá trị thực của nó. 
+
+Chương 91
+
+ĐỒNG HỒ THỜI GIAN VÀ CÁC BỘ PHẬN CỦA CHÚNG
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Mặt kính đồng hồ thời gian hoặc đồng hồ cá nhân hoặc quả lắc đồng hồ (được phân loại theo vật liệu cấu thành);
+
+(b) Dây đeo đồng hồ cá nhân (tuỳ theo từng trường hợp, thuộc nhóm 71.13 hoặc 71.17);
+
+(c) Các bộ phận có công dụng chung đã định nghĩa trong Chú giải 2 Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các hàng hoá tương tự bằng plastic (Chương 39) hoặc bằng kim loại quý hoặc kim loại dát phủ kim loại quý (nhóm 71.15); tuy nhiên, lò xo đồng hồ thời gian hoặc đồng hồ cá nhân, được phân loại như các bộ phận của các loại đồng hồ đó (nhóm 91.14);
+
+(d) Ổ bi (tuỳ theo từng trường hợp, thuộc nhóm 73.26 hoặc 84.82);
+
+(e) Các mặt hàng thuộc nhóm 84.12 được cấu tạo để làm việc mà không có bộ phận điều tốc;
+
+(f) Vòng bi (nhóm 84.82); hoặc
+
+(h) Các mặt hàng thuộc Chương 85, chưa lắp ráp với nhau hoặc với các bộ phận cấu thành khác để làm thành máy của đồng hồ cá nhân và đồng hồ thời gian khác hoặc làm thành các mặt hàng chỉ dùng hoặc chủ yếu dùng như các bộ phận của máy đồng hồ (Chương 85).
+
+2. Nhóm 91.01 chỉ bao gồm loại đồng hồ cá nhân có vỏ làm hoàn toàn bằng kim loại quý hoặc kim loại dát phủ kim loại quý, hoặc bằng cùng loại vật liệu kết hợp với ngọc trai thiên nhiên hoặc ngọc trai nuôi cấy, hoặc với đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo) thuộc các nhóm từ 71.01 đến 71.04. Đồng hồ cá nhân với vỏ bằng kim loại khảm kim loại quý xếp vào nhóm 91.02.
+
+3. Trong Chương này, khái niệm "máy đồng hồ cá nhân" (bộ phận chuyển động của đồng hồ) được hiểu là các bộ phận được điều chỉnh bằng con lắc và dây tóc, tinh thể thạch anh hoặc bất kỳ một hệ thống nào khác có khả năng xác định khoảng cách thời gian, có kèm theo mặt hiển thị hoặc hệ thống có mặt hiển thị bằng cơ học. Máy đồng hồ như vậy có chiều dày không quá 12 mm và chiều rộng, chiều dài hoặc đường kính không quá 50 mm.
+
+4. Ngoài các quy định đã nêu trong Chú giải 1, máy đồng hồ và các bộ phận khác sử dụng cho cả 2 loại đồng hồ thời gian hoặc đồng hồ cá nhân và dùng cho các mặt hàng khác (ví dụ, thiết bị chính xác) được phân loại trong Chương này.
+
+Chương 92
+
+NHẠC CỤ; CÁC BỘ PHẬN VÀ PHỤ KIỆN CỦA CHÚNG
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Các bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các mặt hàng tương tự bằng plastic (Chương 39);
+
+(b) Micro, amply, loa phóng thanh, tai nghe, công tắc, dụng cụ quan sát hoạt động máy (máy hoạt nghiệm) hoặc thiết bị phụ trợ khác, máy hoặc thiết bị của Chương 85 hoặc 90, sử dụng phối hợp nhưng không lắp hoặc ghép vào cùng một vỏ như các thiết bị của Chương này;
+
+(c) Dụng cụ hoặc nhạc cụ đồ chơi (nhóm 95.03);
+
+(d) Chổi để làm sạch nhạc cụ (nhóm 96.03); hoặc
+
+(e) Bộ sưu tập hoặc đồ cổ (nhóm 97.05 hoặc 97.06).
+
+2. Cần kéo và que và các dụng cụ tương tự để chơi nhạc cụ thuộc nhóm 92.02 hoặc 92.06 đi kèm những loại nhạc cụ đó với số lượng kèm theo thông thường và được xác định rõ là sử dụng cùng với nhạc cụ, được phân loại cùng nhóm với nhạc cụ liên quan.
+
+Thẻ, đĩa và trục quay thuộc nhóm 92.09 đi kèm với nhạc cụ được xem là một mặt hàng riêng biệt và không phải là bộ phận cấu thành nhạc cụ đó.
+
+Phần XIX
+
+VŨ KHÍ VÀ ĐẠN; CÁC BỘ PHẬN VÀ PH Ụ KIỆN CỦA CHÚNG
+
+Chương 93
+
+VŨ KHÍ VÀ ĐẠN; CÁC BỘ PHẬN VÀ PHỤ KIỆN CỦA CHÚNG
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Hàng hoá thuộc Chương 36 (ví dụ, ngòi nổ, kíp nổ, pháo hiệu);
+
+(b) Những bộ phận có công dụng chung, như đã định nghĩa trong Chú giải 2 của Phần XV, bằng kim loại cơ bản (Phần XV), hoặc hàng hoá tương tự bằng plastic (Chương 39);
+
+(c) Xe chiến đấu bọc thép (nhóm 87.10);
+
+(d) Kính ngắm hoặc thiết bị quang học khác phù hợp để sử dụng với vũ khí, trừ loại đã được lắp với súng phát hỏa cầm tay hoặc loại được thiết kế phù hợp và đi cùng với súng phát hỏa cầm tay (Chương 90);
+
+(e) Cung, tên, kiếm bịt đầu hoặc đồ chơi (Chương 95); hoặc
+
+(f) Bộ sưu tập hoặc đồ cổ (nhóm 97.05 hoặc 97.06).
+
+2. Trong nhóm 93.06, khái niệm "bộ phận của chúng" không bao gồm thiết bị vô tuyến hoặc ra đa thuộc nhóm 85.26.
+
+Phần XX
+
+CÁC MẶT HÀNG KHÁC
+
+Chương 94
+
+ĐỒ NỘI THẤT; BỘ ĐỒ GIƯỜNG, ĐỆM, KHUNG ĐỆM, NỆM VÀ CÁC ĐỒ DÙNG NHỒI TƯƠNG TỰ; ĐÈN VÀ BỘ ĐÈN, CHƯA ĐƯỢC CHI TIẾT HOẶC GHI Ở NƠI KHÁC; BIỂN HIỆU ĐƯỢC CHIẾU SÁNG, BIỂN ĐỀ TÊN ĐƯỢC CHIẾU SÁNG VÀ CÁC LOẠI TƯƠNG TỰ; NHÀ LẮP GHÉP
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Đệm, gối hoặc nệm bằng hơi hoặc nước, thuộc Chương 39, 40 hoặc 63;
+
+(b) Gương được thiết kế để đặt trên sàn hoặc nền (ví dụ, gương đứng ngả được (gương quay)) thuộc nhóm 70.09;
+
+(c) Các mặt hàng thuộc Chương 71;
+
+(d) Các bộ phận có công dụng chung như đã định nghĩa trong Chú giải 2 của Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các loại hàng hoá tương tự bằng plastic (Chương 39), hoặc két an toàn thuộc nhóm 83.03;
+
+(e) Đồ dùng được thiết kế đặc biệt như bộ phận của các thiết bị làm lạnh hoặc thiết bị làm đông lạnh thuộc nhóm 84.18; đồ dùng được thiết kế đặc biệt dùng cho máy khâu (nhóm 84.52);
+
+(f) Đèn hoặc các bộ đèn thuộc Chương 85;
+
+(g) Đồ dùng được thiết kế đặc biệt như bộ phận của các thiết bị thuộc nhóm 85.18 (nhóm 85.18), thuộc nhóm 85.19 hoặc 85.21 (nhóm 85.22) hoặc thuộc các nhóm từ 85.25 đến 85.28 (nhóm 85.29);
+
+(h) Các mặt hàng thuộc nhóm 87.14;
+
+(ij) Ghế nha khoa có gắn kèm các dụng cụ chữa răng thuộc nhóm 90.18 hoặc ống nhổ dùng trong nha khoa (nhóm 90.18);
+
+(k) Các mặt hàng thuộc Chương 91 (ví dụ, đồng hồ thời gian và vỏ đồng hồ thời gian); hoặc
+
+(l) Đồ dùng có tính chất đồ chơi hoặc đèn hoặc bộ đèn đồ chơi (nhóm 95.03), bàn bi-a hoặc đồ dùng khác được cấu tạo đặc biệt dùng cho các trò chơi (nhóm 95.04), đồ dùng cho trò ảo thuật hoặc để trang trí (trừ các loại vòng hoa điện) như đèn lồng Trung quốc (nhóm 95.05).
+
+2. Các mặt hàng (trừ các bộ phận) thuộc các nhóm từ 94.01 đến 94.03 được phân loại trong các nhóm này chỉ khi chúng được thiết kế để đặt trên nền hoặc sàn.
+
+Tuy nhiên, các đồ vật sau đây được phân loại vào các nhóm kể trên dù là chúng được thiết kế để treo, gắn vào tường hoặc để đứng trên 1 đồ vật khác:
+
+(a) Tủ có ngăn, giá sách, đồ nội thất có ngăn (bao gồm kệ đơn với các bộ phận phụ trợ để cố định chúng trên tường) và các đồ đạc khác;
+
+(b) Ghế và giường.
+
+3. (A) Bộ phận của hàng hóa trong các nhóm từ 94.01 đến 94.03 không bao gồm các dạng tấm hoặc phiến (đã hoặc chưa cắt theo hình mẫu nhưng không kết hợp với các bộ phận khác) bằng thuỷ tinh (kể cả gương), bằng đá cẩm thạch (marble) hoặc đá khác hoặc bằng loại vật liệu bất kỳ khác thuộc Chương 68 hoặc 69.
+
+(B) Hàng hoá mô tả trong nhóm 94.04, dưới hình thức tách biệt, thì không phân loại như bộ phận của các hàng hoá trong nhóm 94.01, 94.02 hoặc 94.03.
+
+4. Theo mục đích của nhóm 94.06, khái niệm "nhà lắp ghép" có nghĩa là nhà đã hoàn chỉnh trong nhà máy hoặc đóng gói như các bộ phận nhà đi kèm với nhau, để lắp ghép tại chỗ, như nhà ở hoặc nhà làm việc, văn phòng, trường học, cửa hàng, lán trại, gara hoặc các loại nhà tương tự.
+
+Chương 95
+
+ĐỒ CHƠI, THIẾT BỊ TRÒ CHƠI VÀ DỤNG CỤ THỂ THAO; CÁC BỘ PHẬN VÀ PHỤ KIỆN CỦA CHÚNG
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Nến (nhóm 34.06);
+
+(b) Pháo hoa hoặc các sản phẩm pháo khác thuộc nhóm 36.04;
+
+(c) Sợi, monofilament, dây bện hoặc dây cước hoặc các loại dây tương tự dùng cho đánh bắt thuỷ sản, đã cắt theo chiều dài nhưng chưa làm thành dây câu, thuộc Chương 39, nhóm 42.06 hoặc Phần XI;
+
+(d) Túi thể thao hoặc bao bì khác thuộc nhóm 42.02, 43.03 hoặc 43.04;
+
+(e) Quần áo thể thao hoặc quần áo hoá trang, bằng vải dệt, thuộc Chương 61 hoặc 62;
+
+(f) Cờ hoặc cờ đuôi nheo bằng vải dệt, hoặc buồm dùng cho thuyền, ván lướt hoặc ván trượt, của Chương 63;
+
+(g) Giầy dép thể thao (trừ loại đã gắn lưỡi trượt băng hoặc trượt patanh) thuộc Chương 64, hoặc mũ và các vật đội đầu thể thao thuộc Chương 65;
+
+(h) Gậy chống để đi bộ, roi, roi điều khiển súc vật hoặc các mặt hàng tương tự (nhóm 66.02), hoặc các bộ phận của chúng (nhóm 66.03);
+
+(ij) Mắt thuỷ tinh chưa lắp dùng cho búp bê hoặc đồ chơi khác, thuộc nhóm 70.18;
+
+(k) Các bộ phận có công dụng chung, như định nghĩa trong Chú giải 2 của Phần XV, bằng kim loại cơ bản (Phần XV), hoặc các hàng hoá tương tự bằng plastic (Chương 39);
+
+(l) Chuông, cồng chiêng hoặc các loại tương tự thuộc nhóm 83.06;
+
+(m) Bơm chất lỏng (nhóm 84.13), mà thiết bị lọc hay tinh chế chất lỏng hoặc chất khí (nhóm 84.21), động cơ điện (nhóm 85.01), biến thế điện (nhóm 85.04), đĩa, băng, các thiết bị lưu trữ bền vững, thể rắn (các thiết bị bán dẫn không mất dữ liệu khi không có nguồn điện cung cấp), "thẻ thông minh" và các phương tiện lưu giữ thông tin khác để ghi âm hoặc ghi các hiện tượng khác, đã hoặc chưa ghi (nhóm 85.23), thiết bị điều khiển từ xa bằng sóng vô tuyến (nhóm 85.26) hoặc thiết bị điều khiển từ xa không dây bằng tia hồng ngoại (nhóm 85.43);
+
+(n) Xe thể thao (trừ xe trượt, xe trượt tuyết và các loại xe tương tự) thuộc Phần XVII;
+
+(o) Xe đạp trẻ em (nhóm 87.12);
+
+(p) Tầu thuyền thể thao như ca nô và xuồng nhỏ (Chương 89), hoặc phương tiện đẩy của chúng (Chương 44 dùng cho các mặt hàng bằng gỗ);
+
+(q) Kính đeo, kính bảo hộ hoặc các loại kính tương tự, dùng cho thể thao hoặc cho các trò chơi ngoài trời (nhóm 90.04);
+
+(r) Dụng cụ tạo âm thanh để nhử mồi hoặc còi (nhóm 92.08);
+
+(s) Vũ khí hoặc các mặt hàng khác thuộc Chương 93;
+
+(t) Vòng hoa điện các loại (nhóm 94.05);
+
+(u) Dây căng vợt, lều bạt hoặc các đồ phục vụ cắm trại khác, hoặc găng tay, găng tay hở ngón (phân loại theo vật liệu cấu thành); hoặc
+
+(v) Bộ đồ ăn, bộ đồ bếp, vật dụng toilet, thảm và tấm trải sàn bằng vải dệt khác, đồ thêu, khăn trải giường, khăn trải bàn, khăn trong phòng vệ sinh, khăn nhà bếp và các vật dụng tương tự có chức năng sử dụng thực tế (được phân loại theo vật liệu cấu thành).
+
+2. Chương này bao gồm cả các sản phẩm trong đó có ngọc trai thiên nhiên hoặc nuôi cấy, đá quý hoặc đá bán quý (thiên nhiên, tổng hợp hoặc tái tạo), kim loại quý hoặc kim loại dát phủ kim loại quý chỉ là thành phần thứ yếu.
+
+3. Theo Chú giải 1 ở trên, các bộ phận và phụ kiện chỉ dùng hoặc chủ yếu dùng với các mặt hàng của Chương này được phân loại cùng với các mặt hàng đó.
+
+4. Theo quy định tại Chú giải 1 nêu trên, không kể những quy định khác, nhóm 95.03 được áp dụng cho, vật dùng của nhóm này mà được kết hợp với một hoặc nhiều chi tiết, mà không được xem như là một bộ theo điều kiện của qui tắc 3 (b) của Nguyên tắc phân loại chung, và nếu chỉ tồn tại riêng lẻ, thì sẽ được phân loại vào nhóm khác, với điều kiện là các vật dụng được đóng thành bộ để bán lẻ và sự kết hợp tạo nên đặc trưng cơ bản của đồ chơi.
+
+5. Nhóm 95.03 không bao gồm các mặt hàng mà, theo thiết kế, hình dáng hoặc vật liệu cấu thành, có thể xác định chúng chỉ được sử dụng riêng cho động vật, ví dụ, "đồ chơi cho vật nuôi cảnh trong gia đình" (phân loại vào nhóm thích hợp của chúng).
+
+Chú giải phân nhóm.
+
+1. Phân nhóm 9504.50 bao gồm:
+
+(a) Các bộ điều khiển trò chơi video mà hình ảnh được tái tạo trên một bộ tiếp nhận truyền hình, một màn hình hoặc bề mặt bên ngoài khác; hoặc
+
+(b) Các máy trò chơi video loại có màn hình video, có hoặc không có tay cầm .
+
+Phân nhóm này không bao gồm các máy hoặc các bộ điều khiển trò chơi video hoạt động bằng tiền xu, tiền giấy, thẻ ngân hàng, xèng hoặc bất kỳ phương tiện thanh toán khác (phân nhóm 9504.30).
+
+Chương 96
+
+CÁC MẶT HÀNG KHÁC
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Bút chì dùng để trang điểm (Chương 33);
+
+(b) Các mặt hàng thuộc Chương 66 (ví dụ, các bộ phận của ô hoặc gậy chống);
+
+(c) Đồ trang sức làm bằng chất liệu khác (nhóm 71.17);
+
+(d) Các bộ phận có công dụng chung, như đã định nghĩa ở Chú giải 2 của Phần XV, làm bằng kim loại cơ bản (Phần XV), hoặc các sản phẩm tương tự làm bằng plastic (Chương 39);
+
+(e) Dao kéo hoặc các mặt hàng khác thuộc Chương 82 có cán hoặc các bộ phận khác được khảm hoặc đúc; tuy nhiên, cán hoặc các bộ phận khác được khảm hoặc đúc của các mặt hàng này được trình bày riêng lẻ thuộc nhóm 96.01 hoặc 96.02;
+
+(f) Các mặt hàng thuộc Chương 90 (ví dụ, gọng kính đeo (nhóm 90.03), bút vẽ toán học (nhóm 90.17), bàn chải chuyên dùng trong nha khoa hoặc y tế, phẫu thuật hoặc thú y (nhóm 90.18));
+
+(g) Các mặt hàng thuộc Chương 91 (ví dụ, vỏ đồng hồ cá nhân hoặc vỏ đồng hồ thời gian);
+
+(h) Nhạc cụ hoặc bộ phận hoặc phụ kiện của nhạc cụ (Chương 92);
+
+(i) Các mặt hàng thuộc Chương 93 (vũ khí và bộ phận của chúng);
+
+(k) Các mặt hàng thuộc Chương 94 (ví dụ, đồ nội thất, đèn và b ộ đ èn);
+
+(l) Các mặt hàng thuộc Chương 95 (đồ chơi, thiết bị trò chơi, dụng cụ thể thao); hoặc
+
+(m) Các tác phẩm nghệ thuật, đồ sưu tầm hoặc đồ cổ (Chương 97).
+
+2. Trong nhóm 96.02 khái niệm "vật liệu chạm khắc có nguồn gốc thực vật hoặc khoáng chất" có nghĩa là:
+
+(a) Hạt cứng, hột, vỏ quả và quả hạch và vật liệu từ thực vật tương tự dùng để chạm khắc (ví dụ, quả dừa ngà và cọ dum);
+
+(b) Hổ phách, đá bọt, hổ phách và đá bọt kết tụ, hạt huyền và chất khoáng thay thế cho hạt huyền này.
+
+3. Trong nhóm 96.03 khái niệm "túm và búi đã làm sẵn để làm chổi hoặc bàn chải" chỉ bao gồm những túm và búi chưa được buộc bằng lông động vật, sợi thực vật hoặc vật liệu khác, đã chuẩn bị sẵn để bó mà không phân biệt là để làm chổi hay làm bàn chải, hoặc mới chỉ gia công đơn giản hơn như cắt tỉa để tạo dáng ở ngọn, cho đủ điều kiện để bó.
+
+4. Các mặt hàng thuộc Chương này, trừ các nhóm từ 96.01 đến 96.06 hoặc 96.15, vẫn được phân loại vào Chương này dù có hoặc không chứa một phần hoặc toàn bộ kim loại quý hoặc kim loại dát phủ kim loại quý, ngọc trai thiên nhiên hoặc nuôi cấy, hoặc đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo). Tuy nhiên, các nhóm từ 96.01 đến 96.06 và 96.15 kể cả các mặt hàng có chứa ngọc trai thiên nhiên hoặc nuôi cấy, đá quý hoặc đá bán quý (tự nhiên, tổng hợp hoặc tái tạo), kim loại quý hoặc kim loại được dát phủ kim loại quý nhưng những chất liệu này chỉ là thành phần phụ.
+
+Phần XXI
+
+CÁC TÁC PH ẨM NGHỆ THU ẬT, ĐỒ SƯU TẦM VÀ ĐỒ CỔ
+
+Chương 97
+
+CÁC TÁC PHẨM NGHỆ THUẬT, ĐỒ SƯU TẦM VÀ ĐỒ CỔ
+
+Chú giải.
+
+1. Chương này không bao gồm:
+
+(a) Tem bưu chính hoặc tem thuế chưa sử dụng, bưu thiếp (đã đóng sẵn tem) hoặc loại tương tự, thuộc nhóm 49.07;
+
+(b) Phông sân khấu, phông trường quay hoặc loại tương tự, bằng vải bạt đã sơn vẽ (nhóm 59.07) trừ khi chúng có thể phân loại được vào nhóm 97.06; hoặc
+
+(c) Ngọc trai, tự nhiên hoặc nuôi cấy, hoặc đá quý hoặc đá bán quý (thuộc các nhóm từ 71.01 đến 71.03).
+
+2. Theo nội dung của nhóm 97.02, khái niệm "bản khắc, bản in và bản in lytô nguyên bản" có nghĩa là các bản in được in trực tiếp, đen và trắng hoặc in màu, bằng một hoặc một vài bản kẽm do các nghệ nhân thực hiện hoàn toàn bằng tay, không phân biệt quy trình hoặc loại nguyên liệu mà họ sử dụng, nhưng không bao gồm quá trình cơ học hoặc quang cơ.
+
+3. Nhóm 97.03 không áp dụng đối với các phiên bản hoặc tác phẩm được sản xuất hàng loạt bằng kỹ năng thông thường phục vụ cho mục đích thương mại, cho dù mặt hàng này được thiết kế hoặc tạo ra bởi các nghệ nhân.
+
+4. (A) Theo các Chú giải từ 1 đến 3 nêu trên, các mặt hàng thuộc Chương này phải phân loại được vào Chương này và không phân loại được vào bất kỳ Chương nào khác của Danh mục.
+
+(B) Nhóm 97.06 không áp dụng cho những mặt hàng thuộc các nhóm trên đây của Chương này.
+
+5. Khung của các bức tranh vẽ, tranh phác hoạ, tranh bột màu, hình ghép nghệ thuật hoặc phù điêu trang trí tương tự, bản khắc, bản in hoặc bản in lytô được phân loại cùng với các vật phẩm này, với điều kiện là chúng cùng chủng loại và có giá trị tương ứng với các mặt hàng này. Các loại khung mà không cùng chủng loại hoặc không có giá trị tương ứng với các vật phẩm được đề cập trong Chú giải này được phân loại riêng.
+
+Mục II. CHƯƠNG 98 - QUY ĐỊNH MÃ SỐ VÀ MỨC THUẾ SUẤT THUẾ NHẬP KHẨU ƯU ĐÃI RIÊNG ĐỐI VỚI MỘT SỐ NHÓM MẶT HÀNG, MẶT HÀNG
+
+I. CHÚ GIẢI VÀ ĐIỀU KIỆN ÁP DỤ NG THUẾ SUẤT THUẾ NHẬP KHẨU ƯU ĐÃI RIÊNG TẠI CHƯƠNG 98
+
+1. Chú giải Chương
+
+Chương này bao gồm một số nhóm mặt hàng, mặt hàng đã được quy định mã số và thuế suất thuế nhập khẩu ưu đãi tại 97 Chương thuộc mục I phụ lục II nhưng được quy định tên, mã số tại Chương 98 để quy định mức thuế suất thuế nhập khẩu ưu đãi riêng.
+
+Chương này bao gồm các nhóm mặt hàng, mặt hàng có t ên cụ thể sau đây:
+
+1.1. Nhóm 98.01: Thịt và phụ phẩm ăn được sau giết mổ, của gà lôi (gà Nhật Bản), đã chặt mảnh, tươi, ướp lạnh, hoặc đông lạnh;
+
+1.2. Nhóm 98.02: Cá chép, để làm giống (trừ phân nhóm 0301.93.10 thuộc mục I phụ lục II);
+
+1.3. Nhóm 98.03: Bong bóng cá;
+
+1.4. Nhóm 98.04: Động vật giáp xác, đã được hun khói;
+
+1.5. Nhóm 98.05: Đậu triều, đậu săng, loại để làm giống;
+
+1.6. Nhóm 98.06: Chất xử lý bề mặt dùng trong sản xuất vải tráng, vải giả da;
+
+1.7. Nhóm 98.07: Giấy kraft dùng làm bao xi măng, đã tẩy trắng;
+
+1.8. Nhóm 98.08: Vải dệt dùng làm lớp cốt cho vải tráng phủ cao su;
+
+1.9. Nhóm 98.09: Mắt thủy tinh;
+
+1.10. Nhóm 98.10: Sản phẩm bằng dây sắt hoặc thép, loại để sản xuất tanh lốp xe;
+
+1.11. Nhóm 98.11: Thép hợp kim có chứa nguyên tố Bo;
+
+1.12. Nhóm 98.12: Động cơ chạy bằng diesel, dùng cho xe thuộc nhóm 8701, có công suất trên 60kW;
+
+1.13. Nhóm 98.13: Máy biến áp điện sử dụng điện môi lỏng dùng cho thiết bị đo lường có công suất danh định không quá 1kVA và điện áp tối đa từ 110kV trở lên;
+
+1.14. Nhóm 98.14: Đĩa quang dùng cho hệ thống đọc bằng laser, loại dùng cho phim điện ảnh, đã ghi;
+
+1.15. Nhóm 98.15: Súng săn ngắn nòng và súng trường săn;
+
+1.16. Nhóm 98.16: Khung đèn thợ mỏ hoặc thợ khai thác đá; bộ phận khác dùng cho đèn thợ mỏ, đèn mổ;
+
+1.17. Nhóm 98.17: Các mặt hàng máy móc, thiết bị phòng nổ chuyên dùng khai thác than trong hầm lò và một số vật tư, thiết bị để sản xuất, lắp ráp các máy móc, thiết bị phòng nổ chuyên dùng cho khai thác than trong hầm lò;
+
+1.18. Nhóm 98.18: Các mặt hàng phục vụ cho việc đóng mới, sửa chữa, bảo dưỡng đầu máy, toa xe;
+
+1.19. Nhóm 98.19: Vật tư, thiết bị nhập khẩu để sản xuất sản phẩm cơ khí trọng điểm và để đầu tư sản xuất sản phẩm cơ khí trọng điểm;
+
+1.20. Nhóm 98.20: Các phụ tùng và vật tư dùng cho máy bay;
+
+1.21. Nhóm 98.21: Bộ linh kiện rời đồng bộ và không đồng bộcủa ô t ô để sản xuất, lắp ráp ô tô;
+
+1.22. Nhóm 98.22: Vật tư, thiết bị phục vụ dự án chế tạo thiết bị sản xuất vật liệu xây không nung nhẹ và sản xuất gạch xi măng cốt liệu công suất từ 7 triệu viên quy tiêu chuẩn/năm trở lên;
+
+1.23. Nhóm 98.23: Xe thiết kế chở tiền;
+
+1.24. Nhóm 98.24: Vinyl clorua monome (VCM);
+
+1.25. Nhóm 98.25: Chất làm đầy da (Restylane);
+
+1.26. Nhóm 98.26: Vải mành nylon 1680D/2 và 1890 D/2;
+
+1.27. Nhóm 98.27: Ống chống và ống khai thác bằng thép đúc có ren, đường kính 2 – 3/8 inch đến 20 inch, sử dụng cho khoan dầu hoặc khí;
+
+1.28. Nhóm 9828: Ống chống và ống khai thác bằng thép hàn có ren, đường kính 2 – 3/8 inch đến 20 inch, sử dụng cho khoan dầu hoặc khí;
+
+1.29. Nhóm 9829: Ống chống bằng thép hàn có đầu nối đi kèm, đường kính từ 20 inch đến 36 inch, sử dụng cho khoan dầu hoặc khí;
+
+1.30. Nhóm 9830: Dây đồng có kích thước mặt cắt ngang tối đa trên 6 mm nhưng không quá 8mm;
+
+1.31. Nhóm 9831: Bộ ngắt mạch tự động, loại hộp đúc có dòng điện trên 1000 A;
+
+1.32. Nhóm 9832: Xe cần cẩu thủy lực
+
+1.33. Nhóm 9833: Bộ quầy tủ để làm thủ tục tại sân bay, nhà ga
+
+2. Chú giải nhóm
+
+2.1. Các mặt hàng CKD của ô tô quy định tại Chương 87 mục I phụ lục II thực hiện phân loại mã số hàng hóa, áp dụng mức thuế suất thuế nhập khẩu ưu đãi riêng theo bộ linh kiện rời đồng bộ hoặc không đồng bộ để sản xuất, lắp ráp ô tô ghi tại nhóm 98.21 theo hướng dẫn tại điểm b.5 khoản 3 mục I Chương 98.
+
+Đối với các mặt hàng CKD của xe có động cơ dùng để vận tải hàng hoá (xe tải) có tổng trọng lượng có tải tối đa trên 20 tấn nhập khẩu, doanh nghiệp sản xuất, lắp ráp ô tô được lựa chọn cách tính thuế theo thuế suất thuế nhập khẩu ưu đãi của từng linh kiện, phụ tùng ghi tại 97 Chương thuộc mục I phụ lục II hoặc tính thuế theo thuế suất thuế nhập khẩu ưu đãi riêng của bộ linh kiện xe ô tô có tổng trọng lượng có tải tối đa trên 20 tấn quy định tại Chương 98 (nhóm 98.21). Trường hợp doanh nghiệp lựa chọn cách tính thuế theo từng linh kiện, phụ tùng ô tô thì phải đáp ứng các điều kiện theo quy định tại điểm b.5.1 và điểm b.5.2 khoản 3 mục này.
+
+2.2. Mặt hàng chất xử lý bề mặt dùng trong sản xuất vải tráng, vải giả da thuộc nhóm 98.06 phải đáp ứng các tiêu chuẩn kỹ thuật như sau:
+
+Khi nhập khẩu, cơ quan Hải quan yêu cầu người khai hải quan xuất trình các tài liệu chứng minh mặt hàng này được sử dụng để sản xuất vải giả da và vải tráng nhựa tại thời điểm làm thủ tục hải quan và sau đó nếu cần thiết sẽ tiến hành kiểm tra thực tế tại nơi sản xuất về việc sử dụng mặt hàng này theo mục đích đã khai báo.
+
+2.3. Mặt hàng giấy kraft dùng làm bao xi măng, đã tẩy trắng thuộc nhóm 98.07 phải đáp ứng các tiêu chuẩn kỹ thuật về giấy làm vỏ bao xi măng quy định tại TCVN 7062: 2007 do Bộ Khoa học và Công nghệ công bố.
+
+2.4. Mặt hàng thép hợp kim có chứa nguyên tố Bo thuộc nhóm 98.11 là các mặt hàng thép hợp kim (không bao gồm chủng loại thép cán mỏng, cán phẳng được cán nóng) đảm bảo tiêu chí quy định tại điểm f khoản 1 Chú giải đầu chương 72 ghi tại mục I phụ lục II và là loại thép trong thành phần có chứa nguyên tố Bo hàm lượng từ 0,0008% trở lên (Bo là nguyên tố duy nhất quyết định yếu tố thép hợp kim).
+
+2.5. Mặt hàng Vải mành nylon 1680D/2 và 1890 D/2 thuộc nhóm 9826 phải đápứng các thông số kỹ thuật sau đây:
+
+2.6. Mặt hàng Dây đồng có kích thước mặt cắt ngang tối đa trên 6 mm nhưng không quá 8mm thuộc nhóm 9830 phải đáp ứng thông số kỹ thuật sau đây:
+
+3. Cách thức phân loại, điều kiện để được áp dụng mức thuế suất thuế nhập khẩu ưu đãi riêng ghi tại Chương 98, quyết toán nhập khẩu và sử dụng 
+
+3.1. Cách thức phân loại
+
+Các mặt hàng, nhóm mặt hàng có tên tại khoản 1 mục I Chương 98 khi làm thủ tục hải quan, người khai hải quan phải kê khai phân loại theo mã số 08 chữ số ghi tại 97 Chương thuộc mục I phụ lục II và ghi chú mã số 08 chữ số ghi tại mục II Chương 98 vào bên cạnh.
+
+3.2. Điều kiện để áp dụng mức thuế suất thuế nhập khẩu ưu đãi quy định tại Chương 98
+
+a) Việc áp dụng mức thuế suất thuế nhập khẩu ưu đãi riêng cho các nhóm mặt hàng từ nhóm 98.01 đến nhóm 98.16 và từ nhóm 98.24 đến 98.33 phải theo đúng mô tả hàng hóa quy định tại danh mục biểu thuế nhập khẩu ghi tại mục II Chương 98 và chú giải nhóm quy định tại khoản 2 mục I Chương 98, không áp dụng mức thuế suất thuế nhập khẩu ưu đãi quy định cho mặt hàng, nhóm mặt hàng đó tại 97 Chương thuộc mục I phụ lục II.
+
+- Việc áp dụng mức thuế suất thuế nhập khẩu ưu đãi riêng ghi tại mục II Chương 98 cho các nhóm hàng từ nhóm 98.17 đến nhóm 98.23 phải đáp ứng các điều kiện và phải thực hiện quyết toán việc nhập khẩu, sử dụng hàng hoá theo quy định tại điểm b khoản 3.2 mục I Chương 98 (trừ nhóm 98.20, nhóm 98.21 và 98.23 không phải thực hiện quyết toán). Trường hợp không đáp ứng các điều kiện quy định tại điểm b khoản 3.2 mục I Chương 98 thì phải áp dụng theo mức thuế suất thuế nhập khẩu ưu đãi ghi tại 97 chương thuộc mục I phụ lục II.
+
+- Các xe ô tô nhập khẩu kê khai tên hàng hóa trên tờ khai hàng hóa nhập khẩu là xe thiết kế chở tiền, nếu đáp ứng các điều kiện quy định tại điểm b.7 khoản 3.2 mục I Chương 98 thì phân loại mã số hàng hóa và áp dụng mức thuế suất thuế nhập khẩu ưu đãi riêng của nhóm 98.23 và không phải thực hiện quyết toán việc nhập khẩu. Trường hợp không đáp ứng các điều kiện quy định tại điểm b.7 khoản 3.2 mục I Chương 98 thì tùy theo dung tích xi lanh của xe hoặc tổng trọng lượng có tải tối đa của xe để phân loại mã số hàng hóa và áp dụng mức thuế suất thuế nhập khẩu ưu đãi tương ứng quy định tại nhóm 87.03 hoặc 87.04 ghi tại 97 Chương thuộc mục I phụ lục II (không phân loại vào nhóm 87.05).
+
+b) Điều kiện áp dụng mức thuế suất thuế nhập khẩu ưu đãi riêng và quyết toán nhập khẩu, sử dụng cho các mặt hàng thuộc nhóm 98.17 đến nhóm 98.23:
+
+b.1) Hàng hoá nhập khẩu thuộc nhóm 98.17:
+
+b.1.1) Điều kiện áp dụng:
+
+- Không thuộc Danh mục máy móc, thiết bị, vật tư trong nước đã sản xuất được do Bộ Kế hoạch và Đầu tư, Bộ công Thương ban hành;
+
+- Nhập khẩu để lắp đặt trong hầm lò phục vụ cho việc khai thác than, hoặc phục vụ cho việc sản xuất, lắp ráp các máy móc, thiết bị lắp đặt, sử dụng trong hầm lò;
+
+- Do Tập đoàn Công nghiệp Than - Khoáng sản Việt Nam (VINACOMIN) và các doanh nghiệp trực thuộc VINACOMIN nhập khẩu hoặc uỷ thác nhập khẩu. Trường hợp các doanh nghiệp khác không thuộc VINACOMIN nhập khẩu thì phải có văn bản thông báo trúng thầu mua bán của VINACOMIN hay doanh nghiệp trực thuộc VINACOMIN hoặc hợp đồ ng mua bán với VINACOMIN hay doanh nghiệp trực thuộc VINACOMIN (giá bán không bao gồm thuế nhập khẩu).
+
+b.1.2) Quyết toán nhập khẩu và sử dụng:
+
+- VINACOMIN và các doanh nghiệp trực thuộc có trách nhiệm quyết toán việc thực hiện nhập khẩu, sử dụng đúng mục đích các máy móc, thiết bị phòng nổ chuyên dùng cho khai thác hầm lò và một số vật tư, thiết bị để sản xuất, lắp ráp các máy móc, thiết bị này với cơ quan hải quan nơi đăng ký tờ khai hàng hóa nhập khẩu để quản lý theo dõi, kiểm tra việc thực hiện nhập khẩu, sử dụng toàn bộ hàng hoá đã nhập khẩu. Trường hợp doanh nghiệp nhập khẩu không thuộc VINACOMIN thì doanh nghiệp nhập khẩu kết hợp với doanh nghiệp sử dụng quyết toán với cơ quan hải quan tình hình nhập khẩu và sử dụng toàn bộ hàng hóa đã nhập khẩu.
+
+- Thời hạn quyết toán và nội dung quyết toán thực hiện theo quy định tại Điều 104 Thông tư số 194/2010/TT-BTC ngày 6/12/2010 của B ộ Tài chính hướng dẫn về thủ tục hải quan; kiểm tra, giám sát hải quan; thuế xuất khẩu, thuế nhập khẩu và quản lý thuế đối với hàng hoá xuất khẩu, nhập khẩu. Trong đó: Thời hạn quyết toán chậm nhất 45 ngày kể từ ngày kết thúc năm tài chính; nội dung quyết toán được thay cụm từ “miễn thuế” bằng cụm từ “theo mức thuế suất thuế nhập khẩu ưu đãi riêng tại Chương 98”.
+
+- Trường hợp sử dụng sai mục đích phải áp dụng theo mức thuế suất thuế nhập khẩu ưu đãi quy định tại 97 Chương thuộc mục I phụ lục II tại thời điểm đăng ký Tờ khai hàng hóa nhập khẩu với cơ quan Hải quan.
+
+b.2) Hàng hoá nhập khẩu thuộc nhóm 98.18:
+
+b.2.1) Điều kiện áp dụng:
+
+- Hàng hóa nhập khẩu để phục vụ đóng mới, sửa chữa, bảo dưỡng đầu máy, toa xe;
+
+- Người khai hải quan phải tự xác định nhu cầu sử dụng và xây dựng Danh mục vật tư, thiết bị nhập khẩu, kèm theo Phiếu theo dõi trừ lùi và đăng ký với cơ quan Hải quan trước khi đăng ký tờ khai hàng hóa nhập khẩu đầu tiên. Danh mục vật tư, thiết bị nhập khẩu và Phiếu theo dõi trừ lùi được xây dựng 01 lần cho cả dự án, hoặc từng giai đoạn thực hiện dự án đầu tư. Trường hợp số lượng vật tư, thiết bị hoặc trị giá vật tư, thiết bị nhập khẩu ghi trên Danh mục có sai sót hoặc thay đổi thì doanh nghiệp được bổ sung, điều chỉnh nhưng vật tư, thiết bị bổ sung phải phù hợp với nhu cầu đóng mới, sửa chữa, bảo dưỡng đầu máy, toa xe;
+
+- Nơi đăng ký Danh mục là Cục Hải quan tỉnh, thành phố nơi thực hiện dự án đầu tư đóng mới, sửa chữa, bảo dưỡng đầu máy, toa xe. Khi làm thủ tục hải quan, người khai hải quan nộp, xuất trình cho cơ quan Hải quan hồ sơ sau:
+
++ Hồ sơ hải quan theo quy định hiện hành;
+
++ Công văn đề nghị áp dụng mức thuế suất thuế nhập khẩu ưu đãi riêng theo Chương 98 của doanh nghiệp sử dụng vật tư, thiết bị nhập khẩu; trong đó nêu rõ loại vật tư, thiết bị, trị giá, tờ khai hàng hóa nhập khẩu; trường hợp có nhiều loại vật tư, thiết bị, thuộc nhiều tờ khai hàng hóa nhập khẩu thì phải liệt kê các loại hàng hoá, các tờ khai hàng hóa nhập khẩu đề nghị áp dụng mức thuế nhập khẩu ưu đãi riêng theo Chương 98; cam kết kê khai chính xác, cung cấp đúng hồ sơ và sử dụng đúng mục đích.
+
++ Giấy xác nhận của Đường sắt Việt Nam đối với hàng hoá nhập khẩu phục vụ cho việc đóng mới, sửa chữa, bảo dưỡng đầu máy, toa xe.
+
+- Trên cơ sở điều kiện, hồ sơ nêu trên, cơ quan hải quan cập nhật số lượng, trị giá vật tư, thiết bị đã nhập khẩu vào bản chính phiếu theo dõi trừ lùi của người nộp thuế và ký xác nhận theo quy định, lưu 01 bản chụp Danh mục vật tư, thiết bị nhập khẩu áp dụng mức thuế suất thuế nhập khẩu ưu đãi riêng theo Chương 98 và phiếu trừ lùi đã ghi rõ số lượng, trị giá vật tư, thiết bị nhập khẩu đã áp dụng mức thuế suất thuế nhập khẩu ưu đãi riêng theo Chương 98 cùng hồ sơ nhập khẩu. Hết lượng vật tư, thiết bị nhập khẩu ghi trên Danh mục, Lãnh đạo Chi cục Hải quan nơi làm thủ tục cuối cùng xác nhận lên bản chính phiếu theo dõi trừ lùi của người nộp thuế, chụp 01 bản gửi Cục Hải quan nơi đăng ký Danh mục để làm cơ sở kiểm tra sau thông quan việc sử dụng vật tư, thiết bị nhập khẩu áp dụng mức thuế suất thuế nhập khẩu ưu đãi riêng theo Chương 98.
+
+b.2.2) Quyết toán nhập khẩu và sử dụng:
+
+Đối tượng được hưởng ưu đãi thuế theo mức thuế suất thuế nhập khẩu ưu đãi riêng quy định tại nhóm 98.18 phải thực hiện việc báo cáo, kiểm tra, quyết toán việc nhập khẩu và sử dụng hàng hóa. Thời hạn quyết toán và nội dung quyết toán thực hiện như quy định của nhóm 98.17.
+
+b.3) Hàng hoá nhập khẩu thuộc nhóm 98.19:
+
+- Hàng hóa nhập khẩu phải là vật tư, thiết bị để phục vụ sản xuất sản phẩm cơ khí trọng điểm và để phục vụ dự án đầu tư sản xuất sản phẩm cơ khí trọng điểm quy định tại Phụ lục I (Danh mục các sản phẩm cơ khí trọng điểm giai đoạn từ năm 2009 đến năm 2015) và Phụ lục II (Danh mục các dự án đầu tư sản xuất sản phẩm cơ khí trọng điểm giai đoạn từ năm 2009 đến năm 2015) ban hành kèm theo Quyết định số 10/2009/QĐ-TT g ngày 16/01/2009 của Thủ tướng Chính phủ về cơ chế hỗ trợ phát triển sản xuất sản phẩm cơ khí trọng điểm;
+
+- Người khai hải quan phải tự xác định nhu cầu sử dụng và xây dựng Danh mục vật tư, thiết bị nhập khẩu, kèm theo Phiếu theo dõi trừ lùi và đăng ký với cơ quan Hải quan trước khi đăng ký tờ khai hàng hóa nhập khẩu đầu tiên; Danh mục vật tư, thiết bị nhập khẩu và Phiếu theo dõi trừ lùi được xây dựng 01 lần cho cả dự án, hoặc từng giai đoạn thực hiện dự án đầu tư sản xuất sản phẩm cơ khí trọng điểm, từng sản phẩm cơ khí trọng điểm. Trường hợp số lượng vật tư, thiết bị hoặc trị giá vật tư, thiết bị nhập khẩu ghi trên Danh mục có sai sót hoặc thay đổi thì doanh nghiệp được bổ sung, điều chỉnh nhưng vật tư, thiết bị bổ sung phải phù hợp với nhu cầu dự án sản xuất sản phẩm cơ khí trọng điểm hoặc sản phẩm cơ khí trọng điểm.
+
+- Nơi đăng ký Danh mục là Cục Hải quan tỉnh, thành phố nơi doanh nghiệp thực hiện sản xuất sản phẩm cơ khí trọng điểm hoặc thực hiện dự án đầu tư sản xuất sản phẩm cơ khí trọng điểm;
+
+- Khi làm thủ tục hải quan, người khai hải quan nộp, xuất trình cho cơ quan Hải quan hồ sơ sau:
+
++ Hồ sơ hải quan theo quy định hiện hành;
+
++ Xác nhận của Ban Chỉ đạo Chương trình sản phẩm cơ khí trọng điểm là loại hình doanh nghiệp sản xuất các mặt hàng cơ khí trọng điểm;
+
++ Công văn đề nghị áp dụng mức thuế suất thuế nhập khẩu ưu đãi riêng theo Chương 98 của doanh nghiệp sử dụng vật tư, thiết bị nhập khẩu; trong đó nêu rõ loại vật tư, thiết bị, trị giá, tờ khai hàng hóa nhập khẩu; trường hợp có nhiều loại vật tư, thiết bị, thuộc nhiều tờ khai hàng hóa nhập khẩu thì phải liệt kê các loại hàng hoá, các tờ khai hàng hóa nhập khẩu đề nghị áp dụng mức thuế suất thuế nhập khẩu ưu đãi riêng theo Chương 98; cam kết kê khai chính xác, cung cấp đúng hồ sơ và sử dụng đúng mục đích.
+
+- Trên cơ sở điều kiện, hồ sơ nêu trên, cơ quan hải quan cập nhật số lượng, trị giá vật tư, thiết bị đã nhập khẩu vào bản chính phiếu theo dõi trừ lùi của người nộp thuế và ký xác nhận theo quy định, lưu 01 bản chụp Danh mục vật tư, thiết bị nhập khẩu áp dụng mức thuế suất thuế nhập khẩu ưu đãi riêng theo Chương 98 và phiếu trừ lùi đã ghi rõ số lượng, trị giá vật tư, thiết bị nhập khẩu đã áp dụng mức thuế suất thuế nhập khẩu ưu đãi riêng theo Chương 98 cùng hồ sơ nhập khẩu. Hết lượng vật tư, thiết bị nhập khẩu ghi trên Danh mục, lãnh đạo Chi cục Hải quan nơi làm thủ tục cuối cùng xác nhận lên bản chính phiếu theo dõi trừ lùi của người nộp thuế, chụp 01 bản gửi Cục Hải quan nơi đăng ký Danh mục để làm cơ sở kiểm tra sau thông quan việc sử dụng vật tư, thiết bị nhập khẩu áp dụng mức thuế suất thuế nhập khẩu ưu đãi riêng theo Chương 98.
+
+Đối tượng được hư ởng ưu đãi thuế theo mức thuế suất thuế nhập khẩu ưu đãi riêng quy định tại nhóm 98.19 phải thực hiện việc báo cáo, kiểm tra, quyết toán việc nhập khẩu và sử dụng hàng hóa. Thời hạn quyết toán và nội dung quyết toán thực hiện như quy định của nhóm 98.17.
+
+b.4) Hàng hoá nhập khẩu thuộc nhóm 98.20:
+
+- Đối tượng áp dụng: Tổ chức sản xuất, bảo dưỡng hoặc thử nghiệm tàu bay, động cơ tàu bay, cánh quạt tàu bay và trang bị, thiết bị tàu bay tại Việt Nam có giấy phép do Bộ Giao thông vận tải cấp theo quy định của Luật Hàng không dân dụng Việt Nam trực tiếp nhập khẩu hoặc ủy thác nhập khẩu.
+
+- Đối với phụ tùng: Khi nhập khẩu doanh nghiệp phải xuất trình chứng chỉ phù hợp tiêu chuẩn sử dụng cho máy bay theo mẫu quy định của Tổ chức hàng không dân dụng quốc tế (ICAO), như: Authorized Release Certificate của FAA (Mỹ ), EASA (Châu Âu) hoặc các chứng chỉ tương đương theo quy định của ICAO. Mỗi phụ tùng có một chứng chỉ riêng trên đó ghi rõ nhà sản xuất, tình trạng thiết bị, số sản xuất gắn liền với hàng khi nhập khẩu.
+
+- Đối với vật tư: Vật tư nhập khẩu phải có tên trong tài liệu tra cứu phụ tùng vật tư máy bay (IPC) của nhà chế tạo máy bay hoặc tài liệu hướng dẫn khai thác tàu bay, hoặc tài liệu hướng dẫn khai thác bay cho tổ lái hoặc danh mục vật tư tiêu hao do Cục Hàng không Việt Nam công nhận và phải có văn bản chứng nhận chất lượng do nhà sản xuất cấp (chứng chỉ hợp cách - COC) của lô hàng nhập khẩu hoặc số lô.
+
+b.5) Hàng hoá nhập khẩu thuộc nhóm 98.21:
+
+Doanh nghiệp nhập khẩu linh kiện dưới hình thức bộ linh kiện rời đồng bộ hoặc không đồng bộ được phân loại theo mã số hàng hóa và tính thuế theo mức thuế suất thuế nhập khẩu ưu đãi của từng linh kiện, phụ tùng ghi tại 97 chương thuộc mục I phụ lục II nếu đáp ứng các điều kiện quy định tại điểm b.5.1 và điểm b.5.2 khoản này.
+
+b.5.1) Điều kiện áp dụng:
+
+- Linh kiện phải do các doanh nghiệp đảm bảo Tiêu chuẩn doanh nghiệp sản xuất, lắp ráp ô tô theo quy định của Bộcông Thương trực tiếp nhập khẩu để sản xuất, uỷ thác nhập khẩu hoặc nhập khẩu kinh doanh. Trường hợp ủy thác nhập khẩu thì phải có hợp đồng ủy thác, trường hợp nhập khẩu kinh doanh thì phải có hợp đồng mua bán với doanh nghiệp có đủ điều kiện lắp ráp xe ô tô theo quy định của Bộcông Thương khi làm thủ tục hải quan nhập khẩu.
+
+- Các linh kiện (các chi tiết, cụm chi tiết, bộ phận) là những sản phẩm đã hoàn thiện nhưng chưa được lắp ráp hoặc chưa phải là sản phẩm hoàn thiện nhưng đã có đặc trưng cơ bản của sản phẩm hoàn thiện với mức độ rời rạc tối thiểu bằng mức độ rời rạc của linh kiện ô tô theo quy định của Bộ Khoa học và Công nghệ về tỷ lệ nội địa hóa đối với ô tô.
+
+b.5.2) Trường hợp trong bộ linh kiện rời đồng bộ hoặc không đồng bộcó một hoặc một số linh kiện chưa đảm bảo độ rời rạc như quy định tại gạch đầu dòng thứ 2 điểm b.5.1 khoản này thì vẫn được thực hiện phân loại mã số hàng hóa, áp dụng mức thuế suất thuế nhập khẩu ưu đãi của cả bộ linh kiện theo mã số hàng hóa và thuế suất của từng linh kiện ghi tại 97 Chương thuộc mục I phụ lục II nếu doanh nghiệp có văn bản cam kết đáp ứng đủ các điều kiện sau:
+
+- Tổng trị giá của các linh kiện nhập khẩu chưa đảm bảo mức độ rời rạc không vượt quá 10% tổng trị giá của các linh kiện (nhập khẩu và mua trong nước nếu có) để sản xuất, lắp ráp thành ô tô hoàn chỉnh hoặc xe ô tô sát xi (không phân biệt theo từng loại xe mà tính chung cho các loại xe của doanh nghiệp sản xuất, lắp ráp trong một năm tài chính). Trong đó, tổng trị giá của các linh kiện (nhập khẩu hoặc mua trong nước nếu có) để sản xuất, lắp ráp thành ô tô hoàn chỉnh bao gồm cả phần linh kiện tự gia công, sản xuất, lắp ráp nếu có.
+
+- Linh kiện đó không phải là: Khung xe, thân xe, thùng xe (không phân biệt loại xe); ca bin ( đối với xe tải).
+
+Các doanh nghiệp thực hiện tính thuế theo quy định tại điểm b.5.2 khoản này phải thực hiện quyết toán với cơ quan hải quan việc nhập khẩu và sử dụng.
+
+b.5.3) Trường hợp các linh kiện nhập khẩu để sản xuất, lắp ráp ô tô không đáp ứng các điều kiện quy định tại điểm b.5.1 và điểm b.5.2 khoản này thì thực hiện phân loại mã số hàng hóa và tính thuế của cả bộ linh kiện theo mã số hàng hóa và mức thuế suất thuế nhập khẩu ưu đãi riêng ghi tại nhóm 98.21 quy định tại mục II Chương 98 tùy theo chủng loại xe (trừ các trường hợp nêu tại điểm b.5.4 dưới đây) và không phải thực hiện quyết toán việc nhập khẩu và sử dụng.
+
+b.5.4) Bộ linh kiện rời đồng bộ hoặc không đồng bộ hoặc khung gầm có gắn động cơ (xe ô tô sát xi) nhập khẩu để lắp ráp xe cứu thương, xe tang lễ (xe chở quan tài), xe chở phạm nhân thuộc nhóm 87.03; xe đông lạnh, xe thu gom phế thải có bộ phận nén phế thải, xe xi téc, xe chở xi măng kiểu bồn, xe chở bùn có thùng rời nâng hạ được, xe bọc thép để chở hàng hóa có giá trị thuộc nhóm 87.04 và các loại xe chuyên dùng thuộc nhóm 87.05 hoặc để sản xuất, lắp ráp các chủng loại xe ô tô theo hợp đồng gia công xuất khẩu hoặc theo loại hình sản xuất xuất khẩu không phải đáp ứng điều kiện về mức độ rời rạc theo quy định của Bộ Khoa học và Công nghệ về tỷ lệ nội địa hóa; việc tính thuế nhập khẩu bộ linh kiện hoặc xe ô tô sát xi được thực hiện theo mức thuế suất thuế nhập khẩu ưu đãi quy định tại mục I phụ lục II đối với từng linh kiện ô tô hoặc ô tô sát xi.
+
+b.5.5) Trường hợp doanh nghiệp nhập khẩu bộ linh kiện hoặc xe ô tô sát xi để sản xuất, lắp ráp thành các loại xe ô tô có tên cụ thể tại điểm b.5.4 nêu trên nếu tổng số tiền thuế nhập khẩu phải nộp cho bộ linh kiện hoặc xe ô tô sát xi cao hơn số tiền thuế nhập khẩu phải nộp tính theo mặt hàng xe ô tô đó ở dạng nguyên chiếc thì được hoàn lại một phần số thuế nhập khẩu đã nộp theo cách tính như sau:
+
+Trong đó:
+
+- Trị giá tính thuế nhập khẩu trong cách tính trên được thực hiện thống nhất theo trị giá tính thuế nhập khẩu áp dụng đối với Tờ khai hàng hoá nhập khẩu linh kiện/xe ô tô sát xi.
+
+- Trường hợp tổng số tiền thuế nhập khẩu phải nộp cho toàn bộ linh kiện hoặc xe ô tô sát xi thấp hơn số tiền thuế nhập khẩu phải nộp tính theo mặt hàng xe ô tô đó ở dạng nguyên chiếc thì không phải nộp thêm số thuế chênh lệch này.
+
+- Thủ tục, trình tự và hồ sơ xét hoàn thuế quy định tại khoản này thực hiện theo hướng dẫn tại Thông tư số 61/2008/TT-BTC ngày 04/7/2008 của Bộ Tài chính hướng dẫn hoàn thuế nhập khẩu xe ô tô sát xi để sản xuất, lắp ráp xe ô tô chuyên dùng.
+
+b.6) Hàng hoá nhập khẩu thuộc nhóm 98.22:
+
+- Đối tượng áp dụng: Dự án chế tạo thiết bị sản xuất vật liệu xây dựng không nung bao gồm: Gạch bê tông khi chưng áp, gạch bê tông bọt và sản xuất gạch xi măng–cốt liệu công suất từ 7 triệu viên quy tiêu chuẩn/năm trở lên theo quy định tại Quyết định số 567/QĐ -TTg ngày 28/4/2010 của Thủ tướng Chính phủ .
+
+- Doanh nghiệp nhập khẩu hoặc uỷ thác nhập khẩu cam kết sử dụng đúng mục đích vật tư, thiết bị phục vụ dự án chế tạo thiết bị sản xuất vật liệu xây không nung nhẹ và sản xuất gạch xi măng - cốt liệu công suất từ 7 triệu viên quy tiêu chuẩn/năm trở lên. Các trường hợp sử dụng không đúng mục đích thì các vật tư, thiết bị nhập khẩu này áp dụng theo mức thuế nhập khẩu ưu đãi quy định tại mục I phụ lục II tại thời điểm đăng ký Tờ khai hàng hóa nhập khẩu với cơ quan Hải quan.
+
+- Doanh nghiệp nhập khẩu hoặc uỷ thác nhập khẩu phải có văn bản xác nh ận của cơ quan quản lý chuyên ngành về lô hàng vật tư, thiết bị nhập khẩu phục vụ dự án chế tạo thiết bị sản xuất vật liệu xây không nung. Giấy xác nhận được lập thành 02 bản, 01 bản để doanh nghiệp nhập khẩu nộp cho cơ quan hải quan khi làm thủ tục nhập khẩu, 01 bản để doanh nghiệp nhập khẩu lưu. Cơ quan quản lý chuyên ngành là Bộ Xây dựng, hoặc Sở Xây dựng chịu trách nhiệm trước pháp luật về việc xác nhận của mình.
+
+- Hồ sơ, thủ tục nhập khẩu hoặc uỷ thác nhập khẩu, báo cáo, quyết toán vật tư, thiết bị nhập khẩu để phục vụ dự án chế tạo thiết bị sản xuất vật liệu xây không nung thực hiện theo quy định tại Thông tư của Bộ Tài chính hướng dẫn về thủ tục, kiểm tra giám sát hải quan, thuế xuất nhập khẩu và quản lý thuế đối với hàng hoá xuất nhập khẩu.
+
+b.7) Hàng hoá nhập khẩu thuộc nhóm 98.23:
+
+b.7.1) Điều kiện áp dụng:
+
+- Có xác nhận bằng văn bản của Ngân hàng Nhà nước Việt Nam theo Mẫu quy định điểm b.7.2 khoản này về đảm bảo tiêu chuẩn xe thiết kế chở tiền do Ngân hàng Nhà nước Việt Nam quy định. Giấy xác nhận ghi rõ số trang, các trang được đóng dấu giáp lai và lập thành 4 bản: 02 bản giao doanh nghiệp nhập khẩu (01 bản để doanh nghiệp nhập khẩu nộp cho cơ quan hải quan khi làm thủ tục nhập khẩu, 01 bản để doanh nghiệp nhập khẩu lưu), Ngân hàng Nhà nước Việt Nam lưu 02 bản.
+
+- Đối tượng sử dụng loại xe thiết kế chở tiền là Ngân hàng Nhà nước Việt Nam và các đơn vị trực thuộc; các tổ chức tín dụng; Kho bạc Nhà nước; Ngân hàng Phát triển Việt Nam.
+
+- Doanh nghiệp nhập khẩu xe thiết kế chở tiền khi nhập khẩu, ngoài các chứng từ quy định chung đối với hàng hoá nhập khẩu phải xuất trình cho cơ quan hải quan xác nhận của Ngân hàng Nhà nước Việt Nam về việc đáp ứng tiêu chuẩn xe thiết kế chở tiền theo quy định của Ngân hàng Nhà nước Việt Nam.
+
+- Chậm nhất là 3 tháng kể từ thời điểm hoàn thành thủ tục hải quan, doanh nghiệp nhập khẩu phải gửi cho Ngân hàng Nhà nước Việt Nam bản chụp hoá đơn bán hàng cho các đối tượng sử dụng loại xe thiết kế ch ở tiền nêu tại điểm này có xác nhận của doanh nghiệp nhập khẩu để Ngân hàng Nhà nước Việt Nam lưu, theo dõi quản lý.
+
+- Các trường hợp không đáp ứng quy định nêu trên hoặc chuyển đổi mục đích sử dụng, thay đổi đối tượng sử dụng thì phải thực hiện nộp thuế nhập khẩu theo chủng loại xe thuộc nhóm 87.03 hoặc nhóm 87.04 tương ứng với mức thuế suất thuế nhập khẩu ưu đãi quy định theo dung tích xi lanh của xe hoặc tổng trọng lượng có tải tối đa của xe ghi tại mục I phụ lục II Biểu thuế nhập khẩu ưu đãi (không tính theo thuế suất của nhóm 87.05).
+
+b.7.2) Mẫu đơn đề nghị và mẫu giấy xác nhận của ngân hàng Nhà nước Việt Nam:
+
+- Mẫu đơn đề nghị xác nhận đạt tiêu chuẩn xe thiết kế chở tiền:
+
+CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+---------------------------------
+
+ĐỀ NGHỊ XÁC NHẬN ĐẠT TIÊU CHUẨN XE THIẾT KẾ CHỞ TIỀN
+
+Số …………….
+
+Kính gửi: Ngân Hàng Nhà nước Việt Nam
+
+1. Tên đơn vị nhập khẩu: ……………………
+
+2. Địa chỉ: ……………………………….....
+
+3. Điện thoại:	 Fax
+
+4. Quyết định thành lập hoặc Giấy chứng nhận đăng ký kinh doanh số:
+
+5. Nơi cấp:	Ngày cấp:
+
+6. Mã số XNK: ….. Nơi cấp
+
+7. Công ty nhập khẩu xe thiết kế chở tiền theo Hợp đồng thương mại số ……… ngày ……… với Công ty ……………….., địa chỉ ………………………………………....
+
+8. Đặc điểm xe:
+
+9. Tài liệu kèm theo gồm:
+
+- Catalog của xe
+
+- …………………
+
+Đề nghị Ngân hàng Nhà nước Việt Nam xác nhận về chủng loại xe trên./.
+
+- Mẫu giấy xác nhận đạt tiêu chuẩn xe thiết kế chở tiền theo quy định của Ngân hàng Nhà nước Việt Nam:
+
+GIẤY XÁC NHẬN ĐẠT TIÊU CHUẨN XE THIẾT KẾ CHỞ TIỀN THEO QUY ĐỊNH CỦA NGÂN HÀNG NHÀ NƯỚC VIỆT NAM
+
+Căn cứ…………..;
+
+Căn cứ……………..;
+
+Căn cứ ý kiến chỉ đạo của Thủ tướng Chính phủ tại Công văn số 3899 /VPCP-KTTH ngày 08/6/2010 về thuế xe ô tô thiết kế chở tiền;
+
+Căn cứ Thông tư số 193/2012 /TT-BTC ngày 15/11/2012 của Bộ Tài chính ban hành Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi theo danh mục mặt hàng chịu thuế;
+
+Xét Đơn đề nghị xác nhận đạt tiêu chuẩn xe thiết kế chở tiền số…. ngày … của ……………. và hồ sơ liên quan về việc xác nhận đạt tiêu chuẩn xe thiết kế chở tiền theo quy định của Ngân hàng Nhà nước Việt Nam.
+
+NGÂN HÀNG NHÀ NƯỚ C VIỆT NAM XÁC NHẬN
+
+1. Số xe ô tô nhập khẩu sau (theo mẫu đính kèm):
+
+của....................(tên đơn vị nhập khẩu)
+
+- Địa chỉ:
+
+- Điện thoại:	Fax
+
+- Quyết định thành lập hoặc Giấy chứng nhận đăng ký kinh doanh số: ………….. Nơi cấp: ...............…………… Ngày cấp:………………….................
+
+- Mã số XNK:….. Nơi cấp…………………………………………..
+
+Đạt tiêu chuẩn xe thiết kế chở tiền do Ngân hàng Nhà nước Việt Nam quy định.
+
+2. Công ty nhập khẩu xe thiết kế chở tiền theo Hợp đồng số……. ngày……. với:
+
+Tên đơn vị sử dụng [tên đầy đủ bằng tiếng Việt, tiếng Anh và tên viết tắt (nếu có)]
+
+- Địa chỉ trụ sở chính:
+
+- Điện thoại:	Fax:
+
+- Quyết định thành lập hoặc Giấy chứng nhận đăng ký kinh doanh (nếu có)1 số:
+
+- Nơi cấp:	Ngày cấp:
+
+- Mã số XNK (nếu có):	Nơi cấp:
+
+Chậm nhất là 3 tháng kể từ thời điểm hoàn thành thủ tục hải quan, đơn vị nhập khẩu phải gửi cho Ngân hàng Nhà nước Việt Nam bản chụp hoá đơn bán hàng cho đơn vị sử dụng (bản chụp này phải có xác nhận của đơn vị sử dụng).
+
+Giấy xác nhận này gồm ……….. trang.
+
+II. DANH MỤC NHÓM MẶT HÀNG, MẶT HÀNG VÀ MỨC THUẾ SUẤT THUẾ NHẬP KHẨU ƯU ĐÃI

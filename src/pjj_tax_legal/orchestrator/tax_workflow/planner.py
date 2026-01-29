@@ -5,7 +5,7 @@ Analyzes client tax requests and suggests relevant tax domains/categories.
 Used to establish user-selected constraint boundary for downstream searches.
 
 CONSTRAINT BOUNDARIES:
-- NO MemAgent search (classification only, uses keyword detection + Llama)
+- NO MemAgent search (classification only, uses keyword detection + Gemini)
 - Input: request string (minimum 10 characters)
 - Output: suggested_categories list with confidence scores
 - User confirms these categories before any MemAgent searches happen
@@ -31,7 +31,7 @@ class RequestCategorizer(BaseAgent):
     """
     Categorizes incoming tax requests into relevant tax domains.
 
-    Uses keyword-based detection + Llama classification to suggest
+    Uses keyword-based detection + Gemini classification to suggest
     tax categories that the user will confirm before searches.
 
     CONSTRAINT BOUNDARIES:
@@ -72,7 +72,7 @@ class RequestCategorizer(BaseAgent):
         Initialize RequestCategorizer
 
         Args:
-            agent: MemAgent instance (used for Llama, not for memory search)
+            agent: Agent instance (used for Gemini LLM calls, not for memory search)
             memory_path: Path to memory directory
         """
         super().__init__(agent, memory_path)
@@ -120,14 +120,14 @@ class RequestCategorizer(BaseAgent):
             keyword_scores = self._keyword_classification(request_lower)
             logger.debug(f"Keyword classification results: {keyword_scores}")
 
-            # Step 2: Llama-based classification (for verification/nuance)
-            logger.info("Step 2: Running Llama-based classification...")
-            llama_scores = self._llama_classification(request)
-            logger.debug(f"Llama classification results: {llama_scores}")
+            # Step 2: Gemini-based classification (for verification/nuance)
+            logger.info("Step 2: Running Gemini-based classification...")
+            gemini_scores = self._gemini_classification(request)
+            logger.debug(f"Gemini classification results: {gemini_scores}")
 
             # Step 3: Combine scores (weighted average)
-            logger.info("Step 3: Combining keyword and Llama scores...")
-            combined_scores = self._combine_scores(keyword_scores, llama_scores)
+            logger.info("Step 3: Combining keyword and Gemini scores...")
+            combined_scores = self._combine_scores(keyword_scores, gemini_scores)
             logger.debug(f"Combined scores: {combined_scores}")
 
             # Step 4: Select top categories (threshold: >0.3)
@@ -173,12 +173,12 @@ class RequestCategorizer(BaseAgent):
 
             # Metadata for audit trail
             metadata = {
-                "classification_method": "keyword + Llama (weighted)",
+                "classification_method": "keyword + Gemini (weighted)",
                 "keyword_matches": {
                     cat: score for cat, score in keyword_scores.items()
                     if score > 0
                 },
-                "llama_scores": llama_scores,
+                "gemini_scores": gemini_scores,
                 "combined_scores": {
                     cat: round(score, 2)
                     for cat, score in combined_scores.items()
@@ -230,10 +230,10 @@ class RequestCategorizer(BaseAgent):
 
         return scores
 
-    def _llama_classification(self, request: str) -> Dict[str, float]:
+    def _gemini_classification(self, request: str) -> Dict[str, float]:
         """
-        Use Llama to classify request and identify relevant domains.
-        Llama responds in natural language, we extract domain mentions.
+        Use Gemini to classify request and identify relevant domains.
+        Gemini responds in natural language, we extract domain mentions.
 
         Args:
             request: Original request text
@@ -263,7 +263,9 @@ For each relevant domain, briefly explain why it applies to this request.
 List the domains in order of relevance."""
 
             logger.debug(f"Sending natural language prompt to Agent.generate_response()")
-            response = self.agent.generate_response(prompt)
+            # UPDATED: Use generate_content for raw model and extract text
+            response_obj = self.agent.generate_content(prompt)
+            response = response_obj.text if hasattr(response_obj, 'text') else str(response_obj)
             logger.debug(f"Received response from Agent (length: {len(response)})")
 
             if not response:
@@ -273,34 +275,34 @@ List the domains in order of relevance."""
 
             logger.debug(f"Raw response (first 500 chars): {response[:500]}...")
 
-            # Change 1B: Extract domains from natural language response
+            # Extract domains from natural language response
             domains_found = self._extract_domains_from_response(response)
-            logger.info(f"Llama classification found domains: {domains_found}")
+            logger.info(f"Gemini classification found domains: {domains_found}")
             return domains_found
 
         except Exception as e:
-            logger.error(f"Llama classification error: {e}", exc_info=True)
-            # Change 1C: Return error properly instead of neutral scores
+            logger.error(f"Gemini classification error: {e}", exc_info=True)
+            # Return error properly instead of neutral scores
             logger.info("Falling back to keyword-only classification")
             return {domain: 0.0 for domain in self.DOMAIN_KEYWORDS}
 
-    def _extract_domains_from_response(self, llama_response: str) -> Dict[str, float]:
+    def _extract_domains_from_response(self, gemini_response: str) -> Dict[str, float]:
         """
-        Extract domain scores from natural language Llama response.
+        Extract domain scores from natural language Gemini response.
 
-        Llama mentions domains in the response. We count mentions and
+        Gemini mentions domains in the response. We count mentions and
         normalize to 0-1 score:
         - Mentioned once = 0.7
         - Mentioned twice+ = 0.9
         - Not mentioned = 0.0
 
         Args:
-            llama_response: Natural language response from Llama
+            gemini_response: Natural language response from Gemini
 
         Returns:
             Dict mapping domain -> confidence score (0-1)
         """
-        response_lower = llama_response.lower()
+        response_lower = gemini_response.lower()
         domains_found = {}
 
         for domain in self.DOMAIN_KEYWORDS.keys():
@@ -318,24 +320,24 @@ List the domains in order of relevance."""
                 # Domain not mentioned - low relevance
                 domains_found[domain] = 0.0
 
-        logger.debug(f"Extracted domains from Llama response: {domains_found}")
+        logger.debug(f"Extracted domains from Gemini response: {domains_found}")
         return domains_found
 
     def _combine_scores(
         self,
         keyword_scores: Dict[str, float],
-        llama_scores: Dict[str, float],
+        gemini_scores: Dict[str, float],
         keyword_weight: float = 0.6,
-        llama_weight: float = 0.4
+        gemini_weight: float = 0.4
     ) -> Dict[str, float]:
         """
-        Combine keyword and Llama scores using weighted average
+        Combine keyword and Gemini scores using weighted average
 
         Args:
             keyword_scores: Scores from keyword matching
-            llama_scores: Scores from Llama classification
+            gemini_scores: Scores from Gemini classification
             keyword_weight: Weight for keyword scores (default 0.6)
-            llama_weight: Weight for Llama scores (default 0.4)
+            gemini_weight: Weight for Gemini scores (default 0.4)
 
         Returns:
             Dict mapping domain -> combined confidence score
@@ -344,10 +346,10 @@ List the domains in order of relevance."""
 
         for domain in self.DOMAIN_KEYWORDS.keys():
             kw_score = keyword_scores.get(domain, 0)
-            llama_score = llama_scores.get(domain, 0.5)
+            gemini_score = gemini_scores.get(domain, 0.5)
 
             # Weighted average
-            combined_score = (kw_score * keyword_weight) + (llama_score * llama_weight)
+            combined_score = (kw_score * keyword_weight) + (gemini_score * gemini_weight)
             combined[domain] = max(0, min(combined_score, 1.0))
 
         return combined

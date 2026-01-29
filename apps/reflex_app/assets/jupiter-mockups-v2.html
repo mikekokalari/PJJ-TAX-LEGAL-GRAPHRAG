@@ -1,0 +1,1358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jupiter UI - Differentiation Components</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+        :root {
+            --bg-page: #FCFCF9;
+            --bg-card: #FFFFFF;
+            --bg-sidebar: #F8F8F6;
+            --bg-hover: #F5F5F3;
+            --text-primary: #2D2D2D;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9CA3AF;
+            --border-light: #E8E8E8;
+            --border-medium: #D1D5DB;
+            --accent-tan: #D4A574;
+            --accent-tan-light: rgba(212, 165, 116, 0.15);
+            --accent-green: #10B981;
+            --accent-green-light: rgba(16, 185, 129, 0.15);
+            --accent-blue: #3B82F6;
+            --accent-blue-light: rgba(59, 130, 246, 0.15);
+            --accent-purple: #8B5CF6;
+            --accent-purple-light: rgba(139, 92, 246, 0.15);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: #0f0f1a;
+            color: white;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 8px;
+            background: linear-gradient(135deg, #D4A574, #E8C49A);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #9CA3AF;
+            margin-bottom: 60px;
+            font-size: 1.1rem;
+        }
+
+        .section {
+            margin-bottom: 100px;
+        }
+
+        .section-header {
+            margin-bottom: 30px;
+        }
+
+        .section-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background: var(--accent-tan);
+            color: #0f0f1a;
+            border-radius: 50%;
+            font-weight: 700;
+            font-size: 1rem;
+            margin-right: 12px;
+        }
+
+        .section-title {
+            font-size: 1.75rem;
+            color: var(--accent-tan);
+            display: inline;
+            vertical-align: middle;
+        }
+
+        .section-desc {
+            color: #9CA3AF;
+            margin-top: 12px;
+            max-width: 800px;
+            line-height: 1.7;
+        }
+
+        /* Browser Frame */
+        .browser {
+            background: #1a1a2e;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.4);
+        }
+
+        .browser-bar {
+            background: #252536;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .dot { width: 12px; height: 12px; border-radius: 50%; }
+        .dot.r { background: #ff5f57; }
+        .dot.y { background: #febc2e; }
+        .dot.g { background: #28c840; }
+
+        .url {
+            flex: 1;
+            background: #3a3a4a;
+            padding: 6px 14px;
+            border-radius: 6px;
+            color: #9CA3AF;
+            font-size: 0.85rem;
+            margin-left: 16px;
+        }
+
+        /* Jupiter UI Base */
+        .jupiter-ui {
+            background: var(--bg-page);
+            min-height: 600px;
+            display: flex;
+        }
+
+        .sidebar {
+            width: 260px;
+            background: var(--bg-sidebar);
+            border-right: 1px solid var(--border-light);
+            padding: 16px;
+            flex-shrink: 0;
+        }
+
+        .main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px;
+            position: relative;
+        }
+
+        /* Component: The Jupiter Difference Card */
+        .difference-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 32px;
+            max-width: 700px;
+            width: 100%;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+        }
+
+        .difference-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .difference-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, #D4A574, #C4956A);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+
+        .difference-title {
+            font-family: Georgia, serif;
+            font-size: 1.25rem;
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .difference-subtitle {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+        }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+
+        .comparison-col {
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        .comparison-col.generic {
+            background: #f5f5f5;
+            border: 1px solid var(--border-light);
+        }
+
+        .comparison-col.jupiter {
+            background: var(--accent-tan-light);
+            border: 1px solid var(--accent-tan);
+        }
+
+        .comparison-label {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .comparison-col.generic .comparison-label { color: var(--text-tertiary); }
+        .comparison-col.jupiter .comparison-label { color: #B8864A; }
+
+        .comparison-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 14px;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .comparison-item:last-child { margin-bottom: 0; }
+
+        .comparison-icon {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 10px;
+        }
+
+        .comparison-col.generic .comparison-icon {
+            background: #e5e5e5;
+            color: #999;
+        }
+
+        .comparison-col.jupiter .comparison-icon {
+            background: var(--accent-tan);
+            color: white;
+        }
+
+        /* Component: System Architecture Diagram */
+        .architecture-diagram {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 40px;
+            max-width: 900px;
+            width: 100%;
+        }
+
+        .arch-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .arch-title {
+            font-family: Georgia, serif;
+            font-size: 1.25rem;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .arch-subtitle {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .arch-flow {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0;
+            flex-wrap: wrap;
+        }
+
+        .arch-node {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 16px;
+        }
+
+        .arch-node-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        .arch-node-icon.question { background: var(--accent-blue-light); }
+        .arch-node-icon.database { background: var(--accent-tan-light); }
+        .arch-node-icon.human { background: var(--accent-green-light); border: 2px solid var(--accent-green); }
+        .arch-node-icon.output { background: var(--accent-purple-light); }
+
+        .arch-node-label {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+
+        .arch-node-desc {
+            font-size: 0.7rem;
+            color: var(--text-tertiary);
+            max-width: 100px;
+        }
+
+        .arch-arrow {
+            font-size: 24px;
+            color: var(--border-medium);
+            padding: 0 8px;
+        }
+
+        .arch-human-badge {
+            background: var(--accent-green);
+            color: white;
+            font-size: 0.6rem;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 10px;
+            margin-top: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Component: Privacy & Learning Panel */
+        .trust-panel {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            overflow: hidden;
+            max-width: 400px;
+            width: 100%;
+        }
+
+        .trust-header {
+            background: linear-gradient(135deg, var(--accent-tan-light), rgba(212, 165, 116, 0.05));
+            padding: 20px 24px;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .trust-title {
+            font-family: Georgia, serif;
+            font-size: 1rem;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .trust-section {
+            padding: 20px 24px;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .trust-section:last-child { border-bottom: none; }
+
+        .trust-section-title {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--text-tertiary);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 0;
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+        }
+
+        .trust-badge {
+            font-size: 0.65rem;
+            font-weight: 600;
+            padding: 3px 8px;
+            border-radius: 4px;
+            text-transform: uppercase;
+        }
+
+        .trust-badge.private {
+            background: var(--accent-green-light);
+            color: #059669;
+        }
+
+        .trust-badge.shared {
+            background: var(--accent-blue-light);
+            color: #2563EB;
+        }
+
+        .trust-badge.optional {
+            background: var(--accent-purple-light);
+            color: #7C3AED;
+        }
+
+        /* Component: Welcome Manifesto */
+        .manifesto {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .manifesto-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #D4A574, #C4956A);
+            border-radius: 50%;
+            margin: 0 auto 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+        }
+
+        .manifesto-title {
+            font-family: Georgia, serif;
+            font-size: 1.5rem;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        .manifesto-subtitle {
+            font-size: 1rem;
+            color: var(--text-secondary);
+            margin-bottom: 32px;
+        }
+
+        .manifesto-points {
+            text-align: left;
+            margin-bottom: 32px;
+        }
+
+        .manifesto-point {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            padding: 16px 0;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .manifesto-point:last-child { border-bottom: none; }
+
+        .manifesto-point-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 18px;
+        }
+
+        .manifesto-point-icon.search { background: var(--accent-tan-light); }
+        .manifesto-point-icon.human { background: var(--accent-green-light); }
+        .manifesto-point-icon.cite { background: var(--accent-blue-light); }
+        .manifesto-point-icon.learn { background: var(--accent-purple-light); }
+
+        .manifesto-point-text h4 {
+            font-family: Georgia, serif;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+
+        .manifesto-point-text p {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        .manifesto-cta {
+            background: var(--text-primary);
+            color: white;
+            border: none;
+            padding: 14px 32px;
+            border-radius: 10px;
+            font-family: Georgia, serif;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        /* Component: Interactive Onboarding Steps */
+        .onboarding-flow {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 32px;
+            max-width: 800px;
+            width: 100%;
+        }
+
+        .onboarding-header {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        .onboarding-steps {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .onboarding-step {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+            background: var(--bg-sidebar);
+            border-radius: 12px;
+            border: 1px solid var(--border-light);
+            transition: all 0.2s ease;
+        }
+
+        .onboarding-step:hover {
+            border-color: var(--accent-tan);
+            box-shadow: 0 4px 12px rgba(212, 165, 116, 0.1);
+        }
+
+        .onboarding-step.highlight {
+            background: var(--accent-green-light);
+            border-color: var(--accent-green);
+        }
+
+        .onboarding-step-num {
+            width: 36px;
+            height: 36px;
+            background: var(--text-primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 0.9rem;
+            flex-shrink: 0;
+        }
+
+        .onboarding-step.highlight .onboarding-step-num {
+            background: var(--accent-green);
+        }
+
+        .onboarding-step-content {
+            flex: 1;
+        }
+
+        .onboarding-step-title {
+            font-family: Georgia, serif;
+            font-size: 1rem;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+
+        .onboarding-step-desc {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        .onboarding-step-badge {
+            font-size: 0.65rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .onboarding-step-badge.ai {
+            background: var(--accent-tan-light);
+            color: #B8864A;
+        }
+
+        .onboarding-step-badge.you {
+            background: var(--accent-green);
+            color: white;
+        }
+
+        /* Component: System Status Dashboard */
+        .status-dashboard {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: 12px;
+            padding: 20px;
+            max-width: 320px;
+            width: 100%;
+        }
+
+        .status-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .status-title {
+            font-family: Georgia, serif;
+            font-size: 0.9rem;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .status-live {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.7rem;
+            color: var(--accent-green);
+            font-weight: 600;
+        }
+
+        .status-live-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--accent-green);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .status-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .status-item {
+            padding: 12px;
+            background: var(--bg-sidebar);
+            border-radius: 8px;
+        }
+
+        .status-item-label {
+            font-size: 0.65rem;
+            color: var(--text-tertiary);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+        }
+
+        .status-item-value {
+            font-family: Georgia, serif;
+            font-size: 1.1rem;
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .status-item-value.small {
+            font-size: 0.85rem;
+        }
+
+        .status-item-icon {
+            font-size: 0.9rem;
+            margin-right: 4px;
+        }
+
+        /* Component: Letter from Jupiter */
+        .letter {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 48px;
+            max-width: 650px;
+            width: 100%;
+            position: relative;
+        }
+
+        .letter::before {
+            content: '"';
+            position: absolute;
+            top: 24px;
+            left: 32px;
+            font-family: Georgia, serif;
+            font-size: 80px;
+            color: var(--accent-tan);
+            opacity: 0.2;
+            line-height: 1;
+        }
+
+        .letter-content {
+            font-family: Georgia, serif;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--text-primary);
+        }
+
+        .letter-content p {
+            margin-bottom: 20px;
+        }
+
+        .letter-content p:last-of-type {
+            margin-bottom: 32px;
+        }
+
+        .letter-highlight {
+            background: var(--accent-tan-light);
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+
+        .letter-signature {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border-light);
+        }
+
+        .letter-avatar {
+            width: 56px;
+            height: 56px;
+            background: linear-gradient(135deg, #D4A574, #C4956A);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+        }
+
+        .letter-sig-text {
+            font-family: Georgia, serif;
+        }
+
+        .letter-sig-name {
+            font-size: 1rem;
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        .letter-sig-role {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        .letter-dismiss {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: none;
+            border: none;
+            color: var(--text-tertiary);
+            cursor: pointer;
+            font-size: 1.2rem;
+        }
+
+        /* Divider */
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+            margin: 80px 0;
+        }
+
+        /* Highlight badge */
+        .new-badge {
+            background: var(--accent-tan);
+            color: #0f0f1a;
+            font-size: 0.6rem;
+            font-weight: 700;
+            padding: 3px 8px;
+            border-radius: 4px;
+            margin-left: 8px;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Jupiter - Differentiation Components</h1>
+        <p class="subtitle">Showing users this isn't just another AI chatbot</p>
+
+        <!-- COMPONENT 1: The Jupiter Difference Card -->
+        <div class="section">
+            <div class="section-header">
+                <span class="section-number">1</span>
+                <h2 class="section-title">The Jupiter Difference Card</h2>
+                <p class="section-desc">
+                    A side-by-side comparison that immediately communicates how Jupiter differs from generic AI.
+                    Could appear on first visit or as an expandable section on the welcome screen.
+                </p>
+            </div>
+
+            <div class="browser">
+                <div class="browser-bar">
+                    <div class="dot r"></div>
+                    <div class="dot y"></div>
+                    <div class="dot g"></div>
+                    <div class="url">localhost:3000</div>
+                </div>
+                <div class="jupiter-ui" style="justify-content: center; padding: 60px;">
+                    <div class="difference-card">
+                        <div class="difference-header">
+                            <div class="difference-icon">🪐</div>
+                            <div>
+                                <div class="difference-title">How Jupiter is Different</div>
+                                <div class="difference-subtitle">Not a general AI chatbot — a specialized tax intelligence system</div>
+                            </div>
+                        </div>
+                        <div class="comparison-grid">
+                            <div class="comparison-col generic">
+                                <div class="comparison-label">
+                                    <span>🤖</span> Generic AI (ChatGPT, Claude)
+                                </div>
+                                <div class="comparison-item">
+                                    <div class="comparison-icon">✗</div>
+                                    <span>Generates from training data — can hallucinate</span>
+                                </div>
+                                <div class="comparison-item">
+                                    <div class="comparison-icon">✗</div>
+                                    <span>No source verification — "trust me"</span>
+                                </div>
+                                <div class="comparison-item">
+                                    <div class="comparison-icon">✗</div>
+                                    <span>Generic knowledge — not KPMG-specific</span>
+                                </div>
+                                <div class="comparison-item">
+                                    <div class="comparison-icon">✗</div>
+                                    <span>Cloud-only — data leaves your network</span>
+                                </div>
+                                <div class="comparison-item">
+                                    <div class="comparison-icon">✗</div>
+                                    <span>AI decides everything — black box</span>
+                                </div>
+                            </div>
+                            <div class="comparison-col jupiter">
+                                <div class="comparison-label">
+                                    <span>🪐</span> Jupiter Tax Intelligence
+                                </div>
+                                <div class="comparison-item">
+                                    <div class="comparison-icon">✓</div>
+                                    <span><strong>Searches real databases</strong> — verified sources only</span>
+                                </div>
+                                <div class="comparison-item">
+                                    <div class="comparison-icon">✓</div>
+                                    <span><strong>Full citation trail</strong> — every claim traced to source</span>
+                                </div>
+                                <div class="comparison-item">
+                                    <div class="comparison-icon">✓</div>
+                                    <span><strong>KPMG institutional memory</strong> — learns from approved memos</span>
+                                </div>
+                                <div class="comparison-item">
+                                    <div class="comparison-icon">✓</div>
+                                    <span><strong>Local-first / air-gapped</strong> — your data stays private</span>
+                                </div>
+                                <div class="comparison-item">
+                                    <div class="comparison-icon">✓</div>
+                                    <span><strong>You control everything</strong> — approve all sources & outputs</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- COMPONENT 2: System Architecture Diagram -->
+        <div class="section">
+            <div class="section-header">
+                <span class="section-number">2</span>
+                <h2 class="section-title">System Architecture Diagram</h2>
+                <p class="section-desc">
+                    A visual flowchart showing exactly how Jupiter processes a request. Makes the "system" tangible
+                    and highlights where human decisions happen. Demystifies the workflow.
+                </p>
+            </div>
+
+            <div class="browser">
+                <div class="browser-bar">
+                    <div class="dot r"></div>
+                    <div class="dot y"></div>
+                    <div class="dot g"></div>
+                    <div class="url">localhost:3000</div>
+                </div>
+                <div class="jupiter-ui" style="justify-content: center; padding: 40px;">
+                    <div class="architecture-diagram">
+                        <div class="arch-header">
+                            <div class="arch-title">How Jupiter Processes Your Question</div>
+                            <div class="arch-subtitle">Transparent workflow with human control at every step</div>
+                        </div>
+                        <div class="arch-flow">
+                            <div class="arch-node">
+                                <div class="arch-node-icon question">❓</div>
+                                <div class="arch-node-label">Your Question</div>
+                                <div class="arch-node-desc">Tax query input</div>
+                            </div>
+                            <div class="arch-arrow">→</div>
+                            <div class="arch-node">
+                                <div class="arch-node-icon database">📄</div>
+                                <div class="arch-node-label">Past Memos</div>
+                                <div class="arch-node-desc">27 KPMG memoranda</div>
+                            </div>
+                            <div class="arch-arrow">→</div>
+                            <div class="arch-node">
+                                <div class="arch-node-icon human">👤</div>
+                                <div class="arch-node-label">You Select</div>
+                                <div class="arch-node-desc">Choose relevant sources</div>
+                                <div class="arch-human-badge">Your Decision</div>
+                            </div>
+                            <div class="arch-arrow">→</div>
+                            <div class="arch-node">
+                                <div class="arch-node-icon database">📜</div>
+                                <div class="arch-node-label">Tax Database</div>
+                                <div class="arch-node-desc">3,400+ regulations</div>
+                            </div>
+                            <div class="arch-arrow">→</div>
+                            <div class="arch-node">
+                                <div class="arch-node-icon human">👤</div>
+                                <div class="arch-node-label">You Select</div>
+                                <div class="arch-node-desc">Choose documents</div>
+                                <div class="arch-human-badge">Your Decision</div>
+                            </div>
+                            <div class="arch-arrow">→</div>
+                            <div class="arch-node">
+                                <div class="arch-node-icon output">✨</div>
+                                <div class="arch-node-label">Draft Response</div>
+                                <div class="arch-node-desc">Synthesized from YOUR selections only</div>
+                            </div>
+                            <div class="arch-arrow">→</div>
+                            <div class="arch-node">
+                                <div class="arch-node-icon human">👤</div>
+                                <div class="arch-node-label">You Approve</div>
+                                <div class="arch-node-desc">Final sign-off</div>
+                                <div class="arch-human-badge">Your Decision</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- COMPONENT 3: Letter from Jupiter -->
+        <div class="section">
+            <div class="section-header">
+                <span class="section-number">3</span>
+                <h2 class="section-title">"Letter from Jupiter" - First-Time Welcome</h2>
+                <p class="section-desc">
+                    A warm, personal introduction that explains Jupiter's philosophy in narrative form.
+                    Shows on first visit, can be dismissed. Creates emotional connection and sets expectations.
+                </p>
+            </div>
+
+            <div class="browser">
+                <div class="browser-bar">
+                    <div class="dot r"></div>
+                    <div class="dot y"></div>
+                    <div class="dot g"></div>
+                    <div class="url">localhost:3000 — First Visit</div>
+                </div>
+                <div class="jupiter-ui" style="justify-content: center; padding: 60px; background: rgba(0,0,0,0.02);">
+                    <div class="letter">
+                        <button class="letter-dismiss">×</button>
+                        <div class="letter-content">
+                            <p>Welcome to Jupiter.</p>
+                            <p>
+                                I'm not like other AI assistants. I don't guess or make things up.
+                                Instead, I <span class="letter-highlight">search real databases</span> —
+                                KPMG's past memoranda and thousands of tax regulations — and I only use
+                                sources <span class="letter-highlight">you explicitly approve</span>.
+                            </p>
+                            <p>
+                                Every response I give comes with full citations. Every claim can be traced
+                                back to a specific document. And over time, as you approve responses,
+                                I <span class="letter-highlight">learn patterns</span> that help me serve
+                                you better.
+                            </p>
+                            <p>
+                                Your data stays private. Your decisions drive everything.
+                                I'm here to assist, not to replace your judgment.
+                            </p>
+                        </div>
+                        <div class="letter-signature">
+                            <div class="letter-avatar">🪐</div>
+                            <div class="letter-sig-text">
+                                <div class="letter-sig-name">Jupiter</div>
+                                <div class="letter-sig-role">Your Tax Intelligence Partner</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- COMPONENT 4: Privacy & Learning Panel -->
+        <div class="section">
+            <div class="section-header">
+                <span class="section-number">4</span>
+                <h2 class="section-title">Privacy & Learning Panel</h2>
+                <p class="section-desc">
+                    A collapsible panel (in sidebar or settings) that clearly explains what's private vs shared,
+                    and how the learning system works. Builds trust through transparency.
+                </p>
+            </div>
+
+            <div class="browser">
+                <div class="browser-bar">
+                    <div class="dot r"></div>
+                    <div class="dot y"></div>
+                    <div class="dot g"></div>
+                    <div class="url">localhost:3000</div>
+                </div>
+                <div class="jupiter-ui">
+                    <div class="sidebar" style="width: 400px; padding: 0;">
+                        <div class="trust-panel" style="max-width: 100%; border-radius: 0; border: none;">
+                            <div class="trust-header">
+                                <div class="trust-title">🔒 Privacy & Learning</div>
+                            </div>
+                            <div class="trust-section">
+                                <div class="trust-section-title">
+                                    <span>🔐</span> What Stays Private
+                                </div>
+                                <div class="trust-item">
+                                    <span>Your queries and questions</span>
+                                    <span class="trust-badge private">Private</span>
+                                </div>
+                                <div class="trust-item">
+                                    <span>Your source selections</span>
+                                    <span class="trust-badge private">Private</span>
+                                </div>
+                                <div class="trust-item">
+                                    <span>Your conversation history</span>
+                                    <span class="trust-badge private">Private</span>
+                                </div>
+                            </div>
+                            <div class="trust-section">
+                                <div class="trust-section-title">
+                                    <span>📚</span> Shared Knowledge Base
+                                </div>
+                                <div class="trust-item">
+                                    <span>KPMG past memoranda (27)</span>
+                                    <span class="trust-badge shared">Team Resource</span>
+                                </div>
+                                <div class="trust-item">
+                                    <span>Tax regulations (3,400+)</span>
+                                    <span class="trust-badge shared">Team Resource</span>
+                                </div>
+                            </div>
+                            <div class="trust-section">
+                                <div class="trust-section-title">
+                                    <span>🧠</span> How Learning Works
+                                </div>
+                                <div class="trust-item">
+                                    <span>Approved responses can train patterns</span>
+                                    <span class="trust-badge optional">Opt-in</span>
+                                </div>
+                                <div style="font-size: 0.8rem; color: var(--text-secondary); margin-top: 12px; padding: 12px; background: var(--bg-sidebar); border-radius: 8px;">
+                                    When you approve a response, Jupiter can learn from it to improve future suggestions.
+                                    This is entirely optional and anonymized.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="main">
+                        <div style="color: var(--text-secondary); font-size: 0.9rem;">← Panel visible in sidebar</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- COMPONENT 5: Welcome Manifesto -->
+        <div class="section">
+            <div class="section-header">
+                <span class="section-number">5</span>
+                <h2 class="section-title">Welcome Manifesto Card</h2>
+                <p class="section-desc">
+                    A clean, scannable card that replaces or augments the "Good afternoon" welcome.
+                    Shows Jupiter's core principles with icons. Acts as quick reference even for returning users.
+                </p>
+            </div>
+
+            <div class="browser">
+                <div class="browser-bar">
+                    <div class="dot r"></div>
+                    <div class="dot y"></div>
+                    <div class="dot g"></div>
+                    <div class="url">localhost:3000</div>
+                </div>
+                <div class="jupiter-ui" style="justify-content: center; padding: 40px;">
+                    <div class="manifesto">
+                        <div class="manifesto-icon">🪐</div>
+                        <div class="manifesto-title">Welcome to Jupiter</div>
+                        <div class="manifesto-subtitle">Your tax intelligence partner — not a chatbot</div>
+
+                        <div class="manifesto-points">
+                            <div class="manifesto-point">
+                                <div class="manifesto-point-icon search">🔍</div>
+                                <div class="manifesto-point-text">
+                                    <h4>I search, not generate</h4>
+                                    <p>Real databases with 27 past memos + 3,400 tax regulations</p>
+                                </div>
+                            </div>
+                            <div class="manifesto-point">
+                                <div class="manifesto-point-icon human">👤</div>
+                                <div class="manifesto-point-text">
+                                    <h4>You control everything</h4>
+                                    <p>Every source I use must be approved by you first</p>
+                                </div>
+                            </div>
+                            <div class="manifesto-point">
+                                <div class="manifesto-point-icon cite">📎</div>
+                                <div class="manifesto-point-text">
+                                    <h4>Full citation trail</h4>
+                                    <p>Every claim traceable to a specific source document</p>
+                                </div>
+                            </div>
+                            <div class="manifesto-point">
+                                <div class="manifesto-point-icon learn">🧠</div>
+                                <div class="manifesto-point-text">
+                                    <h4>I learn from your team</h4>
+                                    <p>Approved responses improve future suggestions</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="manifesto-cta">Start a Query</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- COMPONENT 6: Interactive Onboarding Flow -->
+        <div class="section">
+            <div class="section-header">
+                <span class="section-number">6</span>
+                <h2 class="section-title">Interactive Onboarding Flow</h2>
+                <p class="section-desc">
+                    A step-by-step walkthrough that users can click through. Shows exactly what happens
+                    at each stage and highlights where THEY make decisions vs where AI assists.
+                </p>
+            </div>
+
+            <div class="browser">
+                <div class="browser-bar">
+                    <div class="dot r"></div>
+                    <div class="dot y"></div>
+                    <div class="dot g"></div>
+                    <div class="url">localhost:3000/onboarding</div>
+                </div>
+                <div class="jupiter-ui" style="justify-content: center; padding: 40px;">
+                    <div class="onboarding-flow">
+                        <div class="onboarding-header">
+                            <div style="font-family: Georgia, serif; font-size: 1.25rem; color: var(--text-primary); margin-bottom: 8px;">
+                                How Jupiter Works
+                            </div>
+                            <div style="font-size: 0.9rem; color: var(--text-secondary);">
+                                A transparent 5-step workflow where you're in control
+                            </div>
+                        </div>
+                        <div class="onboarding-steps">
+                            <div class="onboarding-step">
+                                <div class="onboarding-step-num">1</div>
+                                <div class="onboarding-step-content">
+                                    <div class="onboarding-step-title">You ask a tax question</div>
+                                    <div class="onboarding-step-desc">Describe your tax scenario or question in plain language</div>
+                                </div>
+                                <span class="onboarding-step-badge you">You</span>
+                            </div>
+                            <div class="onboarding-step">
+                                <div class="onboarding-step-num">2</div>
+                                <div class="onboarding-step-content">
+                                    <div class="onboarding-step-title">Jupiter identifies categories</div>
+                                    <div class="onboarding-step-desc">AI suggests relevant tax areas (Transfer Pricing, VAT, etc.)</div>
+                                </div>
+                                <span class="onboarding-step-badge ai">AI</span>
+                            </div>
+                            <div class="onboarding-step highlight">
+                                <div class="onboarding-step-num">3</div>
+                                <div class="onboarding-step-content">
+                                    <div class="onboarding-step-title">You select past memoranda</div>
+                                    <div class="onboarding-step-desc">Choose which KPMG past responses should inform your answer</div>
+                                </div>
+                                <span class="onboarding-step-badge you">You Decide</span>
+                            </div>
+                            <div class="onboarding-step highlight">
+                                <div class="onboarding-step-num">4</div>
+                                <div class="onboarding-step-content">
+                                    <div class="onboarding-step-title">You select regulations</div>
+                                    <div class="onboarding-step-desc">Choose which tax laws and circulars to cite</div>
+                                </div>
+                                <span class="onboarding-step-badge you">You Decide</span>
+                            </div>
+                            <div class="onboarding-step">
+                                <div class="onboarding-step-num">5</div>
+                                <div class="onboarding-step-content">
+                                    <div class="onboarding-step-title">Jupiter synthesizes response</div>
+                                    <div class="onboarding-step-desc">AI creates a draft using ONLY your approved sources</div>
+                                </div>
+                                <span class="onboarding-step-badge ai">AI</span>
+                            </div>
+                            <div class="onboarding-step highlight">
+                                <div class="onboarding-step-num">6</div>
+                                <div class="onboarding-step-content">
+                                    <div class="onboarding-step-title">You approve final response</div>
+                                    <div class="onboarding-step-desc">Review, edit, and sign off before anything is saved</div>
+                                </div>
+                                <span class="onboarding-step-badge you">You Approve</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- COMPONENT 7: System Status Dashboard -->
+        <div class="section">
+            <div class="section-header">
+                <span class="section-number">7</span>
+                <h2 class="section-title">System Status Dashboard</h2>
+                <p class="section-desc">
+                    A compact dashboard showing real system stats. Makes the "system" feel real and alive.
+                    Could live in sidebar footer or as a collapsible panel.
+                </p>
+            </div>
+
+            <div class="browser">
+                <div class="browser-bar">
+                    <div class="dot r"></div>
+                    <div class="dot y"></div>
+                    <div class="dot g"></div>
+                    <div class="url">localhost:3000</div>
+                </div>
+                <div class="jupiter-ui">
+                    <div class="sidebar" style="display: flex; flex-direction: column;">
+                        <div style="flex: 1;"></div>
+                        <div class="status-dashboard" style="max-width: 100%;">
+                            <div class="status-header">
+                                <div class="status-title">
+                                    <span>📊</span> System Status
+                                </div>
+                                <div class="status-live">
+                                    <div class="status-live-dot"></div>
+                                    Connected
+                                </div>
+                            </div>
+                            <div class="status-grid">
+                                <div class="status-item">
+                                    <div class="status-item-label">Past Memos</div>
+                                    <div class="status-item-value">
+                                        <span class="status-item-icon">📄</span>27
+                                    </div>
+                                </div>
+                                <div class="status-item">
+                                    <div class="status-item-label">Regulations</div>
+                                    <div class="status-item-value">
+                                        <span class="status-item-icon">📜</span>3,412
+                                    </div>
+                                </div>
+                                <div class="status-item">
+                                    <div class="status-item-label">Approved</div>
+                                    <div class="status-item-value">
+                                        <span class="status-item-icon">✓</span>47
+                                    </div>
+                                </div>
+                                <div class="status-item">
+                                    <div class="status-item-label">Privacy</div>
+                                    <div class="status-item-value small">
+                                        <span class="status-item-icon">🔒</span>Local
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="main">
+                        <div style="color: var(--text-secondary); font-size: 0.9rem;">← Dashboard in sidebar footer</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- Summary -->
+        <div class="section" style="text-align: center;">
+            <h2 style="color: var(--accent-tan); margin-bottom: 24px;">Recommended Implementation</h2>
+            <p style="color: #9CA3AF; max-width: 700px; margin: 0 auto 40px;">
+                These components work together to communicate Jupiter's unique value.
+                Start with the <strong>Letter from Jupiter</strong> for first-time users,
+                then add the <strong>Manifesto Card</strong> as a persistent welcome state.
+            </p>
+            <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
+                <div style="background: rgba(212,165,116,0.1); padding: 20px 28px; border-radius: 12px; border: 1px solid rgba(212,165,116,0.3);">
+                    <div style="font-size: 1.5rem; margin-bottom: 6px;">🥇</div>
+                    <div style="font-weight: 600; font-size: 0.9rem;">Letter from Jupiter</div>
+                    <div style="font-size: 0.75rem; color: #9CA3AF;">First-time emotional hook</div>
+                </div>
+                <div style="background: rgba(212,165,116,0.1); padding: 20px 28px; border-radius: 12px; border: 1px solid rgba(212,165,116,0.3);">
+                    <div style="font-size: 1.5rem; margin-bottom: 6px;">🥈</div>
+                    <div style="font-weight: 600; font-size: 0.9rem;">Welcome Manifesto</div>
+                    <div style="font-size: 0.75rem; color: #9CA3AF;">Scannable principles</div>
+                </div>
+                <div style="background: rgba(255,255,255,0.05); padding: 20px 28px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);">
+                    <div style="font-size: 1.5rem; margin-bottom: 6px;">🥉</div>
+                    <div style="font-weight: 600; font-size: 0.9rem;">Difference Card</div>
+                    <div style="font-size: 0.75rem; color: #9CA3AF;">Clear comparison</div>
+                </div>
+                <div style="background: rgba(255,255,255,0.05); padding: 20px 28px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.1);">
+                    <div style="font-size: 1.5rem; margin-bottom: 6px;">4️⃣</div>
+                    <div style="font-weight: 600; font-size: 0.9rem;">System Status</div>
+                    <div style="font-size: 0.75rem; color: #9CA3AF;">Makes it feel real</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

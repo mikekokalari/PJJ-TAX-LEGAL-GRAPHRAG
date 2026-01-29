@@ -1,0 +1,680 @@
+/* ============================================================================
+   JUPITER LANDING PAGE - CSS Animations & Styles
+   ============================================================================ */
+
+/* ==========================================================================
+   CSS CUSTOM PROPERTIES (Jupiter Theme)
+   ========================================================================== */
+:root {
+  /* Grey/Neutral Core Colors */
+  --jupiter-orange: #6B6B6B;
+  --jupiter-orange-deep: #4A4A4A;
+  --jupiter-tan: #9CA3AF;
+  --jupiter-cream: #F5F5F3;
+  --jupiter-brown: #5C5C5C;
+  --jupiter-rust: #707070;
+
+  /* Glow/Atmosphere Effects */
+  --jupiter-glow: rgba(156, 163, 175, 0.5);
+  --jupiter-glow-inner: rgba(156, 163, 175, 0.6);
+  --jupiter-glow-outer: rgba(74, 74, 74, 0.3);
+  --jupiter-haze: rgba(107, 107, 107, 0.15);
+
+  /* Dark Background */
+  --bg-dark: #030712;
+  --bg-darker: #010409;
+
+  /* Animation Durations */
+  --sphere-rotation-duration: 40s;
+  --core-glow-duration: 8s;
+  --grid-pan-duration: 30s;
+  --ring-pulse-duration: 4s;
+}
+
+/* ==========================================================================
+   KEYFRAME ANIMATIONS
+   ========================================================================== */
+
+/* Sphere Rotation - slow continuous 3D rotation */
+@keyframes sphere-rotate {
+  from {
+    transform: rotateY(0deg) rotateX(-15deg);
+  }
+  to {
+    transform: rotateY(360deg) rotateX(-15deg);
+  }
+}
+
+/* Core Glow Pulsation */
+@keyframes core-glow {
+  0%, 100% {
+    box-shadow:
+      0 0 60px var(--jupiter-glow-inner),
+      0 0 120px var(--jupiter-glow-outer),
+      inset 0 0 60px var(--jupiter-glow-inner);
+    opacity: 0.7;
+  }
+  50% {
+    box-shadow:
+      0 0 100px var(--jupiter-glow-inner),
+      0 0 200px var(--jupiter-glow-outer),
+      inset 0 0 80px var(--jupiter-glow-inner);
+    opacity: 1;
+  }
+}
+
+/* Background Grid Pan */
+@keyframes grid-pan {
+  0% {
+    transform: translate(0, 0);
+  }
+  100% {
+    transform: translate(-50px, -50px);
+  }
+}
+
+/* Fade In Up - for content entrance */
+@keyframes fade-in-up {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Ring Pulse - wireframe ring glow variation */
+@keyframes ring-pulse {
+  0%, 100% {
+    opacity: 0.4;
+    filter: drop-shadow(0 0 2px var(--jupiter-tan));
+  }
+  50% {
+    opacity: 0.7;
+    filter: drop-shadow(0 0 6px var(--jupiter-tan));
+  }
+}
+
+/* Haze Drift - atmospheric movement */
+@keyframes haze-drift {
+  0%, 100% {
+    opacity: 0.15;
+    transform: scale(1) translate(0, 0);
+  }
+  33% {
+    opacity: 0.2;
+    transform: scale(1.02) translate(5px, -5px);
+  }
+  66% {
+    opacity: 0.18;
+    transform: scale(0.98) translate(-5px, 5px);
+  }
+}
+
+/* Gradient Shift - for background color animation */
+@keyframes gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Float Animation - subtle float for cards */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* ==========================================================================
+   LANDING PAGE CONTAINER
+   ========================================================================== */
+
+.landing-container {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--bg-darker) 0%, var(--bg-dark) 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ==========================================================================
+   BACKGROUND LAYERS
+   ========================================================================== */
+
+/* Panning Grid Background */
+.panning-grid {
+  position: absolute;
+  inset: -100px;
+  background-image:
+    linear-gradient(rgba(156, 163, 175, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(156, 163, 175, 0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+  animation: grid-pan var(--grid-pan-duration) linear infinite;
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+/* Volumetric Haze */
+.volumetric-haze {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 80% 60% at 50% 50%,
+    var(--jupiter-haze) 0%,
+    transparent 70%
+  );
+  filter: blur(80px);
+  animation: haze-drift 20s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Vignette Overlay */
+.vignette-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 70% 70% at 50% 50%,
+    transparent 0%,
+    rgba(0, 0, 0, 0.4) 100%
+  );
+  pointer-events: none;
+}
+
+/* Noise Texture */
+.noise-overlay {
+  position: absolute;
+  inset: 0;
+  opacity: 0.03;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+}
+
+/* ==========================================================================
+   JUPITER SPHERE
+   ========================================================================== */
+
+.jupiter-sphere-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 95vmin;
+  height: 95vmin;
+  max-width: 1000px;
+  max-height: 1000px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Core Glow - Multi-colored Jupiter atmosphere */
+.jupiter-core {
+  position: absolute;
+  width: 55%;
+  height: 55%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 30% 30%, rgba(245, 222, 179, 0.4) 0%, transparent 40%),
+    radial-gradient(circle at 70% 60%, rgba(107, 107, 107, 0.3) 0%, transparent 35%),
+    radial-gradient(circle at 50% 50%, rgba(156, 163, 175, 0.25) 0%, rgba(74, 74, 74, 0.1) 50%, transparent 70%);
+  filter: blur(50px);
+  animation: core-glow var(--core-glow-duration) ease-in-out infinite;
+}
+
+/* Wireframe Container - LARGER */
+.wireframe-container {
+  position: relative;
+  width: 75%;
+  height: 75%;
+  transform-style: preserve-3d;
+  animation: sphere-rotate var(--sphere-rotation-duration) linear infinite;
+  will-change: transform;
+}
+
+/* Individual Wireframe Rings - Base styles */
+.wireframe-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 50%;
+  opacity: 0.6;
+  animation: ring-pulse var(--ring-pulse-duration) ease-in-out infinite;
+}
+
+/* Longitude Rings (Vertical) - VARIED COLORS */
+.wireframe-ring.longitude {
+  width: 100%;
+  height: 100%;
+  transform: translate(-50%, -50%) rotateY(var(--rotate-y, 0deg));
+}
+
+.wireframe-ring.longitude-1 {
+  --rotate-y: 0deg;
+  border: 2px solid var(--jupiter-tan);
+  animation-delay: 0s;
+}
+.wireframe-ring.longitude-2 {
+  --rotate-y: 30deg;
+  border: 1.5px solid var(--jupiter-orange);
+  animation-delay: 0.3s;
+}
+.wireframe-ring.longitude-3 {
+  --rotate-y: 60deg;
+  border: 2px solid var(--jupiter-cream);
+  animation-delay: 0.6s;
+}
+.wireframe-ring.longitude-4 {
+  --rotate-y: 90deg;
+  border: 1.5px solid var(--jupiter-rust);
+  animation-delay: 0.9s;
+}
+.wireframe-ring.longitude-5 {
+  --rotate-y: 120deg;
+  border: 2px solid var(--jupiter-brown);
+  animation-delay: 1.2s;
+}
+.wireframe-ring.longitude-6 {
+  --rotate-y: 150deg;
+  border: 1.5px solid var(--jupiter-orange-deep);
+  animation-delay: 1.5s;
+}
+
+/* Latitude Rings (Horizontal) - VARIED COLORS */
+.wireframe-ring.latitude {
+  transform: translate(-50%, -50%) rotateX(90deg) translateZ(var(--translate-z, 0));
+  width: calc(100% * var(--scale, 1));
+  height: calc(100% * var(--scale, 1));
+}
+
+.wireframe-ring.latitude-1 {
+  --translate-z: 0;
+  --scale: 1;
+  border: 2.5px solid var(--jupiter-tan);
+  animation-delay: 0.2s;
+}
+.wireframe-ring.latitude-2 {
+  --translate-z: 150px;
+  --scale: 0.72;
+  border: 2px solid var(--jupiter-cream);
+  animation-delay: 0.5s;
+}
+.wireframe-ring.latitude-3 {
+  --translate-z: -150px;
+  --scale: 0.72;
+  border: 2px solid var(--jupiter-orange);
+  animation-delay: 0.8s;
+}
+.wireframe-ring.latitude-4 {
+  --translate-z: 260px;
+  --scale: 0.42;
+  border: 1.5px solid var(--jupiter-rust);
+  animation-delay: 1.1s;
+}
+.wireframe-ring.latitude-5 {
+  --translate-z: -260px;
+  --scale: 0.42;
+  border: 1.5px solid var(--jupiter-brown);
+  animation-delay: 1.4s;
+}
+
+/* Atmosphere Haze (outer glow) - LARGER & MULTI-COLOR */
+.jupiter-atmosphere {
+  position: absolute;
+  width: 85%;
+  height: 85%;
+  border-radius: 50%;
+  background:
+    radial-gradient(ellipse 100% 100% at 50% 50%, transparent 45%, rgba(156, 163, 175, 0.08) 55%, transparent 70%),
+    radial-gradient(ellipse 80% 120% at 30% 40%, rgba(245, 222, 179, 0.06) 0%, transparent 50%),
+    radial-gradient(ellipse 80% 120% at 70% 60%, rgba(107, 107, 107, 0.06) 0%, transparent 50%);
+  filter: blur(40px);
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   HERO CONTENT
+   ========================================================================== */
+
+.hero-content {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+  animation: fade-in-up 0.8s ease-out forwards;
+}
+
+.hero-glass {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(156, 163, 175, 0.1);
+  border-radius: 1.5rem;
+  padding: 3rem 4rem;
+  box-shadow:
+    0 25px 50px -12px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.hero-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 4.5rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--jupiter-cream) 0%, var(--jupiter-orange) 50%, var(--jupiter-rust) 100%);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: gradient-shift 8s ease infinite;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.02em;
+}
+
+.hero-subtitle {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 2rem;
+  max-width: 500px;
+}
+
+/* ==========================================================================
+   BUTTONS
+   ========================================================================== */
+
+.btn-jupiter-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.875rem 2rem;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #030712;
+  background: linear-gradient(135deg, var(--jupiter-tan) 0%, var(--jupiter-orange) 100%);
+  border: none;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(156, 163, 175, 0.3);
+}
+
+.btn-jupiter-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(156, 163, 175, 0.4);
+}
+
+.btn-jupiter-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.875rem 2rem;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--jupiter-tan);
+  background: transparent;
+  border: 1px solid rgba(156, 163, 175, 0.3);
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-jupiter-ghost:hover {
+  background: rgba(156, 163, 175, 0.1);
+  border-color: rgba(156, 163, 175, 0.5);
+}
+
+/* ==========================================================================
+   FEATURE CARDS
+   ========================================================================== */
+
+.features-container {
+  position: absolute;
+  bottom: 3rem;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0 2rem;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  animation: fade-in-up 0.8s ease-out 0.3s forwards;
+  opacity: 0;
+}
+
+.feature-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 1.5rem 1.25rem;
+  width: 200px;
+  min-height: 140px;
+  background: rgba(10, 10, 10, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 1rem;
+  transition: all 0.4s ease;
+  overflow: hidden;
+}
+
+/* Glowing border effect */
+.feature-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    135deg,
+    rgba(156, 163, 175, 0.3) 0%,
+    rgba(107, 107, 107, 0.1) 50%,
+    rgba(156, 163, 175, 0.3) 100%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  transition: all 0.4s ease;
+}
+
+/* Animated glow on hover */
+.feature-card::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  background: conic-gradient(
+    from var(--glow-angle, 0deg),
+    transparent 0deg,
+    var(--jupiter-tan) 60deg,
+    var(--jupiter-orange) 120deg,
+    transparent 180deg
+  );
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: -1;
+  filter: blur(8px);
+}
+
+.feature-card:hover::after {
+  opacity: 0.6;
+  animation: glow-rotate 3s linear infinite;
+}
+
+.feature-card:hover::before {
+  background: linear-gradient(
+    135deg,
+    rgba(156, 163, 175, 0.6) 0%,
+    rgba(107, 107, 107, 0.4) 50%,
+    rgba(156, 163, 175, 0.6) 100%
+  );
+}
+
+.feature-card:hover {
+  background: rgba(20, 20, 20, 0.8);
+  transform: translateY(-6px);
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.4),
+    0 0 30px rgba(156, 163, 175, 0.15);
+}
+
+@keyframes glow-rotate {
+  from {
+    --glow-angle: 0deg;
+  }
+  to {
+    --glow-angle: 360deg;
+  }
+}
+
+/* Register custom property for animation */
+@property --glow-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.feature-icon {
+  width: 3rem;
+  height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+  background: linear-gradient(135deg, var(--jupiter-orange-deep) 0%, var(--jupiter-orange) 100%);
+  border-radius: 0.75rem;
+  color: white;
+  box-shadow: 0 4px 12px rgba(107, 107, 107, 0.3);
+}
+
+.feature-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 0.25rem;
+}
+
+.feature-desc {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.4;
+}
+
+/* ==========================================================================
+   RESPONSIVE ADJUSTMENTS
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .jupiter-sphere-container {
+    width: 500px;
+    height: 500px;
+  }
+
+  .wireframe-container {
+    width: 350px;
+    height: 350px;
+  }
+
+  .jupiter-core {
+    width: 250px;
+    height: 250px;
+  }
+
+  .jupiter-atmosphere {
+    width: 420px;
+    height: 420px;
+  }
+
+  .hero-title {
+    font-size: 3.5rem;
+  }
+
+  .features-container {
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 600px;
+  }
+
+  .feature-card {
+    min-width: 150px;
+  }
+}
+
+@media (max-width: 640px) {
+  .jupiter-sphere-container {
+    width: 350px;
+    height: 350px;
+  }
+
+  .wireframe-container {
+    width: 250px;
+    height: 250px;
+  }
+
+  .jupiter-core {
+    width: 180px;
+    height: 180px;
+  }
+
+  .jupiter-atmosphere {
+    width: 300px;
+    height: 300px;
+  }
+
+  .hero-glass {
+    padding: 2rem;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .features-container {
+    gap: 1rem;
+    padding: 0 1rem;
+  }
+
+  .feature-card {
+    min-width: 140px;
+    padding: 1rem;
+  }
+}

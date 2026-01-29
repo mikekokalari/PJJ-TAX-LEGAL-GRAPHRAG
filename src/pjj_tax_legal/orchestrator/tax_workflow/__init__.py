@@ -1,23 +1,18 @@
 """
 Tax/Legal Workflow Module - Project Jupiter Phase 2
 
-Specialized agents for tax advice workflow using Vanilla MemAgent Pattern:
-- RequestCategorizer: Classify tax requests into domains using Llama
-- TaxResponseSearcher: Search past approved responses via MemAgent
-- FileRecommender: Search tax database documents via MemAgent
-- TaxResponseCompiler: Synthesize KPMG-format responses using Llama
-- CitationTracker: Embed and track citations
+Specialized agents for tax advice workflow using Hybrid Search + Gemini:
+- RequestCategorizer: Classify tax requests into domains using keyword + Gemini
+- TaxResponseSearcher: Hybrid search (deterministic file I/O + Gemini keyword extraction)
+- FileRecommender: Hybrid search of tax database documents
+- TaxResponseCompiler: Synthesize KPMG-format responses using Gemini
+- CitationTracker: Embed and track citations using Gemini
 (DocumentVerifier removed - human does manual verification)
 
-DUAL-LLM ARCHITECTURE:
-- MemAgent (via Agent.chat()): Navigates filesystem and reads memory
-  - Performs intelligent LLM-driven file discovery
-  - Accesses past_responses/ and tax_database/ directories
-  - Returns natural language descriptions of findings
-- Gemini (via Google Gemini API): Performs reasoning and synthesis
-  - Takes MemAgent findings and synthesizes responses
-  - Applies domain expertise for tax/legal advice
-  - Enforces constraint boundaries
+LLM BACKEND: Google Gemini (gemini-pro-latest) via Vertex AI
+- All LLM calls route through Agent class which uses Gemini
+- Hybrid search combines deterministic file I/O with Gemini semantic understanding
+- Streaming enabled for large outputs
 """
 
 __version__ = "1.0.0"

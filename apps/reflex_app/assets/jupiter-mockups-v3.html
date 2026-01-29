@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jupiter UI - Refined Components v3</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+        /* Jupiter Theme Design Tokens */
+        :root {
+            --bg-page: #FCFCF9;
+            --bg-card: #FFFFFF;
+            --bg-sidebar: #F8F8F6;
+            --bg-hover: #F5F5F3;
+            --text-primary: #2D2D2D;
+            --text-secondary: #6B6B6B;
+            --text-tertiary: #9CA3AF;
+            --border-light: #E8E8E8;
+            --border-medium: #D1D5DB;
+            --color-success: #22C55E;
+            --color-success-light: #DCFCE7;
+            --color-info: #3B82F6;
+            --color-info-light: #DBEAFE;
+            --color-warning: #F59E0B;
+            --color-warning-light: #FEF3C7;
+            --color-purple: #8B5CF6;
+            --color-purple-light: #EDE9FE;
+            --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.03);
+            --shadow-md: 0 1px 3px rgba(0, 0, 0, 0.04);
+            --shadow-lg: 0 2px 8px rgba(0, 0, 0, 0.05);
+            --font-family: 'Inter', -apple-system, sans-serif;
+            --font-family-serif: Georgia, 'Times New Roman', serif;
+            --radius-sm: 0.375rem;
+            --radius-md: 0.5rem;
+            --radius-lg: 0.75rem;
+            --radius-xl: 1rem;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: var(--font-family);
+            background: #1a1a2e;
+            color: white;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 24px;
+        }
+
+        h1 {
+            text-align: center;
+            font-family: var(--font-family-serif);
+            font-size: 2.25rem;
+            font-weight: 400;
+            margin-bottom: 8px;
+            color: #E8E8E8;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #9CA3AF;
+            margin-bottom: 80px;
+            font-size: 1rem;
+        }
+
+        .section {
+            margin-bottom: 100px;
+        }
+
+        .section-header {
+            margin-bottom: 32px;
+        }
+
+        .section-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            background: var(--text-primary);
+            color: white;
+            border-radius: 50%;
+            font-weight: 600;
+            font-size: 0.875rem;
+            margin-right: 12px;
+        }
+
+        .section-title {
+            font-family: var(--font-family-serif);
+            font-size: 1.5rem;
+            color: #E8E8E8;
+            display: inline;
+            vertical-align: middle;
+            font-weight: 400;
+        }
+
+        .section-desc {
+            color: #9CA3AF;
+            margin-top: 12px;
+            max-width: 700px;
+            line-height: 1.7;
+            font-size: 0.9rem;
+        }
+
+        /* Browser Frame - Jupiter Light Theme */
+        .browser {
+            background: var(--bg-page);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+        }
+
+        .browser-bar {
+            background: #E8E8E8;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .dot { width: 12px; height: 12px; border-radius: 50%; }
+        .dot.r { background: #ff5f57; }
+        .dot.y { background: #febc2e; }
+        .dot.g { background: #28c840; }
+
+        .url {
+            flex: 1;
+            background: white;
+            padding: 6px 14px;
+            border-radius: 6px;
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+            margin-left: 16px;
+            border: 1px solid var(--border-light);
+        }
+
+        /* Jupiter UI Container */
+        .jupiter-ui {
+            background: var(--bg-page);
+            min-height: 500px;
+            display: flex;
+        }
+
+        .sidebar-area {
+            width: 280px;
+            background: var(--bg-sidebar);
+            border-right: 1px solid var(--border-light);
+            padding: 20px 16px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .main-area {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        /* ==========================================================================
+           COMPONENT 1: Privacy & Learning Panel (Reworked)
+           ========================================================================== */
+
+        .privacy-panel {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            width: 100%;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .privacy-header {
+            padding: 16px 20px;
+            border-bottom: 1px solid var(--border-light);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .privacy-header-icon {
+            width: 32px;
+            height: 32px;
+            background: var(--bg-sidebar);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+        }
+
+        .privacy-header-text {
+            font-family: var(--font-family-serif);
+            font-size: 0.9rem;
+            color: var(--text-primary);
+            font-weight: 400;
+        }
+
+        .privacy-section {
+            padding: 16px 20px;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .privacy-section:last-child {
+            border-bottom: none;
+        }
+
+        .privacy-section-label {
+            font-size: 0.65rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--text-tertiary);
+            margin-bottom: 12px;
+        }
+
+        .privacy-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 0;
+        }
+
+        .privacy-item-text {
+            font-family: var(--font-family-serif);
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        .privacy-badge {
+            font-size: 0.6rem;
+            font-weight: 600;
+            padding: 3px 8px;
+            border-radius: var(--radius-sm);
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+
+        .privacy-badge.private {
+            background: var(--color-success-light);
+            color: #059669;
+        }
+
+        .privacy-badge.team {
+            background: var(--color-info-light);
+            color: #2563EB;
+        }
+
+        .privacy-badge.optional {
+            background: var(--color-purple-light);
+            color: #7C3AED;
+        }
+
+        .privacy-note {
+            margin-top: 12px;
+            padding: 12px;
+            background: var(--bg-sidebar);
+            border-radius: var(--radius-md);
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            line-height: 1.5;
+            font-family: var(--font-family-serif);
+        }
+
+        /* ==========================================================================
+           COMPONENT 2: System Status Dashboard (Reworked)
+           ========================================================================== */
+
+        .status-panel {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg);
+            padding: 16px;
+            width: 100%;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .status-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border-light);
+            margin-bottom: 16px;
+        }
+
+        .status-title {
+            font-family: var(--font-family-serif);
+            font-size: 0.85rem;
+            color: var(--text-primary);
+            font-weight: 400;
+        }
+
+        .status-live {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.7rem;
+            color: var(--color-success);
+            font-weight: 500;
+        }
+
+        .status-live-dot {
+            width: 6px;
+            height: 6px;
+            background: var(--color-success);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .status-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .status-item {
+            padding: 10px 12px;
+            background: var(--bg-sidebar);
+            border-radius: var(--radius-md);
+        }
+
+        .status-item-label {
+            font-size: 0.6rem;
+            color: var(--text-tertiary);
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            margin-bottom: 4px;
+        }
+
+        .status-item-value {
+            font-family: var(--font-family-serif);
+            font-size: 1rem;
+            color: var(--text-primary);
+            font-weight: 400;
+        }
+
+        /* ==========================================================================
+           COMPONENT 3: Project Isolation (NEW)
+           ========================================================================== */
+
+        .project-isolation {
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-xl);
+            padding: 32px;
+            max-width: 700px;
+            width: 100%;
+            box-shadow: var(--shadow-md);
+        }
+
+        .project-header {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        .project-header-title {
+            font-family: var(--font-family-serif);
+            font-size: 1.25rem;
+            color: var(--text-primary);
+            font-weight: 400;
+            margin-bottom: 6px;
+        }
+
+        .project-header-subtitle {
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+        }
+
+        .project-visual {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .project-card {
+            flex: 1;
+            padding: 20px;
+            background: var(--bg-sidebar);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg);
+            text-align: center;
+            transition: all 0.2s ease;
+        }
+
+        .project-card.active {
+            border-color: var(--text-primary);
+            box-shadow: var(--shadow-md);
+            background: var(--bg-card);
+        }
+
+        .project-card.inactive {
+            opacity: 0.5;
+        }
+
+        .project-icon {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 12px;
+            background: var(--bg-card);
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+
+        .project-card.active .project-icon {
+            background: var(--bg-sidebar);
+        }
+
+        .project-name {
+            font-family: var(--font-family-serif);
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            font-weight: 400;
+            margin-bottom: 4px;
+        }
+
+        .project-client {
+            font-size: 0.75rem;
+            color: var(--text-tertiary);
+        }
+
+        .project-badge {
+            display: inline-block;
+            margin-top: 10px;
+            font-size: 0.6rem;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: var(--radius-sm);
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+        }
+
+        .project-badge.current {
+            background: var(--text-primary);
+            color: white;
+        }
+
+        .project-badge.isolated {
+            background: var(--bg-hover);
+            color: var(--text-tertiary);
+            border: 1px solid var(--border-light);
+        }
+
+        .project-divider {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-tertiary);
+        }
+
+        .project-divider-line {
+            width: 1px;
+            height: 40px;
+            background: var(--border-medium);
+        }
+
+        .project-divider-icon {
+            width: 32px;
+            height: 32px;
+            background: var(--bg-sidebar);
+            border: 1px solid var(--border-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+        }
+
+        .project-explanation {
+            background: var(--bg-sidebar);
+            border-radius: var(--radius-lg);
+            padding: 20px;
+        }
+
+        .project-explanation-title {
+            font-family: var(--font-family-serif);
+            font-size: 0.9rem;
+            color: var(--text-primary);
+            font-weight: 400;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .project-explanation-list {
+            list-style: none;
+        }
+
+        .project-explanation-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 8px 0;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            font-family: var(--font-family-serif);
+        }
+
+        .project-explanation-check {
+            width: 18px;
+            height: 18px;
+            background: var(--color-success-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+
+        .project-explanation-check::after {
+            content: '✓';
+            font-size: 10px;
+            color: var(--color-success);
+            font-weight: 600;
+        }
+
+        /* Divider for showcase */
+        .divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+            margin: 80px 0;
+        }
+
+        /* Badge for new */
+        .new-badge {
+            background: var(--color-success);
+            color: white;
+            font-size: 0.55rem;
+            font-weight: 700;
+            padding: 2px 6px;
+            border-radius: 3px;
+            margin-left: 8px;
+            vertical-align: middle;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Sidebar footer positioning */
+        .sidebar-spacer {
+            flex: 1;
+        }
+
+        /* Label inside main area */
+        .main-label {
+            color: var(--text-tertiary);
+            font-size: 0.85rem;
+            font-family: var(--font-family-serif);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Jupiter - Refined Components</h1>
+        <p class="subtitle">Matching the actual Jupiter theme and style</p>
+
+        <!-- COMPONENT 1: Privacy & Learning Panel (Reworked) -->
+        <div class="section">
+            <div class="section-header">
+                <span class="section-number">1</span>
+                <h2 class="section-title">Privacy & Learning Panel</h2>
+                <p class="section-desc">
+                    A collapsible sidebar panel that explains what's private vs shared, and how learning works.
+                    Now styled to match Jupiter's actual theme with Georgia serif, subtle borders, and cream backgrounds.
+                </p>
+            </div>
+
+            <div class="browser">
+                <div class="browser-bar">
+                    <div class="dot r"></div>
+                    <div class="dot y"></div>
+                    <div class="dot g"></div>
+                    <div class="url">localhost:3000</div>
+                </div>
+                <div class="jupiter-ui">
+                    <div class="sidebar-area">
+                        <div class="privacy-panel">
+                            <div class="privacy-header">
+                                <div class="privacy-header-icon">🔒</div>
+                                <span class="privacy-header-text">Privacy & Learning</span>
+                            </div>
+
+                            <div class="privacy-section">
+                                <div class="privacy-section-label">What Stays Private</div>
+                                <div class="privacy-item">
+                                    <span class="privacy-item-text">Your queries</span>
+                                    <span class="privacy-badge private">Private</span>
+                                </div>
+                                <div class="privacy-item">
+                                    <span class="privacy-item-text">Source selections</span>
+                                    <span class="privacy-badge private">Private</span>
+                                </div>
+                                <div class="privacy-item">
+                                    <span class="privacy-item-text">Conversation history</span>
+                                    <span class="privacy-badge private">Private</span>
+                                </div>
+                            </div>
+
+                            <div class="privacy-section">
+                                <div class="privacy-section-label">Shared Knowledge</div>
+                                <div class="privacy-item">
+                                    <span class="privacy-item-text">Past memoranda (27)</span>
+                                    <span class="privacy-badge team">Team</span>
+                                </div>
+                                <div class="privacy-item">
+                                    <span class="privacy-item-text">Tax regulations (3,400+)</span>
+                                    <span class="privacy-badge team">Team</span>
+                                </div>
+                            </div>
+
+                            <div class="privacy-section">
+                                <div class="privacy-section-label">How Learning Works</div>
+                                <div class="privacy-item">
+                                    <span class="privacy-item-text">Pattern training</span>
+                                    <span class="privacy-badge optional">Opt-in</span>
+                                </div>
+                                <div class="privacy-note">
+                                    When you approve a response, Jupiter can learn from it to improve future suggestions. This is entirely optional and anonymized.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="main-area">
+                        <span class="main-label">← Panel lives in sidebar</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- COMPONENT 2: System Status Dashboard (Reworked) -->
+        <div class="section">
+            <div class="section-header">
+                <span class="section-number">2</span>
+                <h2 class="section-title">System Status Dashboard</h2>
+                <p class="section-desc">
+                    A compact dashboard showing real system stats. Lives in sidebar footer.
+                    Restyled with Jupiter's Georgia serif, subtle backgrounds, and clean grid layout.
+                </p>
+            </div>
+
+            <div class="browser">
+                <div class="browser-bar">
+                    <div class="dot r"></div>
+                    <div class="dot y"></div>
+                    <div class="dot g"></div>
+                    <div class="url">localhost:3000</div>
+                </div>
+                <div class="jupiter-ui">
+                    <div class="sidebar-area">
+                        <div class="sidebar-spacer"></div>
+                        <div class="status-panel">
+                            <div class="status-header">
+                                <span class="status-title">System Status</span>
+                                <div class="status-live">
+                                    <div class="status-live-dot"></div>
+                                    Connected
+                                </div>
+                            </div>
+                            <div class="status-grid">
+                                <div class="status-item">
+                                    <div class="status-item-label">Past Memos</div>
+                                    <div class="status-item-value">27</div>
+                                </div>
+                                <div class="status-item">
+                                    <div class="status-item-label">Regulations</div>
+                                    <div class="status-item-value">3,412</div>
+                                </div>
+                                <div class="status-item">
+                                    <div class="status-item-label">Approved</div>
+                                    <div class="status-item-value">47</div>
+                                </div>
+                                <div class="status-item">
+                                    <div class="status-item-label">Privacy</div>
+                                    <div class="status-item-value">Local</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="main-area">
+                        <span class="main-label">← Dashboard in sidebar footer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- COMPONENT 3: Project Isolation (NEW) -->
+        <div class="section">
+            <div class="section-header">
+                <span class="section-number">3</span>
+                <h2 class="section-title">Project Isolation</h2>
+                <span class="new-badge">New</span>
+                <p class="section-desc">
+                    Shows how projects are completely separated from each other. When a user works on "Project Pepsi",
+                    Jupiter cannot access or use any information from "Project Coca Cola". Complete data isolation
+                    between client engagements.
+                </p>
+            </div>
+
+            <div class="browser">
+                <div class="browser-bar">
+                    <div class="dot r"></div>
+                    <div class="dot y"></div>
+                    <div class="dot g"></div>
+                    <div class="url">localhost:3000 — Project: Pepsi Tax Review</div>
+                </div>
+                <div class="jupiter-ui" style="justify-content: center; padding: 48px;">
+                    <div class="project-isolation">
+                        <div class="project-header">
+                            <div class="project-header-title">Project Isolation</div>
+                            <div class="project-header-subtitle">Each engagement is completely separate</div>
+                        </div>
+
+                        <div class="project-visual">
+                            <div class="project-card active">
+                                <div class="project-icon">🥤</div>
+                                <div class="project-name">Pepsi Tax Review</div>
+                                <div class="project-client">PepsiCo Inc.</div>
+                                <span class="project-badge current">Current Project</span>
+                            </div>
+
+                            <div class="project-divider">
+                                <div class="project-divider-line"></div>
+                                <div class="project-divider-icon">🔒</div>
+                                <div class="project-divider-line"></div>
+                            </div>
+
+                            <div class="project-card inactive">
+                                <div class="project-icon">🥫</div>
+                                <div class="project-name">Coca Cola Filing</div>
+                                <div class="project-client">The Coca-Cola Company</div>
+                                <span class="project-badge isolated">Isolated</span>
+                            </div>
+                        </div>
+
+                        <div class="project-explanation">
+                            <div class="project-explanation-title">
+                                <span>🛡️</span>
+                                What this means
+                            </div>
+                            <ul class="project-explanation-list">
+                                <li class="project-explanation-item">
+                                    <span class="project-explanation-check"></span>
+                                    <span>Jupiter cannot access Coca Cola data while you're in Pepsi</span>
+                                </li>
+                                <li class="project-explanation-item">
+                                    <span class="project-explanation-check"></span>
+                                    <span>Past responses from other projects are never suggested</span>
+                                </li>
+                                <li class="project-explanation-item">
+                                    <span class="project-explanation-check"></span>
+                                    <span>Learning patterns are project-specific and never shared</span>
+                                </li>
+                                <li class="project-explanation-item">
+                                    <span class="project-explanation-check"></span>
+                                    <span>Switch projects anytime from the sidebar</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- BONUS: Combined Sidebar View -->
+        <div class="section">
+            <div class="section-header">
+                <span class="section-number">4</span>
+                <h2 class="section-title">Complete Sidebar View</h2>
+                <p class="section-desc">
+                    How all components work together in the actual sidebar. Project selector at top,
+                    conversation history in middle, privacy panel collapsible, system status at footer.
+                </p>
+            </div>
+
+            <div class="browser">
+                <div class="browser-bar">
+                    <div class="dot r"></div>
+                    <div class="dot y"></div>
+                    <div class="dot g"></div>
+                    <div class="url">localhost:3000</div>
+                </div>
+                <div class="jupiter-ui" style="min-height: 650px;">
+                    <div class="sidebar-area" style="gap: 16px; display: flex; flex-direction: column;">
+                        <!-- Project Selector -->
+                        <div style="background: var(--bg-card); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 12px;">
+                            <div style="display: flex; align-items: center; justify-content: space-between;">
+                                <div style="display: flex; align-items: center; gap: 10px;">
+                                    <span style="font-size: 18px;">🥤</span>
+                                    <div>
+                                        <div style="font-family: var(--font-family-serif); font-size: 0.85rem; color: var(--text-primary);">Pepsi Tax Review</div>
+                                        <div style="font-size: 0.7rem; color: var(--text-tertiary);">PepsiCo Inc.</div>
+                                    </div>
+                                </div>
+                                <span style="font-size: 12px; color: var(--text-tertiary);">▾</span>
+                            </div>
+                        </div>
+
+                        <!-- New Chat Button -->
+                        <button style="width: 100%; padding: 10px 16px; background: var(--bg-card); border: 1px solid var(--border-medium); border-radius: var(--radius-md); font-family: var(--font-family-serif); font-size: 0.85rem; color: var(--text-primary); cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;">
+                            <span>+</span> New Query
+                        </button>
+
+                        <!-- Conversation History -->
+                        <div style="flex: 1; overflow-y: auto;">
+                            <div style="font-size: 0.65rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; color: var(--text-tertiary); margin-bottom: 8px; padding: 0 4px;">Recent</div>
+
+                            <div style="background: var(--bg-card); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 10px 12px; margin-bottom: 8px; cursor: pointer;">
+                                <div style="font-family: var(--font-family-serif); font-size: 0.8rem; color: var(--text-primary); margin-bottom: 2px;">Transfer pricing analysis</div>
+                                <div style="font-size: 0.7rem; color: var(--text-tertiary);">2 hours ago</div>
+                            </div>
+
+                            <div style="padding: 10px 12px; margin-bottom: 8px; cursor: pointer; border-radius: var(--radius-md);">
+                                <div style="font-family: var(--font-family-serif); font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 2px;">VAT registration requirements</div>
+                                <div style="font-size: 0.7rem; color: var(--text-tertiary);">Yesterday</div>
+                            </div>
+
+                            <div style="padding: 10px 12px; cursor: pointer; border-radius: var(--radius-md);">
+                                <div style="font-family: var(--font-family-serif); font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 2px;">Withholding tax rates</div>
+                                <div style="font-size: 0.7rem; color: var(--text-tertiary);">3 days ago</div>
+                            </div>
+                        </div>
+
+                        <!-- Privacy Panel (Collapsed state) -->
+                        <div style="background: var(--bg-card); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 12px;">
+                            <div style="display: flex; align-items: center; justify-content: space-between; cursor: pointer;">
+                                <div style="display: flex; align-items: center; gap: 8px;">
+                                    <span style="font-size: 14px;">🔒</span>
+                                    <span style="font-family: var(--font-family-serif); font-size: 0.8rem; color: var(--text-primary);">Privacy & Learning</span>
+                                </div>
+                                <span style="font-size: 10px; color: var(--text-tertiary);">▸</span>
+                            </div>
+                        </div>
+
+                        <!-- System Status -->
+                        <div class="status-panel" style="margin-top: auto;">
+                            <div class="status-header">
+                                <span class="status-title">System Status</span>
+                                <div class="status-live">
+                                    <div class="status-live-dot"></div>
+                                    Connected
+                                </div>
+                            </div>
+                            <div class="status-grid">
+                                <div class="status-item">
+                                    <div class="status-item-label">Past Memos</div>
+                                    <div class="status-item-value">27</div>
+                                </div>
+                                <div class="status-item">
+                                    <div class="status-item-label">Regulations</div>
+                                    <div class="status-item-value">3,412</div>
+                                </div>
+                                <div class="status-item">
+                                    <div class="status-item-label">Approved</div>
+                                    <div class="status-item-value">47</div>
+                                </div>
+                                <div class="status-item">
+                                    <div class="status-item-label">Privacy</div>
+                                    <div class="status-item-value">Local</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="main-area">
+                        <span class="main-label">Main chat area</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

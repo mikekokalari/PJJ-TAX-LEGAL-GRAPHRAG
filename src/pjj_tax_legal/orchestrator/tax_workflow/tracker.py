@@ -129,7 +129,7 @@ class CitationTracker(BaseAgent):
 
     def _embed_citations(self, response: str, sources: Dict[str, str]) -> str:
         """
-        Embed citation references in response using Llama.
+        Embed citation references in response using Gemini.
 
         Uses semantic understanding to map claims to sources and add citations
         in format: "claim text [Source: filename]"
@@ -141,7 +141,7 @@ class CitationTracker(BaseAgent):
                 for filename, content in sources.items()
             )
 
-            # Ask Llama to add citations to the response
+            # Ask Gemini to add citations to the response
             prompt = f"""Add citations to this response by mapping each claim to a source document.
 
 RESPONSE TEXT:
@@ -159,20 +159,22 @@ INSTRUCTIONS:
 
 Rewrite the response with citations added:"""
 
-            logger.debug("Requesting Llama to embed citations...")
-            cited_response = self.agent.generate_response(prompt)
+            logger.debug("Requesting Gemini to embed citations...")
+            # UPDATED: Use generate_content for raw model and extract text
+            resp_obj = self.agent.generate_content(prompt)
+            cited_response = resp_obj.text if hasattr(resp_obj, 'text') else str(resp_obj)
 
             if not cited_response:
-                logger.warning("Llama returned empty response for citation embedding")
-                return response  # Return original response if Llama fails
+                logger.warning("Gemini returned empty response for citation embedding")
+                return response  # Return original response if Gemini fails
 
-            logger.debug(f"Llama citation embedding successful ({len(cited_response)} chars)")
+            logger.debug(f"Gemini citation embedding successful ({len(cited_response)} chars)")
             return cited_response
 
         except Exception as e:
-            logger.error(f"Error embedding citations with Llama: {e}")
+            logger.error(f"Error embedding citations with Gemini: {e}")
             # Fallback: return original response without citations
-            logger.warning("Falling back to original response without Llama-embedded citations")
+            logger.warning("Falling back to original response without Gemini-embedded citations")
             return response
 
     def _is_header(self, text: str) -> bool:

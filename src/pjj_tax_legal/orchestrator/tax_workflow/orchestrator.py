@@ -27,6 +27,7 @@ from pjj_tax_legal.orchestrator.tax_workflow.compiler import TaxResponseCompiler
 # DocumentVerifier REMOVED - User does manual verification
 from pjj_tax_legal.orchestrator.tax_workflow.tracker import CitationTracker
 from pjj_tax_legal.agent.logging_config import get_logger
+from pjj_tax_legal.utils.llm_provider import get_llm
 
 logger = get_logger(__name__)
 
@@ -107,7 +108,7 @@ class TaxOrchestrator(BaseAgent):
     - No semantic similarity scoring - uses LLM understanding of query
 
     CONSTRAINT BOUNDARIES ENFORCED:
-    - Step 1: Categories derived from request (suggested via Llama classification)
+    - Step 1: Categories derived from request (suggested via Gemini classification)
     - Step 2: Agent searches past_responses/ with category constraint via query text
     - Step 3: User confirms categories (USER BOUNDARY)
     - Step 4: Agent searches tax_database/ with category constraint via query text
@@ -117,12 +118,14 @@ class TaxOrchestrator(BaseAgent):
 
     def __init__(
         self,
-        agent: Agent,
+        agent: Agent, # This will be ignored, we get agent from shared provider
         memory_path: Path,
         runtime_path: Optional[Path] = None
     ):
-        super().__init__(agent, memory_path)
-        self.agent = agent
+        # FORCE OVERWRITE to use shared provider
+        self.model = get_llm()
+        super().__init__(self.model, memory_path)
+        self.agent = self.model # Make agent and model interchangeable
 
         # PRIMARY DATA DIRECTORY: data/tax_legal/
         # Contains: past_responses/ and tax_database/ (READ-ONLY for searches)
@@ -135,6 +138,7 @@ class TaxOrchestrator(BaseAgent):
         self.runtime_path = runtime_path or memory_path
 
         logger.info("=== INITIALIZING TAXORCHESTRATOR ===")
+        logger.info(f"LLM Provider: {self.model.__class__.__name__}")
         logger.info(f"Memory path (past_responses + tax_database): {self.memory_path}")
         logger.info(f"Runtime path (sessions + logs): {self.runtime_path}")
         logger.info("Search strategy: Agent.chat() with intelligent MemAgent navigation")
@@ -143,12 +147,12 @@ class TaxOrchestrator(BaseAgent):
         # All agents use Agent.chat() for memory navigation (vanilla MemAgent pattern)
         # No SegmentedMemory - all searches go through Agent's understanding of memory
         logger.info("Initializing 5 tax workflow agents...")
-        self.request_categorizer = RequestCategorizer(agent, memory_path)
-        self.response_searcher = TaxResponseSearcher(agent, memory_path)
-        self.file_recommender = FileRecommender(agent, memory_path)
-        self.response_compiler = TaxResponseCompiler(agent, memory_path)
+        self.request_categorizer = RequestCategorizer(self.agent, memory_path)
+        self.response_searcher = TaxResponseSearcher(self.agent, memory_path)
+        self.file_recommender = FileRecommender()
+        self.response_compiler = TaxResponseCompiler(self.agent, memory_path)
         # DocumentVerifier REMOVED - User does manual verification
-        self.citation_tracker = CitationTracker(agent, memory_path)
+        self.citation_tracker = CitationTracker(self.agent, memory_path)
         logger.info("✅ All 5 agents initialized")
 
         # Session storage in SECONDARY runtime directory
@@ -163,7 +167,11 @@ class TaxOrchestrator(BaseAgent):
         step: int = 1,
         confirmed_categories: Optional[List[str]] = None,
         selected_documents: Optional[List[str]] = None,
-        selected_file_contents: Optional[Dict[str, str]] = None
+        selected_file_contents: Optional[Dict[str, str]] = None,
+        selected_past_response: Optional[Dict[str, Any]] = None,
+        selected_past_response_content: Optional[str] = None,
+        draft_response: Optional[str] = None,
+        annotations: Optional[List[Dict[str, Any]]] = None
     ) -> Dict[str, Any]:
         """
         Execute tax workflow step by step.
@@ -172,10 +180,14 @@ class TaxOrchestrator(BaseAgent):
             request: Client's tax request
             session_id: Unique session identifier
             user_id: User identifier
-            step: Which step to execute (1-6)
+            step: Which step to execute (1-7)
             confirmed_categories: User-confirmed categories (from Step 1)
             selected_documents: User-selected documents (from Step 5)
             selected_file_contents: Document contents (from Step 5)
+            selected_past_response: User-selected past response metadata (from Step 3)
+            selected_past_response_content: Content of selected past response (from Step 3)
+            draft_response: Draft response for finalization (Step 7)
+            annotations: User annotations on draft (Step 7)
 
         Returns:
             {
@@ -246,6 +258,21 @@ class TaxOrchestrator(BaseAgent):
                 session.selected_documents = selected_documents
                 session.selected_file_contents = selected_file_contents
                 return self._execute_step_6_synthesis_verification_citation(session)
+            elif step == 7:
+                # Step 7: Finalize response with annotations
+                if not draft_response:
+                    return {
+                        "success": False,
+                        "step": 7,
+                        "output": "",
+                        "session_state": self._serialize_session(session),
+                        "metadata": {},
+                        "next_step": 7,
+                        "error": "Draft response required for finalization"
+                    }
+                return self._execute_step_7_finalize_with_annotations(
+                    session, draft_response, annotations or []
+                )
             else:
                 return {
                     "success": False,
@@ -254,7 +281,7 @@ class TaxOrchestrator(BaseAgent):
                     "session_state": self._serialize_session(session),
                     "metadata": {},
                     "next_step": step,
-                    "error": f"Invalid step: {step} (must be 1-6)"
+                    "error": f"Invalid step: {step} (must be 1-7)"
                 }
 
         except Exception as e:
@@ -461,6 +488,83 @@ class TaxOrchestrator(BaseAgent):
             "next_step": 7,  # User approval (handled by UI)
             "error": ""
         }
+
+    def _execute_step_7_finalize_with_annotations(
+        self,
+        session: TaxPlanningSession,
+        draft_response: str,
+        annotations: List[Dict[str, Any]]
+    ) -> Dict[str, Any]:
+        """Step 7: Finalize response incorporating user annotations/feedback.
+
+        If annotations are provided, regenerate the response addressing the feedback.
+        Otherwise, return the draft as-is.
+        """
+        start_time = time.time()
+
+        if not annotations:
+            # No annotations - just return the draft
+            return {
+                "success": True,
+                "step": 7,
+                "output": {"response": draft_response},
+                "session_state": self._serialize_session(session),
+                "metadata": {"finalization_type": "direct_approval"},
+                "next_step": 7,
+                "error": ""
+            }
+
+        # Build feedback prompt from annotations
+        feedback_parts = []
+        for ann in annotations:
+            selected_text = ann.get("selected_text", "")
+            comment = ann.get("comment", "")
+            if selected_text and comment:
+                feedback_parts.append(f"- Regarding \"{selected_text[:100]}...\": {comment}")
+            elif comment:
+                feedback_parts.append(f"- {comment}")
+
+        feedback_text = "\n".join(feedback_parts)
+
+        # Use the agent to regenerate with feedback
+        prompt = f"""Please revise the following draft response based on user feedback.
+
+DRAFT RESPONSE:
+{draft_response}
+
+USER FEEDBACK:
+{feedback_text}
+
+Please provide a revised response that addresses all the feedback while maintaining professional KPMG-style formatting and accuracy. Keep all valid citations."""
+
+        try:
+            revised_response = self.agent.generate_response(prompt)
+            processing_time = int((time.time() - start_time) * 1000)
+
+            return {
+                "success": True,
+                "step": 7,
+                "output": {"response": revised_response},
+                "session_state": self._serialize_session(session),
+                "metadata": {
+                    "finalization_type": "revised_with_feedback",
+                    "annotation_count": len(annotations),
+                    "processing_time_ms": processing_time
+                },
+                "next_step": 7,
+                "error": ""
+            }
+        except Exception as e:
+            # Fallback to original draft on error
+            return {
+                "success": True,
+                "step": 7,
+                "output": {"response": draft_response},
+                "session_state": self._serialize_session(session),
+                "metadata": {"finalization_type": "fallback_to_draft", "error": str(e)},
+                "next_step": 7,
+                "error": ""
+            }
 
     def save_approved_response(self, session: TaxPlanningSession) -> bool:
         """
